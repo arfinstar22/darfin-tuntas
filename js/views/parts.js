@@ -13,10 +13,11 @@ const NAV_ITEMS = [
 export function logoMark() {
   return `<span class="brand-mark" aria-hidden="true">
     <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-      <path d="M5 6.5h14" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
-      <path d="M12 6.5v11" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
-      <circle cx="17.4" cy="16.6" r="3.4" fill="#34D399"/>
-      <path d="m15.9 16.7 1 1 1.9-2" stroke="#053B2D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="2.5" y="13.5" width="4.6" height="7" rx="1.8" fill="#C4B5FD"/>
+      <rect x="9.7" y="9.8" width="4.6" height="10.7" rx="1.8" fill="#A78BFA"/>
+      <rect x="16.9" y="6" width="4.6" height="14.5" rx="1.8" fill="#fff"/>
+      <circle cx="18.8" cy="5.6" r="4.6" fill="#10B981" stroke="#4C1D95" stroke-width="1.3"/>
+      <path d="m16.7 5.7 1.3 1.3 2.5-2.9" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
     </svg>
   </span>`;
 }

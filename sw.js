@@ -1,5 +1,5 @@
 // Service worker Darfin Tuntas: cache-first untuk aset lokal agar aplikasi bisa dipakai offline.
-const CACHE = 'darfin-tuntas-v5';
+const CACHE = 'darfin-tuntas-v6';
 const ASSETS = [
   './',
   './index.html',
