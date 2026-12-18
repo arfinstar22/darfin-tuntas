@@ -1,0 +1,49 @@
+{
+  "id": "./",
+  "name": "Darfin Tuntas — Latihan UTBK, CPNS SKD & TKA",
+  "short_name": "Darfin Tuntas",
+  "description": "Latihan soal UTBK-SNBT, CPNS SKD, dan TKA SMA gratis dengan simulasi timer, pembahasan, analisis skor, dan mode offline.",
+  "lang": "id",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FAF5FF",
+  "theme_color": "#6D28D9",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "./assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Bank Soal",
+      "short_name": "Bank Soal",
+      "url": "./#/bank",
+      "icons": [{ "src": "./assets/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Try Out",
+      "short_name": "Try Out",
+      "url": "./#/tryout",
+      "icons": [{ "src": "./assets/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

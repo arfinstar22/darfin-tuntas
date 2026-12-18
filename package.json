@@ -1,0 +1,11 @@
+{
+  "name": "darfin-tuntas",
+  "version": "1.0.0",
+  "description": "Darfin Tuntas — latihan UTBK-SNBT, CPNS SKD, dan TKA gratis, offline-ready, tanpa akun.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
