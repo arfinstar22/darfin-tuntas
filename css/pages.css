@@ -752,6 +752,10 @@
   position: relative;
   z-index: 1;
 }
+.tryout-hero-meta .pill {
+  max-width: 100%;
+  white-space: normal;
+}
 .package-grid {
   display: grid;
   gap: 14px;
@@ -1840,4 +1844,294 @@ kbd {
 .not-found p {
   color: var(--muted);
   max-width: 420px;
+}
+
+/* ============================ MATERI SMP ============================ */
+.materi-grid,
+.materi-topic-list {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+}
+.materi-card {
+  --exam-color: var(--sky);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  padding: 20px;
+  border-radius: var(--radius-lg);
+  border: 2px solid var(--border);
+  background: var(--surface);
+  box-shadow: var(--shadow-clay);
+}
+.materi-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.materi-icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 46px;
+  height: 46px;
+  border-radius: 15px;
+  color: var(--sky-ink);
+  background: var(--sky-soft);
+}
+.materi-icon.is-large {
+  width: 56px;
+  height: 56px;
+  border-radius: 18px;
+}
+.materi-card h2 {
+  font-size: 1.3rem;
+  line-height: 1.2;
+}
+.materi-card p {
+  margin-top: 5px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.materi-card .exam-facts {
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 0;
+}
+.materi-card-actions,
+.materi-hero-actions,
+.materi-topic-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.materi-card-actions {
+  margin-top: auto;
+}
+.materi-card-actions .btn {
+  flex: 1 1 130px;
+}
+.materi-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 14px;
+  font-weight: 800;
+}
+.materi-hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 22px;
+  border-radius: var(--radius-xl);
+  border: 2px solid var(--border);
+  background: linear-gradient(125deg, var(--sky-soft), var(--surface) 68%);
+  box-shadow: var(--shadow-clay);
+}
+.materi-hero-main {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  flex: 1 1 260px;
+  min-width: 0;
+}
+.materi-hero h1 {
+  font-size: clamp(1.9rem, 5vw, 2.7rem);
+  line-height: 1.05;
+  overflow-wrap: anywhere;
+}
+.materi-hero p {
+  margin-top: 8px;
+  max-width: 62ch;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.materi-topic-list {
+  margin-top: 16px;
+}
+.materi-topic {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  padding: 20px;
+  border-radius: 24px;
+  border: 2px solid var(--border);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+  scroll-margin-top: 96px;
+}
+.materi-topic-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  min-width: 0;
+}
+.materi-topic-num {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+  color: var(--sky-ink);
+  background: var(--sky-soft);
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 800;
+}
+.materi-topic-head > div {
+  min-width: 0;
+}
+.materi-topic h2 {
+  font-size: 1.2rem;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+.materi-topic-head p {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+}
+.materi-points {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.materi-points li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  min-width: 0;
+  font-size: 0.93rem;
+  line-height: 1.55;
+}
+.materi-points li .icon {
+  flex: none;
+  margin-top: 4px;
+  color: var(--accent);
+}
+.materi-points li span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.materi-formula,
+.materi-example {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+  padding: 12px 14px;
+  border-radius: 16px;
+}
+.materi-formula {
+  background: var(--sky-soft);
+  border: 1.5px solid color-mix(in srgb, var(--sky) 28%, var(--border));
+}
+.materi-example {
+  background: var(--surface-2);
+  border: 1.5px solid var(--border);
+}
+.materi-formula > span,
+.materi-example > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--sky-ink);
+}
+.materi-example > span {
+  color: var(--primary-strong);
+}
+.materi-formula code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+.materi-example p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+}
+.materi-teaser-grid {
+  display: grid;
+  gap: 12px;
+}
+.materi-teaser {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding: 14px 16px;
+  border-radius: 18px;
+  border: 2px solid var(--border);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+  color: var(--ink);
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+.materi-teaser:hover {
+  transform: translateY(-2px);
+  border-color: color-mix(in srgb, var(--sky) 45%, var(--border));
+  box-shadow: var(--shadow-md);
+}
+.materi-teaser > .materi-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 13px;
+}
+.materi-teaser-body {
+  flex: 1;
+  min-width: 0;
+}
+.materi-teaser strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  line-height: 1.2;
+}
+.materi-teaser small {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+.materi-teaser > .icon:last-child {
+  flex: none;
+  color: var(--sky-ink);
+}
+@media (min-width: 640px) {
+  .materi-teaser-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 760px) {
+  .materi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .materi-hero {
+    padding: 28px 30px;
+  }
+}
+@media (min-width: 1040px) {
+  .materi-grid,
+  .materi-teaser-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }

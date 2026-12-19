@@ -91,12 +91,12 @@ function assertGeneratedShape(q, label) {
   }
 }
 
-test('generator catalog totals match the 20 x 6000 plan and cover all exams', () => {
+test('generator catalog totals match the 27 x 6000 plan and cover all exams', () => {
   assert.equal(CORE_SEEDS, 75);
-  assert.equal(GENERATOR_TEMPLATES.length, 20);
-  assert.equal(GENERATED_TOTAL, 120000);
-  assert.equal(GENERATED_CORE_TOTAL, 1500);
-  assert.equal(GENERATED_LAZY_TOTAL, 118500);
+  assert.equal(GENERATOR_TEMPLATES.length, 27);
+  assert.equal(GENERATED_TOTAL, 162000);
+  assert.equal(GENERATED_CORE_TOTAL, 2025);
+  assert.equal(GENERATED_LAZY_TOTAL, 159975);
   const exams = new Set();
   for (const t of GENERATOR_TEMPLATES) {
     assert.equal(t.count, 6000, `count ${t.id}`);
@@ -106,10 +106,10 @@ test('generator catalog totals match the 20 x 6000 plan and cover all exams', ()
     assert.ok(t.topic && t.topic.length > 2, `topic ${t.id}`);
     assert.ok(DIFFICULTIES.includes(t.difficulty), `difficulty ${t.id}`);
   }
-  assert.deepEqual([...exams].sort(), ['CPNS', 'TKA', 'UTBK']);
+  assert.deepEqual([...exams].sort(), ['CPNS', 'SMP', 'TKA', 'UTBK']);
   const core = generatedCoreQuestions();
-  assert.equal(core.length, 1500);
-  assert.equal(new Set(core.map((q) => q.id)).size, 1500);
+  assert.equal(core.length, 2025);
+  assert.equal(new Set(core.map((q) => q.id)).size, 2025);
 });
 
 test('buildGeneratedQuestion and parseGeneratedId handle valid, lazy, and invalid ids', () => {
@@ -155,6 +155,7 @@ test('matchingTemplates filters by exam, subject, difficulty, topic, and query',
   assert.equal(matchingTemplates({ examId: 'UTBK' }).length, 9);
   assert.equal(matchingTemplates({ examId: 'TKA' }).length, 5);
   assert.equal(matchingTemplates({ examId: 'CPNS' }).length, 6);
+  assert.equal(matchingTemplates({ examId: 'SMP' }).length, 7);
   const sedang = matchingTemplates({ subjectId: 'cpns-tiu', difficulty: 'sedang' }).map((t) => t.id);
   assert.deepEqual(sedang.sort(), ['cpns-tiu-deret', 'cpns-tiu-perbandingan']);
   assert.deepEqual(matchingTemplates({ topic: 'Deret angka' }).map((t) => t.id), ['cpns-tiu-deret']);

@@ -5,6 +5,7 @@ import { icon, esc, letterAt } from '../ui.js';
 const NAV_ITEMS = [
   { key: 'home', label: 'Beranda', href: '#/', icon: 'home', short: 'Beranda' },
   { key: 'bank', label: 'Bank Soal', href: '#/bank', icon: 'book', short: 'Bank' },
+  { key: 'materi', label: 'Materi', href: '#/materi', icon: 'bookOpen', short: 'Materi' },
   { key: 'tryout', label: 'Try Out', href: '#/tryout', icon: 'zap', short: 'Try Out' },
   { key: 'stats', label: 'Statistik', href: '#/stats', icon: 'chart', short: 'Statistik' },
   { key: 'settings', label: 'Pengaturan', href: '#/settings', icon: 'settings', short: 'Atur' },
@@ -55,9 +56,10 @@ export function shell({ active = 'home', content = '', state, theme = 'light' })
   </main>
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p class="footer-note"><strong>Darfin Tuntas</strong> — latihan UTBK-SNBT, CPNS SKD, dan TKA SMA. Soal latihan orisinal disusun mengikuti kisi-kisi terbaru, bukan soal resmi atau bocoran. Semua data belajar tersimpan di perangkat Anda.</p>
+      <p class="footer-note"><strong>Darfin Tuntas</strong> — latihan UTBK-SNBT, CPNS SKD, TKA SMA, dan SMP/MTs. Soal latihan orisinal disusun mengikuti kisi-kisi terbaru, bukan soal resmi atau bocoran. Semua data belajar tersimpan di perangkat Anda.</p>
       <div class="footer-links">
         <a href="#/bank">Bank Soal</a>
+        <a href="#/materi">Materi</a>
         <a href="#/tryout">Try Out</a>
         <a href="#/stats">Statistik</a>
         <a href="#/settings">Pengaturan</a>

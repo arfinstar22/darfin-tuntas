@@ -28,6 +28,7 @@ const FULL_SECTION_COUNTS = {
   CPNS: { 'cpns-twk': 30, 'cpns-tiu': 35, 'cpns-tkp': 45 },
   UTBK: 12,
   TKA: 10,
+  SMP: 12,
 };
 
 function fullCountFor(examId, subjectId) {
@@ -74,7 +75,9 @@ export function packagesForExam(examId) {
     description:
       examId === 'CPNS'
         ? 'Kerjakan TWK 30, TIU 35, dan TKP 45 dalam satu sesi dengan timer 100 menit serta simulasi skor dan ambang batas resmi.'
-        : `Kerjakan seluruh subtes ${exam.name} dalam satu sesi berwaktu, lalu lihat analisis skor per subtes dan topik.`,
+        : examId === 'SMP'
+          ? 'Kerjakan 12 soal dari masing-masing enam mapel SMP/MTs dalam satu sesi berwaktu 100 menit, lalu lihat analisis skor per mapel dan topik.'
+          : `Kerjakan seluruh subtes ${exam.name} dalam satu sesi berwaktu, lalu lihat analisis skor per subtes dan topik.`,
     tags: [`${fullIds.length} soal`, `${fullMinutes} menit`, 'Timer', 'Analisis lengkap'],
   };
   const subjects = exam.subjects.map((subject) => {
@@ -156,9 +159,10 @@ export function sessionFromPackage(pkg) {
 
 export function makeDailySession() {
   const picked = shuffleArray([
-    ...pickCatalogQuestions({ examId: 'UTBK', count: 5 }),
-    ...pickCatalogQuestions({ examId: 'CPNS', count: 3 }),
+    ...pickCatalogQuestions({ examId: 'UTBK', count: 4 }),
+    ...pickCatalogQuestions({ examId: 'CPNS', count: 2 }),
     ...pickCatalogQuestions({ examId: 'TKA', count: 2 }),
+    ...pickCatalogQuestions({ examId: 'SMP', count: 2 }),
   ]);
   return makeSession({
     kind: 'daily',

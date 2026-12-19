@@ -1,6 +1,7 @@
 import { EXAMS, EXAM_LIST, SUBJECT_BY_ID } from '../config.js';
 import { TOTAL_QUESTIONS as TOTAL_BANK, getQuestionById, totalCountByExam } from '../data/index.js';
 import { bankPage } from '../data/catalog.js';
+import { SMP_MATERIALS } from '../data/materials.js';
 import { icon, esc, formatCount } from '../ui.js';
 import { getStreakCount } from '../store.js';
 import {
@@ -32,10 +33,13 @@ export function renderHome(state) {
         ? `<span class="pill pill-green">${icon('target', 14)} Ambang batas 311</span><span class="pill">${icon('clock', 14)} 100 menit</span>`
         : exam.id === 'UTBK'
           ? `<span class="pill pill-primary">${icon('sparkles', 14)} 7 subtes SNBT</span><span class="pill">${icon('clock', 14)} ${examDurationMinutes('UTBK')} menit</span>`
-          : `<span class="pill pill-amber">${icon('edit', 14)} 4 mata pelajaran</span><span class="pill">${icon('clock', 14)} ${examDurationMinutes('TKA')} menit</span>`;
+          : exam.id === 'SMP'
+            ? `<span class="pill pill-sky">${icon('school', 14)} 6 mapel SMP/MTs</span><span class="pill">${icon('clock', 14)} ${examDurationMinutes('SMP')} menit</span>`
+            : `<span class="pill pill-amber">${icon('edit', 14)} 4 mata pelajaran</span><span class="pill">${icon('clock', 14)} ${examDurationMinutes('TKA')} menit</span>`;
+    const examIcon = exam.id === 'CPNS' ? 'medal' : exam.id === 'UTBK' ? 'target' : exam.id === 'SMP' ? 'school' : 'edit';
     return `<article class="exam-card" style="--exam-color:${exam.color}">
       <div class="exam-card-top">
-        <span class="exam-icon">${icon(exam.id === 'CPNS' ? 'medal' : exam.id === 'UTBK' ? 'target' : 'edit', 24)}</span>
+        <span class="exam-icon">${icon(examIcon, 24)}</span>
         <span class="exam-kicker">${esc(exam.kicker)}</span>
       </div>
       <div>
@@ -50,6 +54,17 @@ export function renderHome(state) {
       </div>
     </article>`;
   }).join('');
+
+  const materiTeasers = SMP_MATERIALS.map(
+    (material) => `<a class="materi-teaser" href="#/materi/${esc(material.subjectId)}">
+      <span class="materi-icon">${icon('school', 20)}</span>
+      <span class="materi-teaser-body">
+        <strong>${esc(material.title)}</strong>
+        <small>${material.topics.length} topik ringkas · ${esc(SUBJECT_BY_ID[material.subjectId]?.code || '')}</small>
+      </span>
+      ${icon('arrowRight', 18)}
+    </a>`,
+  ).join('');
 
   const weakBlock = weak.length
     ? `<div class="weak-list">${weak
@@ -79,7 +94,7 @@ export function renderHome(state) {
         <div>
           <span class="eyebrow is-light">${icon('sparkles', 15)} Gratis · Offline · Tanpa akun</span>
           <h1 id="hero-title">Belajar terarah, <em>ujian tuntas.</em></h1>
-          <p class="hero-copy">Latihan soal UTBK-SNBT, CPNS SKD, dan TKA SMA dari bank inti orisinal yang selaras kisi-kisi, ditambah variasi generator prosedural yang tak habis. Lengkap dengan timer, pembahasan, dan analisis kelemahan.</p>
+          <p class="hero-copy">Latihan soal UTBK-SNBT, CPNS SKD, TKA SMA, dan SMP/MTs dari bank inti orisinal yang selaras kisi-kisi, ditambah variasi generator prosedural yang tak habis. Lengkap dengan timer, pembahasan, materi SMP, dan analisis kelemahan.</p>
           <div class="hero-cta">
             <button class="btn btn-accent btn-lg" type="button" data-action="start-daily">${icon('sparkles', 19)} Mulai target harian</button>
             <a class="btn btn-glass btn-lg" href="#/tryout">${icon('zap', 19)} Lihat try out</a>
@@ -148,12 +163,24 @@ export function renderHome(state) {
       <div class="section-head">
         <div>
           <span class="eyebrow">${icon('compass', 15)} Pilih jalur belajarmu</span>
-          <h2 id="exam-heading">Tiga ujian, satu tempat latihan</h2>
+          <h2 id="exam-heading">Empat ujian, satu tempat latihan</h2>
           <p>Semua paket punya timer, pembahasan, dan analisis hasil.</p>
         </div>
         <a class="btn-link" href="#/tryout">Semua paket ${icon('arrowRight', 15)}</a>
       </div>
       <div class="exam-grid">${examCards}</div>
+    </section>
+
+    <section class="section" aria-labelledby="materi-heading">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">${icon('bookOpen', 15)} Materi SMP/MTs</span>
+          <h2 id="materi-heading">Ringkasan materi enam mapel</h2>
+          <p>Inti materi Matematika, Bahasa Indonesia, Bahasa Inggris, IPA, IPS, dan Pendidikan Pancasila dalam bahasa ringkas.</p>
+        </div>
+        <a class="btn-link" href="#/materi">Semua materi ${icon('arrowRight', 15)}</a>
+      </div>
+      <div class="materi-teaser-grid">${materiTeasers}</div>
     </section>
 
     <section class="section" aria-labelledby="weak-heading">
@@ -195,7 +222,7 @@ export function renderHome(state) {
       </div>
     </section>
 
-    <p class="notice" style="margin-top:28px">${icon('info', 18)}<span><strong>Catatan konten:</strong> bank berisi ${formatCount(TOTAL_BANK)} soal latihan orisinal yang mengikuti kisi-kisi UTBK-SNBT, CPNS SKD, dan TKA SMA: soal inti hasil kurasi serta variasi prosedural dari generator. Semua soal bukan naskah resmi, bukan bocoran, dan bukan arsip soal tahun sebelumnya. Skor CPNS adalah simulasi proporsional, bukan skor CAT resmi.</span></p>
+    <p class="notice" style="margin-top:28px">${icon('info', 18)}<span><strong>Catatan konten:</strong> bank berisi ${formatCount(TOTAL_BANK)} soal latihan orisinal yang mengikuti kisi-kisi UTBK-SNBT, CPNS SKD, TKA SMA, dan SMP/MTs: soal inti hasil kurasi serta variasi prosedural dari generator. Semua soal bukan naskah resmi, bukan bocoran, dan bukan arsip soal tahun sebelumnya. Skor UTBK, TKA, dan SMP adalah persentase; skor CPNS adalah simulasi proporsional, bukan skor CAT resmi.</span></p>
   </div>`;
 }
 
@@ -378,11 +405,13 @@ export function renderTryout(state, ui) {
           ? `<span class="pill pill-green">${icon('target', 14)} Passing grade TWK 65 · TIU 80 · TKP 166</span>`
           : exam.id === 'UTBK'
             ? `<span class="pill pill-primary">${icon('info', 14)} Mengikuti 7 subtes SNBT terbaru</span>`
-            : `<span class="pill pill-amber">${icon('info', 14)} Matematika, B. Indonesia, B. Inggris, Penalaran</span>`;
+            : exam.id === 'SMP'
+              ? `<span class="pill pill-sky">${icon('school', 14)} 6 mapel: Matematika, B. Indonesia, B. Inggris, IPA, IPS, PPKn</span>`
+              : `<span class="pill pill-amber">${icon('info', 14)} Matematika, B. Indonesia, B. Inggris, Penalaran</span>`;
       return `<section class="tryout-exam" id="exam-${exam.id}" style="--exam-color:${exam.color}" aria-labelledby="tryout-${exam.id}">
         <div class="tryout-hero">
           <div class="tryout-hero-head">
-            <span class="exam-icon">${icon(exam.id === 'CPNS' ? 'medal' : exam.id === 'UTBK' ? 'target' : 'edit', 24)}</span>
+            <span class="exam-icon">${icon(exam.id === 'CPNS' ? 'medal' : exam.id === 'UTBK' ? 'target' : exam.id === 'SMP' ? 'school' : 'edit', 24)}</span>
             <div>
               <h2 id="tryout-${exam.id}">${esc(exam.name)}</h2>
               <p>${esc(exam.description)}</p>
@@ -407,14 +436,14 @@ export function renderTryout(state, ui) {
       <div>
         <span class="eyebrow">${icon('zap', 15)} Try out & paket latihan</span>
         <h1>Pilih paket, mulai saat siap</h1>
-        <p class="lead">Mode belajar menampilkan pembahasan setiap kali menjawab. Mode simulasi menyembunyikan pembahasan sampai selesai dan memakai timer ujian. Simulasi lengkap berisi 110 soal CPNS, 84 soal UTBK, atau 40 soal TKA; paket subtes berisi hingga 15 soal pilihan dari bank inti dan variasi generator.</p>
+        <p class="lead">Mode belajar menampilkan pembahasan setiap kali menjawab. Mode simulasi menyembunyikan pembahasan sampai selesai dan memakai timer ujian. Simulasi lengkap berisi 110 soal CPNS, 84 soal UTBK, 40 soal TKA, atau 72 soal SMP; paket subtes dan mapel berisi hingga 15 soal pilihan dari bank inti dan variasi generator.</p>
       </div>
       <a class="btn btn-secondary btn-sm" href="#/bank">${icon('book', 16)} Cari soal tertentu</a>
     </div>
     ${state.active ? activeBanner(state.active) : ''}
     <div class="chip-row" style="margin-top:${state.active ? '16px' : '0'}" role="group" aria-label="Filter ujian">${tabs}</div>
     ${sections}
-    <p class="notice" style="margin-top:26px">${icon('info', 18)}<span><strong>Cara penilaian &amp; catatan konten:</strong> UTBK dan TKA memakai persentase skor. CPNS SKD memakai skor proporsional ke maksimum resmi TWK 150, TIU 175, TKP 225 dengan ambang batas TWK 65, TIU 80, TKP 166, dan total 311; skor ini simulasi, bukan skor CAT resmi. Semua soal adalah latihan orisinal dari bank inti dan generator prosedural, bukan naskah resmi, bocoran, atau arsip soal tahun sebelumnya.</span></p>
+    <p class="notice" style="margin-top:26px">${icon('info', 18)}<span><strong>Cara penilaian &amp; catatan konten:</strong> UTBK, TKA, dan SMP/MTs memakai persentase skor. CPNS SKD memakai skor proporsional ke maksimum resmi TWK 150, TIU 175, TKP 225 dengan ambang batas TWK 65, TIU 80, TKP 166, dan total 311; skor ini simulasi, bukan skor CAT resmi. Semua soal adalah latihan orisinal dari bank inti dan generator prosedural, bukan naskah resmi, bocoran, atau arsip soal tahun sebelumnya.</span></p>
   </div>`;
 }
 
@@ -480,7 +509,7 @@ export function renderSettings(state, { swReady = false, canInstall = false } = 
 
       <section class="settings-card is-wide" aria-labelledby="set-about">
         <h2 id="set-about">${icon('info', 21)} Tentang Darfin Tuntas & catatan konten</h2>
-        <p>Darfin Tuntas adalah aplikasi latihan mandiri gratis untuk UTBK-SNBT, CPNS SKD, dan TKA SMA. Tidak ada akun, iklan, atau pelacakan; seluruh data belajar tersimpan lokal di peramban.</p>
+        <p>Darfin Tuntas adalah aplikasi latihan mandiri gratis untuk UTBK-SNBT, CPNS SKD, TKA SMA, dan SMP/MTs. Tidak ada akun, iklan, atau pelacakan; seluruh data belajar tersimpan lokal di peramban.</p>
         <div class="notice">
           ${icon('info', 18)}
           <span><strong>Bank soal:</strong> ${formatCount(TOTAL_BANK)} soal latihan orisinal yang mengikuti kisi-kisi terbaru (${EXAM_LIST.map((e) => `${e.short} ${formatCount(EXAM_COUNTS[e.id] || 0)}`).join(' · ')}), yaitu gabungan soal inti kurasi dan variasi generator prosedural. Semua soal bukan naskah resmi, bukan bocoran, dan bukan arsip soal tahun sebelumnya. Skor CPNS adalah simulasi proporsional, bukan skor CAT resmi.</span>

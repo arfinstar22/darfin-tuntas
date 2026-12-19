@@ -2,9 +2,10 @@ import { SUBJECT_BY_ID } from '../../config.js';
 import { utbkTemplates } from './utbk.js';
 import { cpnsTemplates } from './cpns.js';
 import { tkaTemplates } from './tka.js';
+import { smpTemplates } from './smp.js';
 
 export const CORE_SEEDS = 75;
-export const GENERATOR_TEMPLATES = [...utbkTemplates, ...cpnsTemplates, ...tkaTemplates];
+export const GENERATOR_TEMPLATES = [...utbkTemplates, ...cpnsTemplates, ...tkaTemplates, ...smpTemplates];
 export const GENERATED_TOTAL = GENERATOR_TEMPLATES.reduce((sum, t) => sum + t.count, 0);
 export const GENERATED_CORE_TOTAL = CORE_SEEDS * GENERATOR_TEMPLATES.length;
 export const GENERATED_LAZY_TOTAL = GENERATED_TOTAL - GENERATED_CORE_TOTAL;

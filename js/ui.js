@@ -41,6 +41,8 @@ const PATHS = {
   medal: '<circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 7 5-2.5 5 2.5-1.5-7"/>',
   device: '<rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/>',
   compass: '<circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5 5-2Z"/>',
+  bookOpen: '<path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H11v17H4.5A2.5 2.5 0 0 0 2 22V5.5Z"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H13v17h6.5A2.5 2.5 0 0 1 22 22V5.5Z"/>',
+  school: '<path d="m3 9 9-5 9 5-9 5-9-5Z"/><path d="M7 11.5V16c2.5 2 7.5 2 10 0v-4.5"/><path d="M21 9v6"/>',
 };
 
 export function icon(name, size = 20, extraClass = '') {

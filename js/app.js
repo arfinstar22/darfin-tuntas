@@ -38,6 +38,7 @@ import {
 } from './views/home.js';
 import { renderQuiz, renderResult } from './views/study.js';
 import { renderStats } from './views/stats.js';
+import { renderMateri } from './views/materials.js';
 
 const app = document.getElementById('app');
 
@@ -67,7 +68,7 @@ function parseRoute() {
   const raw = location.hash.replace(/^#\/?/, '');
   const [name, param] = raw.split('/').filter(Boolean);
   if (!name) return { name: 'home', param: null };
-  const known = ['bank', 'tryout', 'quiz', 'result', 'bookmarks', 'stats', 'settings'];
+  const known = ['bank', 'materi', 'tryout', 'quiz', 'result', 'bookmarks', 'stats', 'settings'];
   if (!known.includes(name)) return { name: 'notfound', param: null };
   return { name, param: param ? decodeURIComponent(param) : null };
 }
@@ -130,6 +131,9 @@ function render(scrollTop = true) {
       break;
     case 'bookmarks':
       content = renderBookmarks(state, ui);
+      break;
+    case 'materi':
+      content = renderMateri(state, route.param);
       break;
     case 'tryout':
       content = renderTryout(state, ui);

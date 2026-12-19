@@ -88,10 +88,11 @@ test('core bank contains the extra curated questions and 1,500 generator seeds',
 test('catalog totals match core plus lazy generator variants', () => {
   assert.equal(TOTAL_QUESTIONS, QUESTIONS.length + GENERATED_LAZY_TOTAL);
   assert.ok(TOTAL_QUESTIONS >= 100000, `catalog too small: ${TOTAL_QUESTIONS}`);
-  assert.equal(TOTAL_QUESTIONS, 120419);
+  assert.equal(TOTAL_QUESTIONS, 162599);
 
   const byExam = totalCountByExam();
-  assert.deepEqual(Object.keys(byExam).sort(), ['CPNS', 'TKA', 'UTBK']);
+  assert.deepEqual(Object.keys(byExam).sort(), ['CPNS', 'SMP', 'TKA', 'UTBK']);
+  assert.equal(byExam.SMP, 42180);
   let examSum = 0;
   for (const exam of EXAM_LIST) {
     const coreCount = questionsByExam(exam.id).length;

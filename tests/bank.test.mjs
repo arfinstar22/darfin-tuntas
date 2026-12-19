@@ -8,9 +8,9 @@ test('bankPage default paginates the full catalog with interleaved core and lazy
   const page = bankPage({});
   assert.equal(page.items.length, 12);
   assert.equal(page.coreTotal, QUESTIONS.length);
-  assert.equal(page.lazyTotal, 118500);
+  assert.equal(page.lazyTotal, 159975);
   assert.equal(page.total, TOTAL_QUESTIONS);
-  assert.equal(page.total, 120419);
+  assert.equal(page.total, 162599);
   assert.equal(page.shown, 12);
   assert.equal(page.hasMore, true);
   const ids = page.items.map((q) => q.id);

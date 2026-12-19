@@ -46,8 +46,16 @@ const FULL_SECTION_COUNTS = {
     'utbk-pm': 12,
   },
   TKA: { 'tka-mat': 10, 'tka-ind': 10, 'tka-ing': 10, 'tka-pen': 10 },
+  SMP: {
+    'smp-mat': 12,
+    'smp-ind': 12,
+    'smp-ing': 12,
+    'smp-ipa': 12,
+    'smp-ips': 12,
+    'smp-ppkn': 12,
+  },
 };
-const FULL_TOTALS = { CPNS: 110, UTBK: 84, TKA: 40 };
+const FULL_TOTALS = { CPNS: 110, UTBK: 84, TKA: 40, SMP: 72 };
 
 test('question counts and exam durations match the configured catalog', () => {
   const counts = countQuestionsByExam();
@@ -59,6 +67,7 @@ test('question counts and exam durations match the configured catalog', () => {
   assert.equal(examDurationMinutes('CPNS'), 100);
   assert.equal(examDurationMinutes('UTBK'), EXAMS.UTBK.subjects.reduce((s, x) => s + x.minutes, 0));
   assert.equal(examDurationMinutes('TKA'), EXAMS.TKA.subjects.reduce((s, x) => s + x.minutes, 0));
+  assert.equal(examDurationMinutes('SMP'), 100);
 });
 
 test('packagesForExam builds full simulations and ≤15-question subject packages from the catalog', () => {
@@ -111,6 +120,23 @@ test('packagesForExam builds full simulations and ≤15-question subject package
   assert.equal(packageById('nope'), null);
 });
 
+test('SMP packages include a 72-question 100-minute simulation and six 15-question subject packages', () => {
+  const packages = packagesForExam('SMP');
+  assert.equal(packages.length, 7);
+  const full = packages[0];
+  assert.equal(full.id, 'SMP-full');
+  assert.equal(full.questionIds.length, 72);
+  assert.equal(full.durationMin, 100);
+  for (const subject of EXAMS.SMP.subjects) {
+    const count = full.questionIds.filter((id) => getQuestionById(id).subject === subject.id).length;
+    assert.equal(count, 12, subject.id);
+    const pkg = packages.find((p) => p.id === subject.id);
+    assert.ok(pkg, `missing package ${subject.id}`);
+    assert.equal(pkg.kind, 'subject');
+    assert.equal(pkg.questionIds.length, 15, subject.id);
+  }
+});
+
 test('CPNS full simulation scores 550 when every answer is correct', () => {
   const pkg = packageById('CPNS-full');
   assert.equal(pkg.questionIds.length, 110);
@@ -148,7 +174,7 @@ test('sessionFromPackage copies package settings into a timed session', () => {
   assert.equal(sessionQuestions(session).length, 110);
 });
 
-test('makeDailySession picks 10 unique catalog questions across exams', () => {
+test('makeDailySession picks 10 unique catalog questions across four exams', () => {
   const session = makeDailySession();
   assert.equal(session.kind, 'daily');
   assert.equal(session.examId, null);
@@ -157,11 +183,12 @@ test('makeDailySession picks 10 unique catalog questions across exams', () => {
   assert.equal(new Set(session.questionIds).size, 10);
   assert.equal(session.durationSec, 15 * 60);
   assert.ok(session.questionIds.every((id) => getQuestionById(id)), 'daily ids must resolve');
-  const counts = { UTBK: 0, CPNS: 0, TKA: 0 };
+  const counts = { UTBK: 0, CPNS: 0, TKA: 0, SMP: 0 };
   for (const id of session.questionIds) counts[getQuestionById(id).exam]++;
-  assert.equal(counts.UTBK, 5);
-  assert.equal(counts.CPNS, 3);
+  assert.equal(counts.UTBK, 4);
+  assert.equal(counts.CPNS, 2);
   assert.equal(counts.TKA, 2);
+  assert.equal(counts.SMP, 2);
 });
 
 test('bookmark and topic sessions filter question ids safely, including lazy generator ids', () => {

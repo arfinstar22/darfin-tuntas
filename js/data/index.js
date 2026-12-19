@@ -2,6 +2,7 @@ import { SUBJECT_BY_ID } from '../config.js';
 import { utbkQuestions } from './utbk.js';
 import { cpnsQuestions } from './cpns.js';
 import { tkaQuestions } from './tka.js';
+import { smpQuestions } from './smp.js';
 import { extraQuestions } from './extra.js';
 import {
   CORE_SEEDS,
@@ -16,6 +17,7 @@ export const QUESTIONS = [
   ...utbkQuestions,
   ...cpnsQuestions,
   ...tkaQuestions,
+  ...smpQuestions,
   ...extraQuestions,
   ...generatedCoreQuestions(),
 ];

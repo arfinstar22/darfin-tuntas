@@ -144,6 +144,61 @@ export const EXAMS = {
       },
     ],
   },
+  SMP: {
+    id: 'SMP',
+    name: 'SMP/MTs',
+    short: 'SMP',
+    kicker: 'Ujian Sekolah & TKA SMP',
+    description:
+      'Latihan enam mapel SMP/MTs: Matematika, Bahasa Indonesia, Bahasa Inggris, IPA, IPS, dan Pendidikan Pancasila.',
+    color: '#0369A1',
+    tint: '#E0F2FE',
+    scoring: 'persen',
+    subjects: [
+      {
+        id: 'smp-mat',
+        code: 'MAT',
+        name: 'Matematika',
+        desc: 'Bilangan, aljabar, geometri, data, dan peluang.',
+        minutes: 20,
+      },
+      {
+        id: 'smp-ind',
+        code: 'IND',
+        name: 'Bahasa Indonesia',
+        desc: 'Membaca teks, ejaan, dan struktur kebahasaan.',
+        minutes: 20,
+      },
+      {
+        id: 'smp-ing',
+        code: 'ING',
+        name: 'Bahasa Inggris',
+        desc: 'Vocabulary, tenses, reading, dan jenis teks.',
+        minutes: 16,
+      },
+      {
+        id: 'smp-ipa',
+        code: 'IPA',
+        name: 'IPA',
+        desc: 'Gerak, pengukuran, sistem organ, ekosistem, listrik, dan magnet.',
+        minutes: 16,
+      },
+      {
+        id: 'smp-ips',
+        code: 'IPS',
+        name: 'IPS',
+        desc: 'Peta, sejarah Indonesia, ekonomi, dan interaksi sosial.',
+        minutes: 16,
+      },
+      {
+        id: 'smp-ppkn',
+        code: 'PPKn',
+        name: 'Pendidikan Pancasila',
+        desc: 'Pancasila, norma, konstitusi, keberagaman, dan hak kewajiban.',
+        minutes: 12,
+      },
+    ],
+  },
 };
 
 export const EXAM_LIST = Object.values(EXAMS);

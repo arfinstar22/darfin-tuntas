@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Darfin Tuntas — Latihan UTBK, CPNS SKD & TKA",
+  "name": "Darfin Tuntas — Latihan UTBK, CPNS SKD, TKA & SMP",
   "short_name": "Darfin Tuntas",
-  "description": "Latihan soal UTBK-SNBT, CPNS SKD, dan TKA SMA gratis dengan simulasi timer, pembahasan, analisis skor, dan mode offline.",
+  "description": "Latihan soal UTBK-SNBT, CPNS SKD, TKA SMA, dan SMP/MTs gratis dengan simulasi timer, pembahasan, materi SMP, analisis skor, dan mode offline.",
   "lang": "id",
   "dir": "ltr",
   "start_url": "./",

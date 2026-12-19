@@ -1,7 +1,7 @@
 {
   "name": "darfin-tuntas",
   "version": "1.0.0",
-  "description": "Darfin Tuntas — latihan UTBK-SNBT, CPNS SKD, dan TKA gratis, offline-ready, tanpa akun.",
+  "description": "Darfin Tuntas — latihan UTBK-SNBT, CPNS SKD, TKA, dan SMP/MTs gratis, offline-ready, tanpa akun.",
   "type": "module",
   "private": true,
   "scripts": {
