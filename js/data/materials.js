@@ -3,6 +3,552 @@
 
 export const MATERIALS = [
   {
+    subjectId: 'utbk-pu',
+    title: 'Penalaran Umum',
+    summary:
+      'Materi inti penalaran deduktif, pola bilangan dan huruf, evaluasi argumen, serta logika posisi dan interpretasi data.',
+    topics: [
+      {
+        id: 'utbk-pu-deduktif',
+        title: 'Penalaran deduktif & silogisme',
+        summary:
+          'Tarik simpulan yang pasti benar dari premis umum dan premis khusus menggunakan aturan logika.',
+        points: [
+          'Silogisme kategoris: jika semua A adalah B dan x adalah A, maka x adalah B.',
+          'Modus ponens: jika p maka q, dan p benar, maka q pasti benar.',
+          'Modus tollens: jika p maka q, dan q salah, maka p salah.',
+          'Hindari simpulan yang menambah informasi atau memakai kata semua, selalu, dan pasti tanpa dasar premis.',
+        ],
+        formula: 'Semua A adalah B; x ∈ A ⇒ x ∈ B',
+        example:
+          'Semua mamalia bernapas dengan paru-paru. Paus mamalia, jadi paus bernapas dengan paru-paru.',
+        strategy:
+          'Ubah premis menjadi bentuk simbolis, lalu cari opsi yang hanya mengikuti premis tanpa asumsi tambahan.',
+        practiceTopic: 'Silogisme',
+      },
+      {
+        id: 'utbk-pu-induktif',
+        title: 'Pola bilangan & huruf',
+        summary:
+          'Temukan aturan pembentuk barisan angka atau huruf, lalu tentukan suku berikutnya dengan konsisten.',
+        points: [
+          'Periksa selisih antarsuku untuk barisan aritmetika dan periksa rasio untuk barisan geometri.',
+          'Waspadai pola bertingkat, misalnya selisih yang membentuk barisan baru atau pola kuadrat.',
+          'Pada pola huruf, ubah huruf menjadi angka urut A = 1 hingga Z = 26 untuk melihat selisihnya.',
+          'Uji pola yang ditemukan pada dua atau tiga suku terakhir sebelum memilih jawaban.',
+        ],
+        formula: 'Aritmetika: Uₙ = a + (n − 1)b; Geometri: Uₙ = a · rⁿ⁻¹',
+        example:
+          'Barisan 3, 5, 9, 17, ... berselisih 2, 4, 8, sehingga suku berikutnya 17 + 16 = 33.',
+        strategy:
+          'Tulis selisih atau rasio di bawah barisan, dan jangan berhenti pada dugaan pertama sebelum menguji semua suku.',
+        practiceTopic: 'Pola bilangan',
+      },
+      {
+        id: 'utbk-pu-argumen',
+        title: 'Analisis & evaluasi argumen',
+        summary:
+          'Kenali klaim, bukti, dan asumsi dalam argumen untuk melemahkan, menguatkan, atau menemukan simpulan yang aman.',
+        points: [
+          'Pisahkan klaim utama dari bukti pendukung sebelum menilai kekuatan argumen.',
+          'Opsi yang melemahkan biasanya menunjukkan tanda hubung sebab-akibat yang salah, data pembanding, atau faktor lain yang lebih dominan.',
+          'Opsi yang menguatkan memberikan bukti tambahan yang searah dengan klaim atau menghapus penjelasan alternatif.',
+          'Asumsi adalah pernyataan tersembunyi yang harus benar agar argumen berlaku; pilih yang paling diperlukan.',
+        ],
+        formula: 'Klaim + bukti + asumsi tersembunyi ⇒ kesimpulan',
+        example:
+          'Argumen “kebijakan gagal karena penurunan hanya 4%” dilemahkan jika target awal memang 4% atau data tiga bulan belum cukup.',
+        strategy:
+          'Tentukan dulu apakah soal meminta melemahkan, menguatkan, atau mencari asumsi, lalu evaluasi setiap opsi terhadap klaim utama.',
+        practiceTopic: 'Melemahkan argumen',
+      },
+      {
+        id: 'utbk-pu-posisi',
+        title: 'Logika posisi & interpretasi data',
+        summary:
+          'Susun posisi orang atau benda dari syarat berurutan, dan baca tabel serta grafik untuk menarik simpulan tepat.',
+        points: [
+          'Buat sketsa baris, tabel, atau daftar posisi kosong, lalu isi syarat yang paling pasti lebih dulu.',
+          'Syarat negatif seperti “tidak bersebelahan” atau “bukan di ujung” membantu mempersempit kemungkinan.',
+          'Pada interpretasi data, cek satuan, tahun, dan kategori yang dibandingkan sebelum menghitung selisih atau persentase.',
+          'Simpulan harus didukung data, bukan sekadar masuk akal secara umum.',
+        ],
+        formula: 'Persentase perubahan = (nilai baru − nilai lama) ÷ nilai lama × 100%',
+        example:
+          'Lima siswa duduk berjajar dengan C di tengah; menempatkan syarat A di kiri C dan B di ujung kanan menentukan posisi E di ujung kiri.',
+        strategy:
+          'Gambar posisi atau tabel sederhana dan uji setiap opsi terhadap semua syarat, bukan hanya satu syarat.',
+        practiceTopic: 'Logika posisi',
+      },
+    ],
+  },
+  {
+    subjectId: 'utbk-ppu',
+    title: 'Pengetahuan & Pemahaman Umum',
+    summary:
+      'Materi inti relasi makna, kata baku dan morfologi, kalimat efektif, serta idiom, majas, dan wawasan umum.',
+    topics: [
+      {
+        id: 'utbk-ppu-makna',
+        title: 'Relasi makna & sinonim/antonim',
+        summary:
+          'Bedakan sinonim, antonim, hiponim, dan hubungan makna kata lain untuk memilih padanan paling tepat.',
+        points: [
+          'Sinonim adalah kata dengan makna sama atau sangat dekat, misalnya proliferasi = perkembangbiakan.',
+          'Antonim adalah lawan makna, misalnya sekuler berantonim dengan rohani dalam konteks keagamaan.',
+          'Hiponim adalah kata yang maknanya termasuk dalam kata lain yang lebih umum, misalnya mawar termasuk bunga.',
+          'Perhatikan kelas kata dan konteks kalimat agar padanan tidak melenceng dari makna aslinya.',
+        ],
+        example: 'Kata “abundant” bersinonim dengan plentiful dan bermakna melimpah.',
+        strategy:
+          'Tentukan kelas kata dan konteks penggunaan, lalu eliminasi opsi yang maknanya terlalu jauh atau hanya mirip bunyinya.',
+        practiceTopic: 'Relasi makna',
+      },
+      {
+        id: 'utbk-ppu-kata',
+        title: 'Kata baku, morfologi, & ejaan',
+        summary:
+          'Pahami kata baku, perubahan bentuk imbuhan, dan penulisan kata depan sesuai kaidah bahasa Indonesia.',
+        points: [
+          'Kata baku mengikuti KBBI, misalnya praktik, izin, objek, dan analisis.',
+          'Awalan me- berubah bentuk sesuai huruf awal kata dasar, misalnya membaca, menulis, dan mengolah.',
+          'Kata depan di dan ke ditulis terpisah saat menunjukkan tempat, tetapi menempel pada kata kerja pasif atau keterangan arah.',
+          'Tanda hubung dan kata ulang ditulis sesuai kaidah, misalnya siswa-siswa dan terus-menerus.',
+        ],
+        formula: 'me- + baca → membaca; me- + tulis → menulis',
+        example:
+          'Penulisan yang tepat adalah “Kami berangkat ke sekolah pagi-pagi”, bukan “kesekolah”.',
+        strategy:
+          'Baca opsi kata per kata dan ingat daftar kata baku serta aturan imbuhan yang sering muncul di soal PPU.',
+        practiceTopic: 'Kata baku',
+      },
+      {
+        id: 'utbk-ppu-kalimat',
+        title: 'Kalimat efektif & kata depan',
+        summary:
+          'Kenali ciri kalimat efektif, perbaiki pemborosan kata, dan gunakan kata depan serta tanda baca secara tepat.',
+        points: [
+          'Kalimat efektif memiliki subjek dan predikat jelas serta tidak mengulang makna yang sama.',
+          'Hindari pemborosan seperti para siswa-siswa, saling tolong-menolong, dan sangat banyak sekali.',
+          'Kata depan ke dan di ditulis terpisah saat menyatakan tempat, misalnya ke perpustakaan dan di kelas.',
+          'Pilihan yang benar mempertahankan makna asli kalimat sambil menghapus kata yang mubazir.',
+        ],
+        formula: 'Kalimat efektif = subjek jelas + predikat jelas + hemat kata + logis',
+        example:
+          '“Para siswa diharapkan hadir tepat waktu” lebih efektif daripada “Para siswa-siswa diharapkan untuk hadir tepat waktu”.',
+        strategy:
+          'Coret kata yang maknanya berulang atau bertumpuk, lalu periksa apakah kalimat tetap memiliki subjek dan predikat.',
+        practiceTopic: 'Kalimat efektif',
+      },
+      {
+        id: 'utbk-ppu-idiom',
+        title: 'Ungkapan, majas, & wawasan umum',
+        summary:
+          'Pahami makna idiom, jenis majas, dan wawasan kebangsaan dasar yang sering muncul di soal PPU.',
+        points: [
+          'Idiom adalah gabungan kata dengan makna kiasan yang tidak dapat diartikan per kata, misalnya kambing hitam berarti orang yang disalahkan.',
+          'Metafora membandingkan tanpa kata pembanding, sedangkan simile memakai seperti, bagai, atau daripada.',
+          'Personifikasi memberikan sifat manusia kepada benda atau alam, misalnya angin berbisik.',
+          'Wawasan kebangsaan mencakup lembaga negara dan tugasnya, misalnya KPU menyelenggarakan pemilu dan Bawaslu mengawasi pemilu.',
+        ],
+        formula: 'Metafora: A adalah B; Simile: A seperti B; Personifikasi: benda berperilaku manusia',
+        example:
+          'Kalimat “Angin membisikkan rahasia di telinga malam” menggunakan majas personifikasi.',
+        strategy:
+          'Ingat ciri khas tiap majas dan makna tetap idiom, lalu cocokkan istilah wawasan umum dengan tugas lembaga yang disebut.',
+        practiceTopic: 'Idiom',
+      },
+    ],
+  },
+  {
+    subjectId: 'utbk-pbm',
+    title: 'Pemahaman Bacaan & Menulis',
+    summary:
+      'Materi inti gagasan utama, simpulan dan sikap penulis, rujukan kata dan konjungsi, serta penyuntingan kalimat.',
+    topics: [
+      {
+        id: 'utbk-pbm-gagasan',
+        title: 'Gagasan utama & tujuan paragraf',
+        summary:
+          'Temukan inti bacaan dan tujuan penulis dengan mengenali kalimat utama serta pola pengembangan paragraf.',
+        points: [
+          'Gagasan utama sering ada di kalimat pertama atau terakhir, lalu diperjelas kalimat lain.',
+          'Bedakan gagasan utama dari informasi pendukung seperti contoh, angka, atau kutipan.',
+          'Tujuan paragraf dapat berupa menjelaskan, membujuk, membuktikan, atau menceritakan.',
+          'Pilih opsi yang mencakup inti seluruh paragraf, bukan hanya satu detail.',
+        ],
+        example:
+          'Paragraf tentang bank sampah yang mengurangi sampah plastik 40% memiliki gagasan utama keberhasilan bank sampah.',
+        strategy:
+          'Baca kalimat pertama dan terakhir, tulis inti dalam lima kata, lalu cari opsi yang paling dekat dengan inti tersebut.',
+        practiceTopic: 'Gagasan utama',
+      },
+      {
+        id: 'utbk-pbm-simpulan',
+        title: 'Simpulan, sikap, & tanggapan penulis',
+        summary:
+          'Tarik simpulan yang didukung teks dan kenali sikap atau tanggapan penulis terhadap isu yang dibahas.',
+        points: [
+          'Simpulan yang tepat merupakan gabungan beberapa informasi teks, bukan hafalan atau pendapat pribadi.',
+          'Opsi yang terlalu mutlak seperti semua, selalu, tidak pernah, atau satu-satunya biasanya salah.',
+          'Sikap penulis dikenali dari pilihan kata yang memuji, mengkritik, mendukung, atau meragukan.',
+          'Tanggapan harus sesuai konteks teks, termasuk nada dan tujuan penulis.',
+        ],
+        example:
+          'Jika teks menyebut penurunan polusi baru 4% dan angkutan umum belum memadai, simpulannya efektivitas kebijakan bergantung pada kesiapan angkutan umum.',
+        strategy:
+          'Simpulkan dari kalimat kunci teks, lalu buang opsi yang menambah informasi baru atau memakai kata mutlak.',
+        practiceTopic: 'Simpulan teks',
+      },
+      {
+        id: 'utbk-pbm-rujukan',
+        title: 'Rujukan kata & konjungsi',
+        summary:
+          'Tentukan kata yang dirujuk oleh pronomina atau frasa dan pahami hubungan antarklausa melalui konjungsi.',
+        points: [
+          'Kata ganti ini, itu, mereka, dan hal tersebut merujuk pada kata atau frasa terdekat yang sesuai jenis dan jumlahnya.',
+          'Uji rujukan dengan mengganti kata ganti memakai calon rujukan di dalam kalimat.',
+          'Konjungsi seperti namun, karena itu, selain itu, dan sebagai akibatnya menandai hubungan pertentangan, sebab-akibat, atau penambahan.',
+          'Konjungsi yang tepat membuat hubungan logis antarkalimat menjadi jelas dan padu.',
+        ],
+        example:
+          'Pada kalimat “Warga membawa botol ke pusat daur ulang, tempat botol itu dibersihkan”, rujukan “itu” adalah botol.',
+        strategy:
+          'Baca satu kalimat sebelum dan sesudah kata rujukan, lalu periksa apakah penggantian menghasilkan kalimat yang logis.',
+        practiceTopic: 'Rujukan kata',
+      },
+      {
+        id: 'utbk-pbm-penyuntingan',
+        title: 'Penyuntingan kalimat & ejaan',
+        summary:
+          'Perbaiki kalimat tidak padu, pilihan kata, ejaan, dan konjungsi agar teks menjadi efektif dan mudah dipahami.',
+        points: [
+          'Kalimat padu memiliki satu gagasan utama, subjek dan predikat jelas, serta hubungan antarbagian logis.',
+          'Ejaan yang perlu dicek meliputi huruf kapital, tanda koma, kata depan, dan penulisan kata baku.',
+          'Konjungsi yang tepat memperbaiki hubungan sebab-akibat, pertentangan, atau penambahan yang rancu.',
+          'Penyuntingan tidak mengubah makna asli kalimat dan tidak menambah informasi baru.',
+        ],
+        example:
+          'Kalimat “Kami membeli buku, pensil, dan penghapus” memakai koma perincian dan konjungsi dan secara tepat.',
+        strategy:
+          'Baca kalimat lengkap, temukan bagian yang tidak logis atau boros, lalu pilih opsi yang paling sedikit mengubah makna.',
+        practiceTopic: 'Kalimat padu',
+      },
+    ],
+  },
+  {
+    subjectId: 'utbk-pk',
+    title: 'Pengetahuan Kuantitatif',
+    summary:
+      'Materi inti aljabar dan fungsi, persamaan kuadrat dan pertidaksamaan, geometri dan aritmetika sosial, serta statistika dan peluang.',
+    topics: [
+      {
+        id: 'utbk-pk-aljabar',
+        title: 'Aljabar & fungsi',
+        summary:
+          'Selesaikan persamaan, pertidaksamaan, operasi fungsi, dan keterbagian dengan manipulasi aljabar yang rapi.',
+        points: [
+          'Operasi pada satu ruas persamaan harus dilakukan juga pada ruas lainnya.',
+          'Jika mengalikan atau membagi pertidaksamaan dengan bilangan negatif, arah tanda pertidaksamaan dibalik.',
+          'Nilai fungsi f(c) dicari dengan mengganti x dengan c, bukan mengalikan f dengan c.',
+          'Untuk keterbagian, gunakan sisa pembagian dan faktor persekutuan untuk menyederhanakan soal.',
+        ],
+        formula: 'ax + b = c ⇒ x = (c − b) / a, a ≠ 0',
+        example: 'Jika 2(x − 3) = 10, maka x − 3 = 5 sehingga x = 8.',
+        strategy:
+          'Tulis informasi yang diketahui, pilih manipulasi paling sederhana, lalu substitusikan hasil ke persamaan awal untuk mengecek.',
+        practiceTopic: 'Aljabar',
+      },
+      {
+        id: 'utbk-pk-kuadrat',
+        title: 'Persamaan kuadrat & pertidaksamaan',
+        summary:
+          'Gunakan pemfaktoran, rumus kuadrat, jumlah dan hasil kali akar, serta garis bilangan untuk menyelesaikan pertidaksamaan.',
+        points: [
+          'Bentuk ax² + bx + c = 0 dapat diselesaikan dengan pemfaktoran atau rumus kuadrat.',
+          'Jumlah akar x₁ + x₂ = −b/a dan hasil kali akar x₁ × x₂ = c/a.',
+          'Nilai x₁² + x₂² = (x₁ + x₂)² − 2x₁x₂ tanpa perlu mencari akar satu per satu.',
+          'Pertidaksamaan kuadrat diselesaikan dengan mencari akar pembuat nol lalu menguji tanda pada interval garis bilangan.',
+        ],
+        formula: 'x = (−b ± √(b² − 4ac)) / 2a',
+        example:
+          'Untuk x² − x − 6 < 0, akar pembuat nolnya −2 dan 3, sehingga himpunan penyelesaiannya −2 < x < 3.',
+        strategy:
+          'Faktorkan lebih dulu bila mudah, gunakan rumus kuadrat bila tidak, dan selalu cek tanda pertidaksamaan pada garis bilangan.',
+        practiceTopic: 'Persamaan kuadrat',
+      },
+      {
+        id: 'utbk-pk-geometri',
+        title: 'Geometri & aritmetika sosial',
+        summary:
+          'Hitung luas, keliling, volume, Pythagoras, persentase, diskon, dan perbandingan dalam soal kontekstual.',
+        points: [
+          'Luas segitiga = ½ × alas × tinggi; luas lingkaran = π × r²; volume kubus = s³ dan balok = p × l × t.',
+          'Teorema Pythagoras c² = a² + b² berlaku untuk segitiga siku-siku dengan c sisi miring.',
+          'Diskon bertingkat dihitung berurutan, bukan dijumlahkan langsung, misalnya diskon 20% lalu 10%.',
+          'Perbandingan berbalik nilai berlaku jika hasil kali dua besaran tetap, misalnya banyak pekerja dan lama pekerjaan.',
+        ],
+        formula: 'c² = a² + b²; diskon akhir = harga × (1 − d₁) × (1 − d₂)',
+        example:
+          'Segitiga siku-siku dengan sisi tegak 6 cm dan 8 cm memiliki luas ½ × 6 × 8 = 24 cm².',
+        strategy:
+          'Sketsa bangun, tulis satuan yang sama, lalu pecah soal kontekstual menjadi langkah hitung sederhana sebelum memilih opsi.',
+        practiceTopic: 'Geometri',
+      },
+      {
+        id: 'utbk-pk-statistika',
+        title: 'Statistika, peluang, & pencacahan',
+        summary:
+          'Hitung ukuran pemusatan, peluang kejadian, dan banyak susunan menggunakan kaidah pencacahan.',
+        points: [
+          'Rata-rata = jumlah data ÷ banyak data; median adalah nilai tengah data terurut; modus adalah nilai paling sering muncul.',
+          'Selisih rata-rata dan median dihitung setelah keduanya ditemukan dengan satuan data yang sama.',
+          'Peluang kejadian = banyak hasil yang diharapkan ÷ banyak seluruh kemungkinan.',
+          'Kaidah pencacahan memakai aturan perkalian, permutasi jika urutan penting, dan kombinasi jika urutan tidak penting.',
+        ],
+        formula: 'Mean = Σx / n; P(A) = n(A) / n(S)',
+        example:
+          'Dua dadu dilempar; ada 5 pasangan berjumlah 8 dari 36 kemungkinan, sehingga peluangnya 5/36.',
+        strategy:
+          'Daftar atau hitung seluruh kemungkinan secara sistematis, sederhanakan pecahan peluang, dan cek apakah urutan susunan diperhitungkan.',
+        practiceTopic: 'Statistika',
+      },
+    ],
+  },
+  {
+    subjectId: 'utbk-lbi',
+    title: 'Literasi Bahasa Indonesia',
+    summary:
+      'Materi inti gagasan utama dan inferensi, rujukan dan hubungan antarkalimat, fungsi data, serta evaluasi dan rekomendasi teks.',
+    topics: [
+      {
+        id: 'utbk-lbi-gagasan',
+        title: 'Gagasan utama & inferensi teks',
+        summary:
+          'Temukan inti bacaan dan tarik inferensi yang didukung bukti teks, termasuk informasi tersirat.',
+        points: [
+          'Gagasan utama bacaan mencakup seluruh isi teks, bukan hanya detail di satu kalimat.',
+          'Inferensi adalah simpulan yang tidak ditulis langsung tetapi didukung bukti teks.',
+          'Opsi yang memakai kata mutlak atau menambah informasi di luar teks biasanya tidak tepat.',
+          'Tandai kata kunci pertanyaan dan cari kalimat pendukungnya sebelum memilih jawaban.',
+        ],
+        example:
+          'Teks yang menyebut penurunan polusi hanya 4% dan angkutan umum belum memadai mendukung inferensi bahwa kebijakan belum efektif.',
+        strategy:
+          'Baca seluruh teks cepat untuk inti, lalu baca pertanyaan dan cocokkan setiap opsi dengan bukti teks.',
+        practiceTopic: 'Gagasan utama',
+      },
+      {
+        id: 'utbk-lbi-rujukan',
+        title: 'Rujukan & hubungan antarkalimat',
+        summary:
+          'Tentukan rujukan kata ganti dan pahami hubungan logis antarkalimat melalui konjungsi serta kata penghubung.',
+        points: [
+          'Pronomina seperti ia, mereka, ini, itu, dan tersebut merujuk pada kata atau frasa yang disebut sebelumnya.',
+          'Ganti kata rujukan dengan calon rujukan untuk menguji apakah makna kalimat tetap masuk akal.',
+          'Hubungan antarkalimat dapat berupa sebab-akibat, pertentangan, penambahan, contoh, atau urutan waktu.',
+          'Konjungsi seperti namun, karena itu, dan sementara itu menandai jenis hubungan yang berbeda.',
+        ],
+        example:
+          'Kata “itu” pada “kebijakan itu menuai kritik” merujuk pada kebijakan yang baru disebut di kalimat sebelumnya.',
+        strategy:
+          'Lihat kalimat sebelum dan sesudah rujukan, lalu cocokkan jenis hubungan logis dengan konjungsi atau kata penghubung yang tersedia.',
+        practiceTopic: 'Rujukan',
+      },
+      {
+        id: 'utbk-lbi-data',
+        title: 'Fungsi data & tujuan penulis',
+        summary:
+          'Pahami mengapa data, angka, atau penelitian digunakan penulis dan apa tujuan penulis menyajikan teks.',
+        points: [
+          'Data dalam teks berfungsi menguatkan klaim, memberi bukti, membandingkan, atau menunjukkan tren.',
+          'Angka yang disebut penulis harus dibaca bersama satuan, waktu, dan objek yang dibandingkan.',
+          'Tujuan penulis dapat berupa menginformasikan, meyakinkan, mengkritik, atau merekomendasikan.',
+          'Bedakan klaim penulis dari data pendukung; keduanya harus saling mendukung.',
+        ],
+        example:
+          'Survei terhadap 1.500 pedagang digunakan untuk menguatkan argumen bahwa faktor nonfisik lebih menentukan kunjungan pembeli.',
+        strategy:
+          'Tanyakan apa yang ingin dibuktikan penulis dengan data tersebut, lalu pilih opsi yang menjelaskan fungsi data sesuai konteks teks.',
+        practiceTopic: 'Fungsi data',
+      },
+      {
+        id: 'utbk-lbi-rekomendasi',
+        title: 'Evaluasi, rekomendasi, & tanggapan',
+        summary:
+          'Nilai ketepatan rekomendasi atau tanggapan terhadap teks berdasarkan bukti dan tujuan penulis.',
+        points: [
+          'Rekomendasi yang tepat menjawab masalah utama teks dan didukung alasan yang disebutkan.',
+          'Opsi yang terlalu umum, terlalu ekstrem, atau tidak relevan dengan isi teks tidak dipilih.',
+          'Tanggapan kritis harus menghormati isi teks dan menjelaskan setuju atau tidak setuju beserta alasannya.',
+          'Perhatikan kata kunci seperti sebaiknya, perlu, atau disarankan yang menandai rekomendasi.',
+        ],
+        example:
+          'Karena survei menunjukkan faktor nonfisik penting, rekomendasi yang tepat adalah melibatkan pedagang sejak awal dalam revitalisasi pasar.',
+        strategy:
+          'Hubungkan rekomendasi dengan masalah dan bukti dalam teks, lalu eliminasi opsi yang tidak didukung isi bacaan.',
+        practiceTopic: 'Rekomendasi',
+      },
+    ],
+  },
+  {
+    subjectId: 'utbk-lbing',
+    title: 'Literasi Bahasa Inggris',
+    summary:
+      'Materi inti main idea and detail, vocabulary in context and inference, tone, serta strategi membaca teks bahasa Inggris.',
+    topics: [
+      {
+        id: 'utbk-lbing-main',
+        title: 'Main idea & detail',
+        summary:
+          'Find the main idea and specific details of English passages by locating topic sentences and supporting facts.',
+        points: [
+          'The main idea is the central point covering the whole passage, not just one supporting detail.',
+          'Topic sentences often appear at the beginning or end of a paragraph.',
+          'For detail questions, scan for keywords from the question and read the surrounding sentence carefully.',
+          'Beware of options that are too broad, too narrow, or contradict the passage.',
+        ],
+        example:
+          'A passage about food waste in rich and poor countries has the main idea that solutions must depend on local causes.',
+        strategy:
+          'Read the first and last sentences for the main idea, then scan for exact keywords when answering detail questions.',
+        practiceTopic: 'Main idea',
+      },
+      {
+        id: 'utbk-lbing-infer',
+        title: 'Vocabulary in context & inference',
+        summary:
+          'Use context clues to guess word meanings and make logical inferences supported by evidence in the passage.',
+        points: [
+          'Word meaning can be guessed from surrounding sentences, contrast clues, examples, or punctuation.',
+          'An inference is a logical conclusion supported by clues in the text, not personal opinion.',
+          'Check whether the inferred meaning fits the sentence and fits the overall idea of the passage.',
+          'Eliminate options that are too extreme or unrelated to the context.',
+        ],
+        example:
+          'If a passage says waste is “burdensome”, the context of pollution and cost suggests the meaning is causing a problem or burden.',
+        strategy:
+          'Replace the word with each option in the sentence, and for inference questions point to the exact sentence that supports the answer.',
+        practiceTopic: 'Vocabulary in context',
+      },
+      {
+        id: 'utbk-lbing-tone',
+        title: 'Tone & sikap penulis',
+        summary:
+          'Identify the author tone and attitude by examining word choice, examples, and how the author frames the issue.',
+        points: [
+          'Tone is the author attitude toward the subject, such as objective, critical, supportive, or concerned.',
+          'Positive or negative word choices reveal the author stance more clearly than neutral facts alone.',
+          'An objective tone presents facts and evidence without strong emotional language.',
+          'Match tone options with the overall passage, not with a single word.',
+        ],
+        example:
+          'An author who calls a policy “ineffective” and cites weak results shows a critical tone.',
+        strategy:
+          'Underline evaluative words in the passage, then choose the tone that matches the whole text rather than one sentence.',
+        practiceTopic: 'Tone',
+      },
+      {
+        id: 'utbk-lbing-strategi',
+        title: 'Detail, kosakata, & strategi membaca',
+        summary:
+          'Apply practical reading strategies to locate details, understand vocabulary, and manage time on English literacy questions.',
+        points: [
+          'Read the question first to know what information to look for in the passage.',
+          'Scan for names, numbers, dates, and keywords instead of rereading every sentence.',
+          'For vocabulary questions, read the sentence before and after the target word.',
+          'Answer easier questions first and return to difficult inference questions if time remains.',
+        ],
+        example:
+          'When a question asks when students collect bottles, scan the passage for a time phrase and find “every Friday”.',
+        strategy:
+          'Use keyword scanning for details and context clues for vocabulary, and do not spend too long on one difficult item.',
+        practiceTopic: 'Detail',
+      },
+    ],
+  },
+  {
+    subjectId: 'utbk-pm',
+    title: 'Penalaran Matematika',
+    summary:
+      'Materi inti model matematika dan sistem persamaan, persentase dan kecepatan, geometri dan Pythagoras, serta statistika dan analisis data.',
+    topics: [
+      {
+        id: 'utbk-pm-model',
+        title: 'Model matematika & sistem persamaan',
+        summary:
+          'Ubah masalah sehari-hari menjadi persamaan atau sistem persamaan, lalu selesaikan dan tafsirkan hasilnya.',
+        points: [
+          'Tentukan variabel untuk besaran yang belum diketahui dan tulis hubungan antarbesaran dalam persamaan.',
+          'Sistem persamaan linear dua variabel dapat diselesaikan dengan substitusi atau eliminasi.',
+          'Periksa apakah hasil yang diperoleh masuk akal, misalnya jumlah tiket atau harga tidak boleh negatif.',
+          'Tafsirkan kembali hasil hitung ke satuan dan konteks soal sebelum memilih opsi.',
+        ],
+        formula:
+          'Substitusi: y = f(x) ⇒ g(x) = f(x); Eliminasi: hilangkan satu variabel dengan menyamakan koefisien',
+        example:
+          'Jika harga tiket dewasa dua kali tiket anak dan total delapan tiket adalah Rp120.000, model persamaan membantu menemukan harga tiap tiket.',
+        strategy:
+          'Tulis definisi variabel dengan jelas, susun persamaan dari kalimat soal, lalu cek kembali hasil terhadap semua syarat soal.',
+        practiceTopic: 'Model matematika',
+      },
+      {
+        id: 'utbk-pm-persen',
+        title: 'Persentase, perbandingan, & kecepatan',
+        summary:
+          'Hitung persentase, diskon bertingkat, perbandingan, kecepatan rata-rata, dan fungsi biaya dalam konteks nyata.',
+        points: [
+          'Persentase perubahan = (nilai baru − nilai lama) ÷ nilai lama × 100%.',
+          'Diskon bertingkat dihitung berurutan: harga akhir = harga awal × (1 − d₁) × (1 − d₂).',
+          'Kecepatan rata-rata = total jarak ÷ total waktu, bukan rata-rata biasa dari dua kecepatan.',
+          'Perbandingan senilai dan berbalik nilai dibedakan dari apakah hasil kali atau hasil bagi besaran tetap.',
+        ],
+        formula: 'v = s / t; p% = (bagian ÷ keseluruhan) × 100%',
+        example:
+          'Sekolah 60 km ditempuh 2 jam dan pulang 2 jam; kecepatan rata-rata = 240 ÷ 4 = 60 km/jam.',
+        strategy:
+          'Identifikasi besaran yang diketahui, samakan satuan, dan tulis rumus sebelum menghitung agar tidak tertukar antara jarak, waktu, dan kecepatan.',
+        practiceTopic: 'Persentase',
+      },
+      {
+        id: 'utbk-pm-geometri',
+        title: 'Geometri & Pythagoras',
+        summary:
+          'Gunakan teorema Pythagoras, keliling, luas, volume, dan kesebangunan untuk menyelesaikan masalah kontekstual.',
+        points: [
+          'Teorema Pythagoras: c² = a² + b² untuk segitiga siku-siku dengan c sisi miring.',
+          'Keliling segitiga = jumlah ketiga sisi; luas segitiga = ½ × alas × tinggi.',
+          'Pada bangun sebangun, perbandingan sisi sejajar sama dengan perbandingan sisi yang bersesuaian.',
+          'Pastikan satuan panjang sama sebelum menghitung luas atau volume.',
+        ],
+        formula: 'c² = a² + b²; L = ½ × a × t',
+        example:
+          'Segitiga siku-siku dengan sisi miring 13 cm dan satu sisi tegak 5 cm memiliki sisi lain 12 cm dan keliling 30 cm.',
+        strategy:
+          'Gambar sketsa, tandai sisi yang diketahui, pilih rumus Pythagoras atau luas sesuai yang ditanya, lalu cek satuan.',
+        practiceTopic: 'Geometri',
+      },
+      {
+        id: 'utbk-pm-statistika',
+        title: 'Statistika, peluang, & analisis data',
+        summary:
+          'Baca tabel atau diagram, hitung ukuran pemusatan, dan tentukan peluang serta analisis data dalam konteks sehari-hari.',
+        points: [
+          'Rata-rata = jumlah data ÷ banyak data; median adalah nilai tengah setelah data diurutkan.',
+          'Modus adalah nilai yang paling sering muncul; data dapat memiliki lebih dari satu modus.',
+          'Peluang kejadian majemuk dapat dihitung dengan aturan penjumlahan atau perkalian.',
+          'Perhatikan banyak data dan satuan pada tabel sebelum membandingkan atau menghitung persentase.',
+        ],
+        formula: 'Mean = Σx / n; P(A ∪ B) = P(A) + P(B) − P(A ∩ B)',
+        example:
+          'Dari data 4, 6, 6, 8, 10, rata-ratanya 6,8 dan mediannya 6, sehingga selisihnya 0,8.',
+        strategy:
+          'Susun data dengan rapi, cek banyak data, dan cocokkan jenis ukuran statistika yang diminta sebelum memilih opsi.',
+        practiceTopic: 'Statistika',
+      },
+    ],
+  },
+  {
     subjectId: 'smp-mat',
     title: 'Matematika',
     summary:
