@@ -45,3 +45,7 @@ function assertExamMaterials(examId) {
 test('UTBK materials cover seven subtests with four complete practice-linked topics each', () => {
   assertExamMaterials('UTBK');
 });
+
+test('CPNS materials cover TWK, TIU, and TKP with four complete practice-linked topics each', () => {
+  assertExamMaterials('CPNS');
+});

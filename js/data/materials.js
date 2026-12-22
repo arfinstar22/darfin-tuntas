@@ -549,6 +549,241 @@ export const MATERIALS = [
     ],
   },
   {
+    subjectId: 'cpns-twk',
+    title: 'Tes Wawasan Kebangsaan',
+    summary:
+      'Materi inti Pancasila dan ideologi terbuka, UUD 1945 dan lembaga negara, NKRI dan Bhinneka Tunggal Ika, serta sejarah kebangsaan dan bela negara.',
+    topics: [
+      {
+        id: 'cpns-twk-pancasila',
+        title: 'Pancasila & ideologi terbuka',
+        summary:
+          'Pahami sejarah perumusan, lambang, nilai tiap sila, dan kedudukan Pancasila sebagai dasar negara serta ideologi terbuka.',
+        points: [
+          'Sidang pertama BPUPKI pada 29 Mei–1 Juni 1945 membahas dasar negara; Ir. Soekarno menyampaikan usulan pada 1 Juni 1945.',
+          'Rumusan Pancasila tercantum dalam Pembukaan UUD 1945 alinea keempat.',
+          'Lambang sila: bintang (1), rantai (2), pohon beringin (3), kepala banteng (4), padi dan kapas (5).',
+          'Sebagai ideologi terbuka, Pancasila dapat menyesuaikan perkembangan zaman tanpa mengubah nilai dasarnya.',
+        ],
+        formula: 'Sila 1 Ketuhanan; 2 Kemanusiaan; 3 Persatuan; 4 Kerakyatan; 5 Keadilan sosial',
+        example:
+          'Musyawarah untuk mufakat mencerminkan sila keempat, sedangkan menghargai hasil karya orang lain mencerminkan sila kelima.',
+        strategy:
+          'Hafalkan lambang dan bunyi tiap sila, lalu cocokkan perilaku pada soal dengan nilai sila yang paling sesuai dan eliminasi opsi yang bertentangan.',
+        practiceTopic: 'Pancasila',
+      },
+      {
+        id: 'cpns-twk-konstitusi',
+        title: 'UUD 1945 & lembaga negara',
+        summary:
+          'Pahami kedudukan UUD 1945, amandemen, hierarki hukum, serta tugas dan wewenang lembaga negara Indonesia.',
+        points: [
+          'UUD 1945 disahkan PPKI pada 18 Agustus 1945 dan merupakan sumber hukum tertinggi.',
+          'MPR berwenang mengubah dan menetapkan UUD; UUD 1945 diamandemen empat kali pada 1999–2002.',
+          'KPU menyelenggarakan pemilu, Bawaslu mengawasi pemilu, dan Mahkamah Konstitusi memutus sengketa hasil pemilu.',
+          'DPR membentuk undang-undang bersama Presiden, sedangkan Mahkamah Agung menjalankan kekuasaan kehakiman.',
+        ],
+        formula: 'Hierarki: UUD 1945 → UU/Perppu → PP → Perpres → Perda',
+        example:
+          'Lembaga yang berwenang mengawasi penyelenggaraan pemilu di Indonesia adalah Bawaslu.',
+        strategy:
+          'Kelompokkan lembaga berdasarkan fungsi legislatif, eksekutif, yudikatif, dan penyelenggara pemilu, lalu cocokkan nama lembaga dengan tugas pada soal.',
+        practiceTopic: 'UUD 1945',
+      },
+      {
+        id: 'cpns-twk-nkri',
+        title: 'NKRI & Bhinneka Tunggal Ika',
+        summary:
+          'Pahami bentuk negara kesatuan, semboyan Bhinneka Tunggal Ika, toleransi, integrasi nasional, dan wawasan nusantara.',
+        points: [
+          'NKRI adalah negara kesatuan berbentuk republik dengan kedaulatan di tangan rakyat.',
+          'Bhinneka Tunggal Ika berasal dari kitab Sutasoma karya Mpu Tantular dan berarti berbeda-beda tetapi tetap satu.',
+          'Toleransi berarti menghormati perbedaan suku, agama, ras, dan budaya tanpa mengganggu keyakinan orang lain.',
+          'Integrasi nasional membutuhkan bahasa Indonesia sebagai pemersatu, gotong royong, dan penolakan terhadap provokasi.',
+        ],
+        example:
+          'Membersihkan lingkungan bersama warga berbeda suku mencerminkan persatuan dan gotong royong dalam NKRI.',
+        strategy:
+          'Cari kata kunci persatuan, toleransi, atau keberagaman, lalu pilih opsi yang merawat kebinekaan dan menolak diskriminasi.',
+        practiceTopic: 'Bhinneka Tunggal Ika',
+      },
+      {
+        id: 'cpns-twk-sejarah',
+        title: 'Sejarah kebangsaan & bela negara',
+        summary:
+          'Telusuri pergerakan nasional, Sumpah Pemuda, proklamasi kemerdekaan, dan wujud bela negara di masa kini.',
+        points: [
+          'Budi Utomo berdiri pada 20 Mei 1908 dan diperingati sebagai Hari Kebangkitan Nasional.',
+          'Sumpah Pemuda diikrarkan pada 28 Oktober 1928 oleh kongres pemuda.',
+          'Proklamasi Kemerdekaan dibacakan Soekarno didampingi Mohammad Hatta pada 17 Agustus 1945.',
+          'Bela negara dapat diwujudkan dengan menaati hukum, membayar pajak, menjaga persatuan, dan berprestasi.',
+        ],
+        formula: '1908 Budi Utomo → 1928 Sumpah Pemuda → 1945 Proklamasi Kemerdekaan',
+        example:
+          'Peristiwa Rengasdengklok terjadi karena golongan muda mendesak Soekarno dan Hatta segera memproklamasikan kemerdekaan.',
+        strategy:
+          'Kelompokkan peristiwa berdasarkan tahun dan tokoh kuncinya, lalu cocokkan peristiwa dengan makna atau dampaknya pada pilihan jawaban.',
+        practiceTopic: 'Sejarah kebangsaan',
+      },
+    ],
+  },
+  {
+    subjectId: 'cpns-tiu',
+    title: 'Tes Intelegensia Umum',
+    summary:
+      'Materi inti penalaran verbal, numerik deret, logika silogisme dan negasi, serta soal cerita perbandingan dan persentase.',
+    topics: [
+      {
+        id: 'cpns-tiu-verbal',
+        title: 'Penalaran verbal: analogi, sinonim, antonim',
+        summary:
+          'Kenali hubungan makna dan hubungan pasangan kata untuk menjawab soal analogi, sinonim, dan antonim dengan tepat.',
+        points: [
+          'Analogi meminta pasangan kata dengan hubungan serupa, misalnya profesi dan tempat kerja.',
+          'Sinonim adalah persamaan makna, sedangkan antonim adalah lawan makna.',
+          'Tentukan jenis hubungan pasangan soal lebih dulu: alat-fungsi, sebab-akibat, bagian-keseluruhan, atau profesi-tempat.',
+          'Perhatikan kelas kata dan konteks agar pasangan opsi tidak sekadar mirip bunyi.',
+        ],
+        example: 'GURU : SEKOLAH = DOKTER : RUMAH SAKIT karena keduanya profesi dan tempat kerja.',
+        strategy:
+          'Tulis hubungan pasangan kata dalam satu kalimat, lalu uji setiap opsi dengan kalimat hubungan yang sama.',
+        practiceTopic: 'Analogi',
+      },
+      {
+        id: 'cpns-tiu-numerik',
+        title: 'Numerik: deret angka & huruf',
+        summary:
+          'Temukan pola deret angka atau huruf melalui selisih, rasio, pola bergantian, dan konversi huruf ke angka.',
+        points: [
+          'Hitung selisih antarsuku untuk mengenali pola aritmetika atau selisih bertingkat.',
+          'Periksa rasio antarsuku untuk pola geometri dan pola kali atau bagi.',
+          'Deret panjang kadang bergantian antara dua pola, misalnya suku ganjil dan suku genap berbeda.',
+          'Pada deret huruf, ubah huruf menjadi angka urut A = 1 sampai Z = 26 untuk melihat polanya.',
+        ],
+        formula: 'Aritmetika: Uₙ = a + (n − 1)b; Geometri: Uₙ = a × rⁿ⁻¹',
+        example: 'Barisan 3, 5, 9, 17 berselisih 2, 4, 8 sehingga suku berikutnya 17 + 16 = 33.',
+        strategy:
+          'Tulis selisih atau rasio di bawah barisan, cek pola bergantian bila perlu, dan uji dugaan pada semua suku yang diketahui.',
+        practiceTopic: 'Deret angka',
+      },
+      {
+        id: 'cpns-tiu-logika',
+        title: 'Logika: silogisme & negasi',
+        summary:
+          'Tarik simpulan yang pasti benar dari premis dan tentukan negasi pernyataan berkuantor dengan tepat.',
+        points: [
+          'Silogisme kategoris: jika semua A adalah B dan x adalah A, maka x adalah B.',
+          'Modus ponens menyimpulkan q dari p ⇒ q dan p; modus tollens menyimpulkan ¬p dari p ⇒ q dan ¬q.',
+          'Negasi dari “semua A adalah B” adalah “ada A yang bukan B”, bukan “semua A bukan B”.',
+          'Simpulan yang benar tidak boleh menambah informasi di luar premis.',
+        ],
+        formula: 'Semua A adalah B; x ∈ A ⇒ x ∈ B; negasi semua A adalah B = ada A yang bukan B',
+        example: 'Semua pegawai mengikuti pelatihan. Andi pegawai, jadi Andi mengikuti pelatihan.',
+        strategy:
+          'Tulis premis secara simbolis, lalu pilih opsi yang hanya mengikuti premis tanpa asumsi tambahan atau kata mutlak yang berlebihan.',
+        practiceTopic: 'Silogisme',
+      },
+      {
+        id: 'cpns-tiu-cerita',
+        title: 'Soal cerita: perbandingan & persentase',
+        summary:
+          'Ubah soal cerita menjadi persamaan sederhana untuk menyelesaikan perbandingan, persentase, kecepatan, dan kerja bersama.',
+        points: [
+          'Tentukan besaran yang diketahui dan dicari, lalu pilih rumus perbandingan senilai atau berbalik nilai.',
+          'Persentase diskon atau kenaikan dihitung dari nilai awal sebelum perubahan.',
+          'Kecepatan rata-rata = total jarak ÷ total waktu; satuan waktu dan jarak harus sama.',
+          'Pada soal kerja bersama, jumlahkan laju kerja tiap pekerja untuk memperoleh laju gabungan.',
+        ],
+        formula: 'Kerja bersama: 1/t = 1/t₁ + 1/t₂; v = s / t',
+        example:
+          'Jika Ani selesai 6 hari dan Budi 3 hari, kerja bersama selesai dalam 1 ÷ (1/6 + 1/3) = 2 hari.',
+        strategy:
+          'Tulis persamaan dari kalimat soal, samakan satuan, dan cek kembali apakah hasilnya masuk akal dalam konteks cerita.',
+        practiceTopic: 'Perbandingan',
+      },
+    ],
+  },
+  {
+    subjectId: 'cpns-tkp',
+    title: 'Tes Karakteristik Pribadi',
+    summary:
+      'Materi inti pelayanan publik dan empati, integritas dan anti-radikalisme, kerja sama dan komunikasi, serta adaptasi dan prioritas kerja.',
+    topics: [
+      {
+        id: 'cpns-tkp-pelayanan',
+        title: 'Pelayanan publik & empati',
+        summary:
+          'Pilih respons yang paling melayani, empatik, responsif, dan tetap sesuai aturan dalam situasi kerja atau masyarakat.',
+        points: [
+          'Pelayanan publik yang baik mengutamakan kebutuhan masyarakat, bukan kepentingan pribadi atau imbalan.',
+          'Empati ditunjukkan dengan mendengarkan keluhan, memahami kesulitan orang lain, dan menawarkan solusi.',
+          'Respons yang solutif menjelaskan prosedur dengan jelas dan membantu menyelesaikan masalah tanpa melanggar aturan.',
+          'Hindari respons yang menolak mentah-mentah, mengabaikan keluhan, atau membeda-bedakan layanan.',
+        ],
+        formula: 'Skor 5: proaktif, empatik, solutif, dan tetap sesuai aturan',
+        example:
+          'Saat warga bingung mengurus berkas, Anda menjelaskan persyaratan dengan sabar dan membantu mengecek kelengkapannya.',
+        strategy:
+          'Cari opsi yang paling proaktif membantu, menghargai orang lain, dan tetap sesuai prosedur; opsi yang pasif atau mencari imbalan biasanya berskor rendah.',
+        practiceTopic: 'Pelayanan publik',
+      },
+      {
+        id: 'cpns-tkp-integritas',
+        title: 'Integritas & anti-radikalisme',
+        summary:
+          'Tunjukkan kejujuran, konsistensi aturan, penolakan terhadap suap dan pelanggaran, serta sikap menolak ajakan anti-Pancasila.',
+        points: [
+          'Integritas berarti jujur, konsisten antara ucapan dan tindakan, serta berani menolak pelanggaran meskipun tidak diawasi.',
+          'Temuan uang atau barang harus dicatat dan dikembalikan melalui prosedur, bukan disimpan atau dibagi.',
+          'Ajakan yang bertentangan dengan Pancasila atau mendukung kekerasan harus ditolak, tidak disebarkan, dan dilaporkan kepada pihak berwenang.',
+          'Laporkan pelanggaran melalui saluran resmi, bukan menyebarkan tuduhan tanpa bukti di media sosial.',
+        ],
+        formula: 'Skor 5: jujur, taat aturan, berani menolak pelanggaran, dan melapor sesuai prosedur',
+        example:
+          'Menemukan dompet berisi uang di area parkir kantor: Anda mencatat temuan dan menyerahkannya kepada petugas keamanan.',
+        strategy:
+          'Pilih opsi yang jujur, berani menolak pelanggaran, dan mengikuti prosedur resmi; hindari opsi diam, ikut melanggar, atau menyebarkan tanpa verifikasi.',
+        practiceTopic: 'Integritas',
+      },
+      {
+        id: 'cpns-tkp-kerjasama',
+        title: 'Kerja sama, komunikasi, & sosial budaya',
+        summary:
+          'Bangun kerja sama, komunikasi terbuka, dan sikap menghargai perbedaan budaya dalam tim maupun lingkungan kerja.',
+        points: [
+          'Kerja sama berarti aktif berkontribusi, berbagi informasi, dan membantu rekan mencapai tujuan bersama.',
+          'Komunikasi efektif menyampaikan informasi dengan jelas, mendengarkan pendapat orang lain, dan memberi umpan balik sopan.',
+          'Sikap sosial budaya menghargai perbedaan latar belakang, agama, suku, dan cara kerja setiap anggota tim.',
+          'Hindari opsi yang mengisolasi diri, memaksakan pendapat, atau menyalahkan rekan tanpa mencari solusi.',
+        ],
+        formula: 'Skor 5: aktif berkontribusi, terbuka berkomunikasi, dan menghargai perbedaan',
+        example:
+          'Saat rekan kesulitan memahami tugas baru, Anda menjelaskan alurnya dengan sabar dan berbagi contoh pekerjaan.',
+        strategy:
+          'Pilih opsi yang memperkuat kolaborasi dan komunikasi dua arah, lalu eliminasi opsi yang egois, pasif, atau memicu konflik.',
+        practiceTopic: 'Kerja sama',
+      },
+      {
+        id: 'cpns-tkp-adaptasi',
+        title: 'Adaptasi, inisiatif, & prioritas kerja',
+        summary:
+          'Hadapi perubahan, aplikasi baru, dan beban kerja dengan inisiatif, kemauan belajar, serta pengelolaan prioritas yang rapi.',
+        points: [
+          'Adaptasi berarti menerima perubahan dan menyesuaikan cara kerja tanpa menunggu diperintah.',
+          'Inisiatif ditunjukkan dengan mencari solusi, mempelajari keterampilan baru, dan mengusulkan perbaikan yang relevan.',
+          'Teknologi informasi perlu dipelajari dan dimanfaatkan untuk meningkatkan efisiensi kerja.',
+          'Prioritas kerja disusun berdasarkan urgensi dan kepentingan tugas, lalu dikomunikasikan bila ada tenggat bertabrakan.',
+        ],
+        formula: 'Skor 5: cepat beradaptasi, berinisiatif, terampil teknologi, dan mengelola prioritas',
+        example:
+          'Kantor menerapkan aplikasi baru: Anda mempelajarinya dan memakainya untuk mempercepat pekerjaan, lalu membantu rekan yang kesulitan.',
+        strategy:
+          'Pilih opsi yang aktif belajar dan mengelola tugas dengan matang; hindari opsi yang menunggu perintah, menolak perubahan, atau melempar tugas ke rekan.',
+        practiceTopic: 'Adaptasi',
+      },
+    ],
+  },
+  {
     subjectId: 'smp-mat',
     title: 'Matematika',
     summary:
