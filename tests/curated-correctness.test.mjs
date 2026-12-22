@@ -458,6 +458,19 @@ Object.assign(ORACLES, {
     const kwh = (100 / 1000) * 10;
     assertKeyText(q, `${kwh} kWh`, q.id, '0,1 × 10 = 1 kWh');
   },
+  'smp-ips-01': (q) => {
+    const km = (4 * 500000) / 100000;
+    assertKeyText(q, `${km} km`, q.id, 'jaraknya = 20 km');
+  },
+  'smp-ips-02': (q) => {
+    const cm = (60 * 100000) / 1000000;
+    assertKeyText(q, `${cm} cm`, q.id, '6.000.000 ÷ 1.000.000 = 6 cm');
+  },
+  'smp-ips-08': (q) => {
+    const gcd = (x, y) => (y === 0 ? x : gcd(y, x % y));
+    const g = gcd(4, 80 * 100000);
+    assertKeyText(q, `1:${fmtId((80 * 100000) / g)}`, q.id, '1 : 2.000.000');
+  },
 });
 
 test('curated calculation/logic oracles match independent answers', () => {

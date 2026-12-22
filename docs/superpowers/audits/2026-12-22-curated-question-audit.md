@@ -227,66 +227,66 @@ Invariant struktural + oracle hitung/logika independen di `tests/curated-correct
 | smp-mat-28 | sesuai | Oracle independen cocok |
 | smp-mat-29 | sesuai | Oracle independen cocok |
 | smp-mat-30 | sesuai | Oracle independen cocok |
-| smp-ind-01 | belum | - |
-| smp-ind-02 | belum | - |
-| smp-ind-03 | belum | - |
-| smp-ind-04 | belum | - |
-| smp-ind-05 | belum | - |
-| smp-ind-06 | belum | - |
-| smp-ind-07 | belum | - |
-| smp-ind-08 | belum | - |
-| smp-ind-09 | belum | - |
-| smp-ind-10 | belum | - |
-| smp-ind-11 | belum | - |
-| smp-ind-12 | belum | - |
-| smp-ind-13 | belum | - |
-| smp-ind-14 | belum | - |
-| smp-ind-15 | belum | - |
-| smp-ind-16 | belum | - |
-| smp-ind-17 | belum | - |
-| smp-ind-18 | belum | - |
-| smp-ind-19 | belum | - |
-| smp-ind-20 | belum | - |
-| smp-ind-21 | belum | - |
-| smp-ind-22 | belum | - |
-| smp-ind-23 | belum | - |
-| smp-ind-24 | belum | - |
-| smp-ind-25 | belum | - |
-| smp-ind-26 | belum | - |
-| smp-ind-27 | belum | - |
-| smp-ind-28 | belum | - |
-| smp-ind-29 | belum | - |
-| smp-ind-30 | belum | - |
-| smp-ing-01 | belum | - |
-| smp-ing-02 | belum | - |
-| smp-ing-03 | belum | - |
-| smp-ing-04 | belum | - |
-| smp-ing-05 | belum | - |
-| smp-ing-06 | belum | - |
-| smp-ing-07 | belum | - |
-| smp-ing-08 | belum | - |
-| smp-ing-09 | belum | - |
-| smp-ing-10 | belum | - |
-| smp-ing-11 | belum | - |
-| smp-ing-12 | belum | - |
-| smp-ing-13 | belum | - |
-| smp-ing-14 | belum | - |
-| smp-ing-15 | belum | - |
-| smp-ing-16 | belum | - |
-| smp-ing-17 | belum | - |
-| smp-ing-18 | belum | - |
-| smp-ing-19 | belum | - |
-| smp-ing-20 | belum | - |
-| smp-ing-21 | belum | - |
-| smp-ing-22 | belum | - |
-| smp-ing-23 | belum | - |
-| smp-ing-24 | belum | - |
-| smp-ing-25 | belum | - |
-| smp-ing-26 | belum | - |
-| smp-ing-27 | belum | - |
-| smp-ing-28 | belum | - |
-| smp-ing-29 | belum | - |
-| smp-ing-30 | belum | - |
+| smp-ind-01 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ind-02 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ind-03 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ind-04 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ind-05 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ind-06 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ind-07 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ind-08 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ind-09 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ind-10 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ind-11 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ind-12 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ind-13 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ind-14 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ind-15 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ind-16 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ind-17 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ind-18 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ind-19 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ind-20 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ind-21 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ind-22 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ind-23 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ind-24 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ind-25 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ind-26 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ind-27 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ind-28 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ind-29 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ind-30 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ing-01 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ing-02 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ing-03 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ing-04 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ing-05 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ing-06 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ing-07 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ing-08 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ing-09 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ing-10 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ing-11 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ing-12 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ing-13 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ing-14 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ing-15 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ing-16 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ing-17 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ing-18 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ing-19 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ing-20 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ing-21 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ing-22 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ing-23 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ing-24 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ing-25 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ing-26 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ing-27 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ing-28 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ing-29 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ing-30 | sesuai | Review manual: kunci dan pembahasan sesuai |
 | smp-ipa-01 | sesuai | Oracle independen cocok |
 | smp-ipa-02 | sesuai | Oracle independen cocok |
 | smp-ipa-03 | sesuai | Review manual: konsep, kunci, dan pembahasan sesuai |
@@ -317,66 +317,66 @@ Invariant struktural + oracle hitung/logika independen di `tests/curated-correct
 | smp-ipa-28 | sesuai | Review manual: konsep, kunci, dan pembahasan sesuai |
 | smp-ipa-29 | sesuai | Review manual: konsep, kunci, dan pembahasan sesuai |
 | smp-ipa-30 | sesuai | Review manual: konsep, kunci, dan pembahasan sesuai |
-| smp-ips-01 | belum | - |
-| smp-ips-02 | belum | - |
-| smp-ips-03 | belum | - |
-| smp-ips-04 | belum | - |
-| smp-ips-05 | belum | - |
-| smp-ips-06 | belum | - |
-| smp-ips-07 | belum | - |
-| smp-ips-08 | belum | - |
-| smp-ips-09 | belum | - |
-| smp-ips-10 | belum | - |
-| smp-ips-11 | belum | - |
-| smp-ips-12 | belum | - |
-| smp-ips-13 | belum | - |
-| smp-ips-14 | belum | - |
-| smp-ips-15 | belum | - |
-| smp-ips-16 | belum | - |
-| smp-ips-17 | belum | - |
-| smp-ips-18 | belum | - |
-| smp-ips-19 | belum | - |
-| smp-ips-20 | belum | - |
-| smp-ips-21 | belum | - |
-| smp-ips-22 | belum | - |
-| smp-ips-23 | belum | - |
-| smp-ips-24 | belum | - |
-| smp-ips-25 | belum | - |
-| smp-ips-26 | belum | - |
-| smp-ips-27 | belum | - |
-| smp-ips-28 | belum | - |
-| smp-ips-29 | belum | - |
-| smp-ips-30 | belum | - |
-| smp-ppkn-01 | belum | - |
-| smp-ppkn-02 | belum | - |
-| smp-ppkn-03 | belum | - |
-| smp-ppkn-04 | belum | - |
-| smp-ppkn-05 | belum | - |
-| smp-ppkn-06 | belum | - |
-| smp-ppkn-07 | belum | - |
-| smp-ppkn-08 | belum | - |
-| smp-ppkn-09 | belum | - |
-| smp-ppkn-10 | belum | - |
-| smp-ppkn-11 | belum | - |
-| smp-ppkn-12 | belum | - |
-| smp-ppkn-13 | belum | - |
-| smp-ppkn-14 | belum | - |
-| smp-ppkn-15 | belum | - |
-| smp-ppkn-16 | belum | - |
-| smp-ppkn-17 | belum | - |
-| smp-ppkn-18 | belum | - |
-| smp-ppkn-19 | belum | - |
-| smp-ppkn-20 | belum | - |
-| smp-ppkn-21 | belum | - |
-| smp-ppkn-22 | belum | - |
-| smp-ppkn-23 | belum | - |
-| smp-ppkn-24 | belum | - |
-| smp-ppkn-25 | belum | - |
-| smp-ppkn-26 | belum | - |
-| smp-ppkn-27 | belum | - |
-| smp-ppkn-28 | belum | - |
-| smp-ppkn-29 | belum | - |
-| smp-ppkn-30 | belum | - |
+| smp-ips-01 | sesuai | Oracle independen cocok |
+| smp-ips-02 | sesuai | Oracle independen cocok |
+| smp-ips-03 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ips-04 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ips-05 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ips-06 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ips-07 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ips-08 | sesuai | Oracle independen cocok |
+| smp-ips-09 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ips-10 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ips-11 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ips-12 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ips-13 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ips-14 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ips-15 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ips-16 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ips-17 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ips-18 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ips-19 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ips-20 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ips-21 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ips-22 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ips-23 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ips-24 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ips-25 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ips-26 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ips-27 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ips-28 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ips-29 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ips-30 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ppkn-01 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ppkn-02 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ppkn-03 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ppkn-04 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ppkn-05 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ppkn-06 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ppkn-07 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ppkn-08 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ppkn-09 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ppkn-10 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ppkn-11 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ppkn-12 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ppkn-13 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ppkn-14 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ppkn-15 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ppkn-16 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ppkn-17 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ppkn-18 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ppkn-19 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ppkn-20 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ppkn-21 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ppkn-22 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ppkn-23 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ppkn-24 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ppkn-25 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ppkn-26 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ppkn-27 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ppkn-28 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ppkn-29 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| smp-ppkn-30 | sesuai | Review manual: kunci dan pembahasan sesuai |
 
 ### js/data/extra.js (250 soal)
 
@@ -642,4 +642,7 @@ Invariant struktural + oracle hitung/logika independen di `tests/curated-correct
 - `cpns-twk-11` dan `extra-twk-07` memiliki stem identik tentang sidang PPKI 18 Agustus 1945 dengan set opsi berbeda; kunci keduanya benar.
 - `tka-pen-04` dan `smp-mat-25` memiliki stem identik tentang rata-rata data 6–10; set opsi berbeda dan kunci keduanya benar (8).
 - `extra-lbing-100` dan `extra-tkaing-058` memiliki stem identik ("Which English word means \"meningkatkan\"?"), tetapi set opsi berbeda dan kunci masing-masing benar (`enhance` vs `improve`).
+- `tka-ing-01` dan `smp-ing-09` memiliki stem dan lima opsi yang nyaris identik (simple present "She ... to school every day."); keduanya benar dan berasal dari ujian berbeda (TKA vs SMP).
+- `smp-ppkn-04` dan `extra-twk-01` berbagi lima opsi nama sila Pancasila dengan stem berbeda; kunci keduanya benar.
+- `smp-ppkn-05` dan `smp-ppkn-06` berbagi lima opsi bilangan sila (pertama–kelima) dengan stem berbeda; kunci keduanya benar.
 - Stem generik seperti "Gagasan utama paragraf tersebut adalah ...", "Kalimat yang paling efektif adalah ...", "Kalimat yang mengandung majas ... adalah ...", dan "What is the main idea of the passage?" muncul di beberapa soal dengan passage/opsi berbeda; bukan duplikat isi.
