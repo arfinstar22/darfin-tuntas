@@ -127,7 +127,7 @@ export const tkaTemplates = [
       const opsi = makeOptions(winnerName, others, rng, (v) => v);
       const listing = LOGIC_NAMES.map((name, i) => `${name} ${scores[i]}`).join(', ');
       return {
-        stem: `Skor empat peserta lomba adalah ${listing}. Peserta dengan skor tertinggi adalah ...`,
+        stem: `Skor lima peserta lomba adalah ${listing}. Peserta dengan skor tertinggi adalah ...`,
         ...opsi,
         explanation: `Skor tertinggi adalah ${winnerName} dengan nilai ${scores[winner]}. Peserta lain memperoleh skor di bawah ${scores[winner]}.`,
       };

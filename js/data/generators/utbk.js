@@ -154,9 +154,9 @@ export const utbkTemplates = [
       const loyangAwal = 2 + (seed % 8);
       const faktor = 2 + (seed % 4);
       const loyangBaru = loyangAwal * faktor;
-      const jawaban = perLoyang * faktor;
-      const opsi = makeOptions(jawaban, [jawaban + perLoyang, jawaban - perLoyang, jawaban + 2 * perLoyang, jawaban - 2 * perLoyang, jawaban + 10], rng);
       const totalAwal = perLoyang * loyangAwal;
+      const jawaban = perLoyang * loyangBaru;
+      const opsi = makeOptions(jawaban, [jawaban + perLoyang, jawaban - perLoyang, jawaban + 2 * perLoyang, jawaban - 2 * perLoyang, jawaban + 10], rng);
       return {
         stem: `Untuk membuat ${loyangAwal} loyang kue diperlukan ${fmt(totalAwal)} gram tepung. Jika ingin membuat ${loyangBaru} loyang kue, tepung yang diperlukan adalah ...`,
         ...opsi,

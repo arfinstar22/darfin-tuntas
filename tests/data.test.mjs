@@ -117,6 +117,14 @@ test('catalog totals match core plus lazy generator variants', () => {
   assert.ok(bySubject['cpns-tkp'] > 1000, 'CPNS TKP should include generator variants');
 });
 
+test('CPNS TIU sequence explanation lists the actual differences', () => {
+  const q = getQuestionById('cpns-tiu-15');
+  assert.ok(q);
+  for (const delta of ['+4', '+6', '+8', '+10', '+12']) {
+    assert.ok(q.explanation.includes(delta), `explanation missing ${delta}: ${q.explanation}`);
+  }
+});
+
 test('lazy generator lookup resolves through getQuestionById and QUESTION_BY_ID', () => {
   const id = 'gen-utbk-pk-persen-500';
   const expected = buildGeneratedQuestion('utbk-pk-persen', 500);

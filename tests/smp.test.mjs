@@ -146,7 +146,7 @@ test('SMP copy, manifest, and service worker list the new exam and modules', asy
     assert.ok(!/CPNS SKD &(amp;)? TKA/.test(text), 'old 3-exam title remains');
   }
   assert.ok(manifest.includes('SMP'));
-  assert.ok(sw.includes("'darfin-tuntas-v8'"));
+  assert.ok(sw.includes("'darfin-tuntas-v9'"));
   for (const asset of [
     './js/data/smp.js',
     './js/data/materials.js',

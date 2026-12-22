@@ -435,7 +435,7 @@ export const cpnsQuestions = [
     stem: 'Lanjutan barisan 2, 6, 12, 20, 30, ... adalah ...',
     options: ['36', '38', '40', '42', '44'],
     answer: 3,
-    explanation: 'Selisih bertambah 2: +2, +4, +6, +8, +10. Jadi 30 + 12 = 42. Pola bilangan n(n+1).',
+    explanation: 'Selisih antarsuku bertambah 2: +4, +6, +8, +10, lalu +12. Jadi 30 + 12 = 42. Pola bilangan n(n+1).',
   },
 
   // ================= TKP (15) =================
