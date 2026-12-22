@@ -68,17 +68,21 @@ Sumber: `js/data/utbk.js`, `js/data/cpns.js`, `js/data/tka.js`, `js/data/smp.js`
    - Soal non-TKP punya `answer` integer 0..4 tanpa `scores`; soal TKP punya `scores` permutasi 1..5 tanpa `answer`.
    - Soal yang stem-nya merujuk paragraf/teks/bacaan wajib punya `passage` (atau data teks yang memang disimpan di stem).
    - Tidak ada opsi benar ganda atau kunci di luar jangkauan.
-2. **Oracle independen** untuk semua soal hitung/logika kurasi:
+2. **Oracle independen** untuk semua soal yang jawabannya dapat dihitung/diturunkan deterministik dari fakta di stem:
    - Test memuat oracle per ID/kelompok yang menghitung ulang jawaban dari fakta di stem (tanpa memakai `answer`, `options`, atau `explanation` tersimpan).
    - Oracle memastikan jawaban yang dihitung muncul tepat sekali di opsi, `answer` menunjuk opsi itu, dan pembahasan memuat nilai/nilai kunci yang dihitung.
-   - Mencakup seluruh soal hitung/logika di `utbk-pu` (pola, logika posisi, persentase), `utbk-pk`, `utbk-pm`, `cpns-tiu` (numerik, deret, logika, kode), `tka-mat`, `tka-pen` (hitung/logika), `smp-mat`, `smp-ipa` (hitungan fisika/Listrik), dan `smp-ips` (skala peta).
+   - Mencakup seluruh soal numerik/hitungan di `utbk-pk`, `utbk-pm`, `cpns-tiu`, `tka-mat`, `smp-mat`, `smp-ipa` (hitungan fisika/listrik), `smp-ips` (skala peta), ditambah soal hitung/deret/logika posisi deterministik di `utbk-pu` (pola bilangan/huruf, logika posisi, interpretasi data) dan `tka-pen` (pola, persentase, rata-rata, umur, urutan).
+   - Soal verbal-logika yang tidak dapat dihitung deterministik dari stem (silogisme, analogi, melemahkan/menguatkan argumen, asumsi, inferensi, konsep IPA/IPS) tidak dibuatkan oracle dan direview manual di langkah 3.
 3. **Review manual seluruh 599 soal**:
    - Dibaca per kelompok mapel/file, termasuk semua soal verbal, reading, TWK, TKP, dan soal konsep.
-   - Fokus: kunci benar, opsi pengecoh tidak ikut benar, passage mendukung jawaban, pembahasan tidak bertentangan dengan kunci, ejaan/istilah, dan tingkat kesulitan wajar.
+   - Fokus: kunci benar, opsi pengecoh tidak ikut benar, passage mendukung jawaban, pembahasan tidak bertentangan dengan kunci, ejaan/istilah yang mengubah makna.
    - Setiap soal diperiksa; temuan diperbaiki langsung di data dengan menjaga id dan jumlah soal.
+   - **Ambang temuan (keputusan builder):** status `diperbaiki` hanya untuk cacat objektif: kunci/skor salah, lebih dari satu opsi benar, tidak ada opsi benar, passage/teks bertentangan dengan kunci, kesalahan fakta/aritmetika, typo yang mengubah makna, atau pembahasan bertentangan dengan kunci. Perbaikan subjektif (label kesulitan, gaya pengecoh, kedalaman pembahasan) tidak dilakukan; soal yang benar diberi status `sesuai`.
+   - **Duplikat (keputusan builder):** duplikat stem/opsi dicatat di laporan sebagai observasi, tetapi tidak ditulis ulang bila kunci dan pembahasannya benar; duplikat hanya diperbaiki bila salah satunya mengandung cacat objektif.
+   - **Topik (keputusan builder):** field `topic` soal tidak diubah massal. Perubahan hanya untuk typo jelas atau label yang factually salah; bila topik diubah, `practiceTopic` materi yang menunjuk topik lama ikut disesuaikan dan diuji.
 4. **Laporan audit** di `docs/superpowers/audits/2026-12-22-curated-question-audit.md`:
    - Ringkasan cakupan dan metode.
-   - Tabel per file/subject yang mencantumkan setiap ID soal dengan status `sesuai` atau `diperbaiki` dan catatan singkat untuk yang diperbaiki.
+   - Tabel per file/subject yang mencantumkan setiap ID soal dengan status `sesuai` atau `diperbaiki` dan catatan singkat untuk yang diperbaiki; observasi duplikat dicatat terpisah.
    - Ringkasan verifikasi ulang generator (test ekshaustif yang sudah ada).
 5. **Test regresi** untuk setiap soal yang diperbaiki ditambahkan ke `tests/curated-correctness.test.mjs` (selain oracle bila soal hitung/logika).
 
