@@ -532,110 +532,111 @@ Invariant struktural + oracle hitung/logika independen di `tests/curated-correct
 | extra-tkaing-098 | belum | - |
 | extra-tkaing-099 | belum | - |
 | extra-tkaing-100 | belum | - |
-| extra-lbing-001 | belum | - |
-| extra-lbing-002 | belum | - |
-| extra-lbing-003 | belum | - |
-| extra-lbing-004 | belum | - |
-| extra-lbing-005 | belum | - |
-| extra-lbing-006 | belum | - |
-| extra-lbing-007 | belum | - |
-| extra-lbing-008 | belum | - |
-| extra-lbing-009 | belum | - |
-| extra-lbing-010 | belum | - |
-| extra-lbing-011 | belum | - |
-| extra-lbing-012 | belum | - |
-| extra-lbing-013 | belum | - |
-| extra-lbing-014 | belum | - |
-| extra-lbing-015 | belum | - |
-| extra-lbing-016 | belum | - |
-| extra-lbing-017 | belum | - |
-| extra-lbing-018 | belum | - |
-| extra-lbing-019 | belum | - |
-| extra-lbing-020 | belum | - |
-| extra-lbing-021 | belum | - |
-| extra-lbing-022 | belum | - |
-| extra-lbing-023 | belum | - |
-| extra-lbing-024 | belum | - |
-| extra-lbing-025 | belum | - |
-| extra-lbing-026 | belum | - |
-| extra-lbing-027 | belum | - |
-| extra-lbing-028 | belum | - |
-| extra-lbing-029 | belum | - |
-| extra-lbing-030 | belum | - |
-| extra-lbing-031 | belum | - |
-| extra-lbing-032 | belum | - |
-| extra-lbing-033 | belum | - |
-| extra-lbing-034 | belum | - |
-| extra-lbing-035 | belum | - |
-| extra-lbing-036 | belum | - |
-| extra-lbing-037 | belum | - |
-| extra-lbing-038 | belum | - |
-| extra-lbing-039 | belum | - |
-| extra-lbing-040 | belum | - |
-| extra-lbing-041 | belum | - |
-| extra-lbing-042 | belum | - |
-| extra-lbing-043 | belum | - |
-| extra-lbing-044 | belum | - |
-| extra-lbing-045 | belum | - |
-| extra-lbing-046 | belum | - |
-| extra-lbing-047 | belum | - |
-| extra-lbing-048 | belum | - |
-| extra-lbing-049 | belum | - |
-| extra-lbing-050 | belum | - |
-| extra-lbing-051 | belum | - |
-| extra-lbing-052 | belum | - |
-| extra-lbing-053 | belum | - |
-| extra-lbing-054 | belum | - |
-| extra-lbing-055 | belum | - |
-| extra-lbing-056 | belum | - |
-| extra-lbing-057 | belum | - |
-| extra-lbing-058 | belum | - |
-| extra-lbing-059 | belum | - |
-| extra-lbing-060 | belum | - |
-| extra-lbing-061 | belum | - |
-| extra-lbing-062 | belum | - |
-| extra-lbing-063 | belum | - |
-| extra-lbing-064 | belum | - |
-| extra-lbing-065 | belum | - |
-| extra-lbing-066 | belum | - |
-| extra-lbing-067 | belum | - |
-| extra-lbing-068 | belum | - |
-| extra-lbing-069 | belum | - |
-| extra-lbing-070 | belum | - |
-| extra-lbing-071 | belum | - |
-| extra-lbing-072 | belum | - |
-| extra-lbing-073 | belum | - |
-| extra-lbing-074 | belum | - |
-| extra-lbing-075 | belum | - |
-| extra-lbing-076 | belum | - |
-| extra-lbing-077 | belum | - |
-| extra-lbing-078 | belum | - |
-| extra-lbing-079 | belum | - |
-| extra-lbing-080 | belum | - |
-| extra-lbing-081 | belum | - |
-| extra-lbing-082 | belum | - |
-| extra-lbing-083 | belum | - |
-| extra-lbing-084 | belum | - |
-| extra-lbing-085 | belum | - |
-| extra-lbing-086 | belum | - |
-| extra-lbing-087 | belum | - |
-| extra-lbing-088 | belum | - |
-| extra-lbing-089 | belum | - |
-| extra-lbing-090 | belum | - |
-| extra-lbing-091 | belum | - |
-| extra-lbing-092 | belum | - |
-| extra-lbing-093 | belum | - |
-| extra-lbing-094 | belum | - |
-| extra-lbing-095 | belum | - |
-| extra-lbing-096 | belum | - |
-| extra-lbing-097 | belum | - |
-| extra-lbing-098 | belum | - |
-| extra-lbing-099 | belum | - |
-| extra-lbing-100 | belum | - |
+| extra-lbing-001 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-002 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-003 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-004 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-005 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-006 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-007 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-008 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-009 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-010 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-011 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-012 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-013 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-014 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-015 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-016 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-017 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-018 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-019 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-020 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-021 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-022 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-023 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-024 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-025 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-026 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-027 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-028 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-029 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-030 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-031 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-032 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-033 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-034 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-035 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-036 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-037 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-038 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-039 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-040 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-041 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-042 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-043 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-044 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-045 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-046 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-047 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-048 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-049 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-050 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-051 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-052 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-053 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-054 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-055 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-056 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-057 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-058 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-059 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-060 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-061 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-062 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-063 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-064 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-065 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-066 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-067 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-068 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-069 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-070 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-071 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-072 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-073 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-074 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-075 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-076 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-077 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-078 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-079 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-080 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-081 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-082 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-083 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-084 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-085 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-086 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-087 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-088 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-089 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-090 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-091 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-092 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-093 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-094 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-095 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-096 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-097 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-098 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-099 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-lbing-100 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
 
 ## Observasi duplikat
 
 - `utbk-ppu-10` dan `tka-ind-02` memakai lima kalimat opsi yang sama, tetapi menanyakan majas berbeda (metafora vs personifikasi); kunci keduanya benar.
 - `utbk-pk-12` dan `cpns-tiu-14` berbagi set opsi {5, 10, 15, 20, 25} dengan stem berbeda; kunci keduanya benar.
 - `utbk-pm-01` dan `smp-mat-11` berbagi set opsi {5, 6, 7, 8, 9} dengan stem berbeda; kunci keduanya benar.
+- `extra-lbing-100` dan `extra-tkaing-058` memiliki stem identik ("Which English word means \"meningkatkan\"?"), tetapi set opsi berbeda dan kunci masing-masing benar (`enhance` vs `improve`).
 - Stem generik seperti "Gagasan utama paragraf tersebut adalah ..." dan "What is the main idea of the passage?" muncul di beberapa soal dengan passage/opsi berbeda; bukan duplikat isi.
