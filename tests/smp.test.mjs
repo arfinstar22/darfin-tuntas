@@ -149,7 +149,7 @@ test('SMP copy, manifest, and service worker list the new exam and modules', asy
     assert.ok(!/CPNS SKD &(amp;)? TKA/.test(text), 'old 3-exam title remains');
   }
   assert.ok(manifest.includes('SMP'));
-  assert.ok(sw.includes("'darfin-tuntas-v11'"));
+  assert.ok(sw.includes("'darfin-tuntas-v12'"));
   const assets = [...sw.match(/const ASSETS = \[([\s\S]*?)\];/)[1].matchAll(/'([^']+)'/g)].map((m) => m[1]);
   assert.equal(assets.length, 38, 'SW asset count changed; update the offline contract deliberately');
   for (const asset of assets) {

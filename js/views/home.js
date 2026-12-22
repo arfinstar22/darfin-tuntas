@@ -478,9 +478,10 @@ export function renderSettings(state, { swReady = false, canInstall = false } = 
 
       <section class="settings-card" aria-labelledby="set-offline">
         <h2 id="set-offline">${icon('device', 21)} Aplikasi & offline</h2>
-        <p>Pasang Darfin Tuntas di layar utama agar tampil seperti aplikasi dan tetap bisa dibuka tanpa internet setelah kunjungan pertama.</p>
+        <p>Pasang Darfin Tuntas di layar utama agar tampil seperti aplikasi dan tetap bisa dibuka tanpa internet setelah kunjungan pertama. Bisa juga unduh APK Android untuk dipasang langsung tanpa Play Store.</p>
         <div class="btn-row">
           <button class="btn btn-primary" type="button" data-action="install-app">${icon('download', 17)} ${canInstall ? 'Pasang aplikasi' : 'Cara pasang aplikasi'}</button>
+          <a class="btn btn-secondary" href="android/DarfinTuntas.apk" download>${icon('download', 17)} Unduh APK Android</a>
         </div>
         <div class="notice ${swReady ? 'notice-success' : ''}" style="margin-top:14px">
           ${icon(swReady ? 'check' : 'info', 17)}
