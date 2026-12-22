@@ -152,26 +152,26 @@ Invariant struktural + oracle hitung/logika independen di `tests/curated-correct
 
 | ID | Status | Catatan |
 |---|---|---|
-| tka-mat-01 | belum | - |
-| tka-mat-02 | belum | - |
-| tka-mat-03 | belum | - |
-| tka-mat-04 | belum | - |
-| tka-mat-05 | belum | - |
-| tka-mat-06 | belum | - |
-| tka-mat-07 | belum | - |
-| tka-mat-08 | belum | - |
-| tka-mat-09 | belum | - |
-| tka-mat-10 | belum | - |
-| tka-ind-01 | belum | - |
-| tka-ind-02 | belum | - |
-| tka-ind-03 | belum | - |
-| tka-ind-04 | belum | - |
-| tka-ind-05 | belum | - |
-| tka-ind-06 | belum | - |
-| tka-ind-07 | belum | - |
-| tka-ind-08 | belum | - |
-| tka-ind-09 | belum | - |
-| tka-ind-10 | belum | - |
+| tka-mat-01 | sesuai | Oracle independen cocok |
+| tka-mat-02 | sesuai | Oracle independen cocok |
+| tka-mat-03 | sesuai | Oracle independen cocok |
+| tka-mat-04 | sesuai | Oracle independen cocok |
+| tka-mat-05 | sesuai | Oracle independen cocok |
+| tka-mat-06 | sesuai | Oracle independen cocok |
+| tka-mat-07 | sesuai | Oracle independen cocok |
+| tka-mat-08 | sesuai | Oracle independen cocok |
+| tka-mat-09 | sesuai | Oracle independen cocok |
+| tka-mat-10 | sesuai | Oracle independen cocok |
+| tka-ind-01 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| tka-ind-02 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| tka-ind-03 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| tka-ind-04 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| tka-ind-05 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| tka-ind-06 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| tka-ind-07 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| tka-ind-08 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| tka-ind-09 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| tka-ind-10 | sesuai | Review manual: kunci dan pembahasan sesuai |
 | tka-ing-01 | belum | - |
 | tka-ing-02 | belum | - |
 | tka-ing-03 | belum | - |
@@ -182,16 +182,16 @@ Invariant struktural + oracle hitung/logika independen di `tests/curated-correct
 | tka-ing-08 | belum | - |
 | tka-ing-09 | belum | - |
 | tka-ing-10 | belum | - |
-| tka-pen-01 | belum | - |
-| tka-pen-02 | belum | - |
-| tka-pen-03 | belum | - |
-| tka-pen-04 | belum | - |
-| tka-pen-05 | belum | - |
-| tka-pen-06 | belum | - |
-| tka-pen-07 | belum | - |
-| tka-pen-08 | belum | - |
-| tka-pen-09 | belum | - |
-| tka-pen-10 | belum | - |
+| tka-pen-01 | sesuai | Oracle independen cocok |
+| tka-pen-02 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| tka-pen-03 | sesuai | Oracle independen cocok |
+| tka-pen-04 | sesuai | Oracle independen cocok |
+| tka-pen-05 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| tka-pen-06 | sesuai | Oracle independen cocok |
+| tka-pen-07 | sesuai | Oracle independen cocok |
+| tka-pen-08 | sesuai | Oracle independen cocok |
+| tka-pen-09 | sesuai | Oracle independen cocok |
+| tka-pen-10 | sesuai | Oracle independen cocok |
 
 ### js/data/smp.js (180 soal)
 
@@ -640,5 +640,6 @@ Invariant struktural + oracle hitung/logika independen di `tests/curated-correct
 - `utbk-pm-01` dan `smp-mat-11` berbagi set opsi {5, 6, 7, 8, 9} dengan stem berbeda; kunci keduanya benar.
 - `cpns-twk-10` dan `extra-twk-19` memiliki stem identik tentang Rengasdengklok dengan set opsi berbeda; kunci keduanya benar.
 - `cpns-twk-11` dan `extra-twk-07` memiliki stem identik tentang sidang PPKI 18 Agustus 1945 dengan set opsi berbeda; kunci keduanya benar.
+- `tka-pen-04` dan `smp-mat-25` memiliki stem identik tentang rata-rata data 6–10; set opsi berbeda dan kunci keduanya benar (8).
 - `extra-lbing-100` dan `extra-tkaing-058` memiliki stem identik ("Which English word means \"meningkatkan\"?"), tetapi set opsi berbeda dan kunci masing-masing benar (`enhance` vs `improve`).
-- Stem generik seperti "Gagasan utama paragraf tersebut adalah ..." dan "What is the main idea of the passage?" muncul di beberapa soal dengan passage/opsi berbeda; bukan duplikat isi.
+- Stem generik seperti "Gagasan utama paragraf tersebut adalah ...", "Kalimat yang paling efektif adalah ...", "Kalimat yang mengandung majas ... adalah ...", dan "What is the main idea of the passage?" muncul di beberapa soal dengan passage/opsi berbeda; bukan duplikat isi.

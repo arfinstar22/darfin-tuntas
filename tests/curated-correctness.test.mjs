@@ -206,6 +206,88 @@ Object.assign(ORACLES, {
     const n = 6;
     assertKeyText(q, String(n * (n + 1)), q.id, '30 + 12 = 42');
   },
+  'tka-mat-01': (q) => {
+    const [a, b, c] = [1, -7, 10];
+    const sum = -b / a;
+    const product = c / a;
+    assertKeyText(q, String(sum * sum - 2 * product), q.id, '49 − 20 = 29');
+  },
+  'tka-mat-02': (q) => {
+    const limit = (2 * 2) / 1;
+    assertKeyText(q, String(limit), q.id, 'x→2 = 4');
+  },
+  'tka-mat-03': (q) => {
+    const value = 2 * 3 * 2 - 4;
+    assertKeyText(q, String(value), q.id, '12 − 4 = 8');
+  },
+  'tka-mat-04': (q) => {
+    const integral = 2 ** 2 - 0 ** 2;
+    assertKeyText(q, String(integral), q.id, '2² − 0² = 4');
+  },
+  'tka-mat-05': (q) => {
+    const total = Math.sin(Math.PI / 6) + Math.cos(Math.PI / 3);
+    assertKeyText(q, String(total), q.id, 'Jumlahnya 1');
+  },
+  'tka-mat-06': (q) => assertKeyText(q, String(Math.log2(32)), q.id, '2⁵ = 32'),
+  'tka-mat-07': (q) => {
+    const a = 3;
+    const b = 7 - 3;
+    assertKeyText(q, String(a + 9 * b), q.id, '3 + 9(4) = 39');
+  },
+  'tka-mat-08': (q) => {
+    const side = Math.sqrt(150 / 6);
+    assertKeyText(q, `${side ** 3} cm³`, q.id, 's³ = 125 cm³');
+  },
+  'tka-mat-09': (q) => {
+    const data = [3, 4, 4, 5, 6, 6, 6, 7];
+    const counts = new Map();
+    for (const value of data) counts.set(value, (counts.get(value) || 0) + 1);
+    const [mode] = [...counts.entries()].sort((x, y) => y[1] - x[1])[0];
+    assertKeyText(q, String(mode), q.id, 'Angka 6 muncul tiga kali');
+  },
+  'tka-mat-10': (q) => {
+    const gcd = (x, y) => (y === 0 ? x : gcd(y, x % y));
+    const g = gcd(4, 52);
+    assertKeyText(q, `${4 / g}/${52 / g}`, q.id, '4/52 = 1/13');
+  },
+  'tka-pen-01': (q) => assertKeyText(q, String(6 ** 2), q.id, '6² = 36'),
+  'tka-pen-03': (q) => {
+    const value = 0.15 * 240;
+    assertKeyText(q, String(value), q.id, '0,15 × 240 = 36');
+  },
+  'tka-pen-04': (q) => {
+    const data = [6, 7, 8, 9, 10];
+    const mean = data.reduce((sum, value) => sum + value, 0) / data.length;
+    assertKeyText(q, String(mean), q.id, '40 ÷ 5 = 8');
+  },
+  'tka-pen-06': (q) => {
+    let term = 81;
+    for (let i = 0; i < 4; i++) term /= 3;
+    assertKeyText(q, String(term), q.id, '3 ÷ 3 = 1');
+  },
+  'tka-pen-07': (q) => {
+    const citra = 20;
+    const budi = citra - 3;
+    const andi = budi + 4;
+    assertKeyText(q, `${andi} tahun`, q.id, '17 + 4 = 21');
+  },
+  'tka-pen-08': (q) => {
+    const order = { P: 3, Q: 2, R: 1 };
+    assert.ok(order.P > order.Q && order.Q > order.R);
+    const relation = order.P > order.R ? 'P > R' : 'other';
+    assertKeyText(q, relation, q.id, 'P > Q > R');
+  },
+  'tka-pen-09': (q) => {
+    const value = (2 / 5) * 150;
+    assertKeyText(q, String(value), q.id, '2 × 30 = 60');
+  },
+  'tka-pen-10': (q) => {
+    const queue = ['Rina'];
+    queue.push('Sari');
+    queue.push('Tono');
+    queue.push('Dedi');
+    assertKeyText(q, queue[queue.length - 1], q.id, 'Rina, Sari, Tono, Dedi');
+  },
 });
 
 test('curated calculation/logic oracles match independent answers', () => {
