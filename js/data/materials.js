@@ -784,6 +784,321 @@ export const MATERIALS = [
     ],
   },
   {
+    subjectId: 'tka-mat',
+    title: 'Matematika',
+    summary:
+      'Materi inti aljabar dan fungsi, kalkulus dasar, trigonometri dan logaritma, serta bangun ruang, statistika, dan peluang.',
+    topics: [
+      {
+        id: 'tka-mat-aljabar',
+        title: 'Aljabar & fungsi',
+        summary:
+          'Selesaikan persamaan kuadrat, pertidaksamaan, fungsi, dan operasi aljabar tingkat SMA dengan langkah yang rapi.',
+        points: [
+          'Akar-akar persamaan kuadrat ax² + bx + c = 0 memenuhi x₁ + x₂ = −b/a dan x₁x₂ = c/a.',
+          'Nilai x₁² + x₂² dapat dihitung dari jumlah dan hasil kali akar tanpa mencari akar satu per satu.',
+          'Fungsi f(x) dievaluasi dengan substitusi nilai x, sedangkan komposisi f(g(x)) dihitung dari dalam ke luar.',
+          'Pertidaksamaan diselesaikan dengan memindahkan suku, memfaktorkan, lalu menguji tanda pada garis bilangan.',
+        ],
+        formula: 'x₁ + x₂ = −b/a; x₁x₂ = c/a; x₁² + x₂² = (x₁ + x₂)² − 2x₁x₂',
+        example:
+          'Untuk x² − 7x + 10 = 0, x₁ + x₂ = 7 dan x₁x₂ = 10, sehingga x₁² + x₂² = 49 − 20 = 29.',
+        strategy:
+          'Cek apakah jumlah dan hasil kali akar cukup, faktorkan bila mudah, dan substitusikan kembali untuk memastikan hasil.',
+        practiceTopic: 'Persamaan kuadrat',
+      },
+      {
+        id: 'tka-mat-kalkulus',
+        title: 'Kalkulus dasar: limit, turunan, integral',
+        summary:
+          'Hitung limit fungsi, turunan, dan integral dasar menggunakan aturan pangkat serta substitusi yang tepat.',
+        points: [
+          'Limit bentuk 0/0 diselesaikan dengan memfaktorkan atau menyederhanakan bentuk aljabar lebih dulu.',
+          'Turunan xⁿ adalah n xⁿ⁻¹; turunan konstanta nol dan turunan hasil kali memakai aturan perkalian.',
+          'Integral tak tentu xⁿ adalah xⁿ⁺¹/(n + 1) + C untuk n ≠ −1.',
+          'Integral tentu dievaluasi dengan antiturunan pada batas atas dikurangi batas bawah.',
+        ],
+        formula: 'd/dx (xⁿ) = n xⁿ⁻¹; ∫ xⁿ dx = xⁿ⁺¹/(n + 1) + C; ∫ₐᵇ f(x) dx = F(b) − F(a)',
+        example:
+          'Jika f(x) = 3x² − 4x + 1, maka f′(x) = 6x − 4 sehingga f′(2) = 12 − 4 = 8.',
+        strategy:
+          'Tentukan dulu jenis operasi yang diminta, sederhanakan bentuk fungsinya, lalu terapkan aturan turunan atau integral dengan cermat.',
+        practiceTopic: 'Turunan',
+      },
+      {
+        id: 'tka-mat-trigonometri',
+        title: 'Trigonometri, logaritma, & barisan',
+        summary:
+          'Gunakan nilai trigonometri sudut istimewa, definisi logaritma, dan rumus barisan aritmetika atau geometri.',
+        points: [
+          'Nilai sudut istimewa: sin 30° = 1/2, cos 60° = 1/2, sin 45° = √2/2, dan tan 45° = 1.',
+          'Identitas dasar sin²x + cos²x = 1 dan tan x = sin x / cos x.',
+          'Logaritma ᵃlog b = c berarti aᶜ = b; ingat sifat ᵃlog (b × c) = ᵃlog b + ᵃlog c.',
+          'Barisan aritmetika berselisih tetap b, sedangkan barisan geometri berasio tetap r.',
+        ],
+        formula: 'Uₙ = a + (n − 1)b; ᵃlog b = c ⇔ aᶜ = b',
+        example:
+          'sin 30° + cos 60° = 1/2 + 1/2 = 1; jika ²log x = 5, maka x = 2⁵ = 32.',
+        strategy:
+          'Ingat nilai sudut istimewa dan ubah bentuk logaritma ke bentuk pangkat, lalu hitung dengan teliti tanpa mengubah satuan sudut.',
+        practiceTopic: 'Trigonometri',
+      },
+      {
+        id: 'tka-mat-geometri',
+        title: 'Bangun ruang, statistika, & peluang',
+        summary:
+          'Hitung volume dan luas bangun ruang, ukuran pemusatan data, serta peluang kejadian sederhana.',
+        points: [
+          'Volume kubus = s³, volume balok = p × l × t, dan luas permukaan kubus = 6s².',
+          'Rata-rata = jumlah data ÷ banyak data; median adalah nilai tengah data terurut; modus nilai paling sering.',
+          'Peluang kejadian = banyak hasil diharapkan ÷ banyak seluruh kemungkinan, lalu sederhanakan pecahannya.',
+          'Pada soal cerita, samakan satuan volume atau panjang sebelum menghitung.',
+        ],
+        formula: 'V kubus = s³; V balok = p × l × t; P(A) = n(A) / n(S)',
+        example:
+          'Kubus dengan luas permukaan 150 cm² memiliki sisi 5 cm, sehingga volumenya 5³ = 125 cm³.',
+        strategy:
+          'Gambar bangun atau tulis data terurut lebih dulu, pilih rumus yang sesuai, dan periksa satuan serta penyederhanaan pecahan.',
+        practiceTopic: 'Bangun ruang',
+      },
+    ],
+  },
+  {
+    subjectId: 'tka-ind',
+    title: 'Bahasa Indonesia',
+    summary:
+      'Materi inti gagasan utama dan makna kata, ejaan dan kalimat efektif, struktur jenis teks, serta majas dan sudut pandang.',
+    topics: [
+      {
+        id: 'tka-ind-gagasan',
+        title: 'Gagasan utama & makna kata',
+        summary:
+          'Temukan gagasan utama, simpulan, dan makna kata dalam teks dengan membaca kalimat kunci serta konteksnya.',
+        points: [
+          'Gagasan utama biasanya terdapat pada kalimat utama di awal atau akhir paragraf.',
+          'Simpulan yang tepat didukung seluruh paragraf, bukan hanya satu kalimat pendukung.',
+          'Makna kata dapat ditentukan dari konteks kalimat, kata lain yang sejajar, atau lawan kata di sekitarnya.',
+          'Opsi yang terlalu mutlak atau menambah informasi di luar teks biasanya salah.',
+        ],
+        example:
+          'Teks tentang perbaikan drainase dan partisipasi warga memiliki gagasan utama bahwa penanganan banjir perlu perbaikan drainase disertai partisipasi warga.',
+        strategy:
+          'Baca kalimat pertama dan terakhir, tandai kata kunci pertanyaan, lalu eliminasi opsi yang hanya memuat detail atau terlalu luas.',
+        practiceTopic: 'Gagasan utama',
+      },
+      {
+        id: 'tka-ind-kebahasaan',
+        title: 'Ejaan, kalimat efektif, & konjungsi',
+        summary:
+          'Gunakan ejaan, kata baku, kata depan, kalimat efektif, dan konjungsi secara tepat dalam penulisan.',
+        points: [
+          'Kata baku mengikuti KBBI, misalnya praktik, izin, objek, dan analisis.',
+          'Kata depan di dan ke ditulis terpisah saat menunjukkan tempat, misalnya di sekolah dan ke perpustakaan.',
+          'Kalimat efektif tidak mengulang makna yang sama dan memiliki subjek serta predikat yang jelas.',
+          'Konjungsi seperti tetapi, karena, sehingga, dan meskipun menandai hubungan pertentangan, sebab, akibat, atau konsesif.',
+        ],
+        formula: 'Kalimat efektif = subjek jelas + predikat jelas + hemat kata + logis',
+        example:
+          '“Siswa diminta membawa alat tulis dan kertas” lebih efektif daripada “Para siswa-siswa mengikuti lomba”.',
+        strategy:
+          'Periksa kata boros, kata baku, dan tanda baca pada tiap opsi, lalu pilih kalimat yang paling logis dan hemat kata.',
+        practiceTopic: 'Kalimat efektif',
+      },
+      {
+        id: 'tka-ind-struktur',
+        title: 'Struktur & jenis teks',
+        summary:
+          'Kenali tujuan, struktur, dan ciri kebahasaan teks eksposisi, prosedur, deskripsi, negosiasi, dan pidato persuasif.',
+        points: [
+          'Teks eksposisi tersusun atas tesis, argumen, dan penegasan ulang.',
+          'Teks prosedur memuat tujuan, alat dan bahan, serta langkah-langkah yang sering memakai kalimat perintah.',
+          'Teks deskripsi menggambarkan objek dengan pancaindra, sedangkan teks negosiasi bertujuan mencapai kesepakatan.',
+          'Pidato persuasif bertujuan meyakinkan pendengar dan sering memakai ajakan serta kata emotif.',
+        ],
+        formula: 'Eksposisi: tesis → argumen → penegasan ulang; Prosedur: tujuan → alat/bahan → langkah',
+        example:
+          'Kalimat “Pasirnya terasa hangat di telapak kaki” merupakan ciri teks deskripsi karena melibatkan pancaindra.',
+        strategy:
+          'Tentukan tujuan teks lebih dulu, ingat urutan strukturnya, lalu cocokkan ciri kalimat pada soal dengan jenis teks yang sesuai.',
+        practiceTopic: 'Struktur teks eksposisi',
+      },
+      {
+        id: 'tka-ind-majas',
+        title: 'Majas & sudut pandang',
+        summary:
+          'Bedakan jenis majas dan tentukan sudut pandang penceritaan dalam kutipan teks sastra maupun nonsastra.',
+        points: [
+          'Personifikasi memberikan sifat manusia kepada benda atau alam, misalnya “angin membisikkan rahasia”.',
+          'Simile memakai kata pembanding seperti, bagai, atau secepat, sedangkan metafora membandingkan langsung tanpa kata pembanding.',
+          'Hiperbola melebih-lebihkan keadaan, misalnya “suaranya menggelegar memenuhi ruangan”.',
+          'Sudut pandang orang pertama memakai aku atau saya, sedangkan orang ketiga memakai dia, ia, atau nama tokoh.',
+        ],
+        formula: 'Personifikasi: benda berperilaku manusia; Simile: A seperti B; Metafora: A adalah B',
+        example:
+          'Kalimat “Angin membisikkan rahasia di telinga malam” menggunakan majas personifikasi.',
+        strategy:
+          'Cari kata pembanding untuk membedakan simile dan metafora, lalu periksa siapa yang bercerita untuk menentukan sudut pandang.',
+        practiceTopic: 'Majas',
+      },
+    ],
+  },
+  {
+    subjectId: 'tka-ing',
+    title: 'Bahasa Inggris',
+    summary:
+      'Materi inti tenses dan struktur kalimat, conditional dan passive voice, kosakata sinonim serta antonim, dan reading comprehension.',
+    topics: [
+      {
+        id: 'tka-ing-tenses',
+        title: 'Tenses & sentence structure',
+        summary:
+          'Pilih tense dan struktur kalimat bahasa Inggris yang tepat berdasarkan penanda waktu serta subjek kalimat.',
+        points: [
+          'Simple present memakai verb 1 dan menambah -s/-es untuk subjek he, she, it; penandanya every day dan usually.',
+          'Present continuous memakai am/is/are + V-ing untuk kegiatan yang sedang berlangsung.',
+          'Simple past memakai verb 2 dengan penanda yesterday atau last week.',
+          'Present perfect memakai have/has + V3 untuk kegiatan yang berlanjut atau baru selesai, sering dengan since atau for.',
+        ],
+        formula: 'Simple present: S + V1(-s/-es); Simple future: S + will + V1; Present perfect: S + have/has + V3',
+        example:
+          'She goes to school every day; We have lived in Bandung since 2020; Tomorrow they will watch the match.',
+        strategy:
+          'Temukan penanda waktu dan subjek lebih dulu, lalu cocokkan bentuk kata kerja dengan pola tense yang sesuai.',
+        practiceTopic: 'Simple present tense',
+      },
+      {
+        id: 'tka-ing-grammar',
+        title: 'Conditional, passive, question tag, & preposition',
+        summary:
+          'Kuasai pola conditional, passive voice, question tag, dan penggunaan preposition yang sering muncul di TKA.',
+        points: [
+          'Conditional type 3 memakai If + had + V3, S + would have + V3 untuk pengandaian masa lalu.',
+          'Passive voice dibentuk dengan be + V3; simple past passive memakai was/were + V3.',
+          'Question tag mengikuti auxiliary dan subjek kalimat utama, misalnya “She goes..., doesn’t she?”.',
+          'Preposition seperti in, on, at, by, dan to mengikuti pola tetap yang perlu dihafalkan dalam frasa.',
+        ],
+        formula: 'If + S + had + V3, S + would have + V3; Passive: S + be + V3',
+        example:
+          'If I had known it earlier, I would have told you; The book was read by thousands of students last year.',
+        strategy:
+          'Tentukan jenis kalimat dan auxiliary yang sesuai, lalu periksa kesesuaian waktu, subjek, dan bentuk kata kerja sebelum memilih.',
+        practiceTopic: 'Conditional',
+      },
+      {
+        id: 'tka-ing-vocab',
+        title: 'Vocabulary: synonym & antonym',
+        summary:
+          'Perluas kosakata bahasa Inggris dengan sinonim, antonim, dan petunjuk konteks dalam kalimat.',
+        points: [
+          'Synonym adalah kata dengan makna sama atau dekat, misalnya abundant = plentiful.',
+          'Antonym adalah lawan kata, misalnya scarce berantonim dengan abundant.',
+          'Gunakan petunjuk konteks, contoh, atau kata penghubung kontras seperti but untuk menebak makna kata.',
+          'Perhatikan kelas kata: noun, verb, adjective, dan adverb harus cocok dengan posisi kata dalam kalimat.',
+        ],
+        formula: 'Sinonim: abundant = plentiful; Antonim: abundant ≠ scarce',
+        example: 'The word “abundant” is closest in meaning to plentiful.',
+        strategy:
+          'Tentukan kelas kata yang dibutuhkan, baca konteks kalimat, lalu bandingkan semua opsi sebelum memilih sinonim atau antonim yang tepat.',
+        practiceTopic: 'Synonym',
+      },
+      {
+        id: 'tka-ing-reading',
+        title: 'Reading comprehension & main idea',
+        summary:
+          'Temukan gagasan utama, informasi rinci, inferensi, dan makna kosakata dalam teks bahasa Inggris.',
+        points: [
+          'Main idea adalah inti keseluruhan teks, sering dinyatakan pada kalimat pertama atau terakhir.',
+          'Detail questions dijawab dengan memindai kata kunci pertanyaan pada teks.',
+          'Inference adalah simpulan yang didukung bukti teks, bukan pendapat pribadi.',
+          'Vocabulary in context ditentukan dengan membaca kalimat sebelum dan sesudah kata yang ditanyakan.',
+        ],
+        example:
+          'A passage about food waste in several countries has the main idea that solutions must depend on where the loss occurs.',
+        strategy:
+          'Baca pertanyaan lebih dulu, pindai kata kunci pada teks, lalu pilih opsi yang didukung bukti teks dan tidak terlalu luas.',
+        practiceTopic: 'Main idea',
+      },
+    ],
+  },
+  {
+    subjectId: 'tka-pen',
+    title: 'Penalaran Akademik',
+    summary:
+      'Materi inti logika dan silogisme, pola bilangan, persentase dan rata-rata, serta interpretasi data, inferensi, dan logika urutan.',
+    topics: [
+      {
+        id: 'tka-pen-logika',
+        title: 'Logika & silogisme',
+        summary:
+          'Tarik simpulan yang sah dari premis, negasi, dan pernyataan majemuk menggunakan aturan logika dasar.',
+        points: [
+          'Silogisme kategoris: jika semua A adalah B dan x adalah A, maka x adalah B.',
+          'Modus ponens: p ⇒ q dan p menghasilkan q; modus tollens: p ⇒ q dan ¬q menghasilkan ¬p.',
+          'Negasi “semua A adalah B” adalah “ada A yang bukan B”.',
+          'Simpulan yang sah tidak boleh menambah informasi atau memakai kata mutlak di luar premis.',
+        ],
+        formula: 'Semua A adalah B; x ∈ A ⇒ x ∈ B; p ⇒ q, p ⊢ q; p ⇒ q, ¬q ⊢ ¬p',
+        example: 'Semua mamalia bernapas dengan paru-paru. Paus mamalia, jadi paus bernapas dengan paru-paru.',
+        strategy:
+          'Tulis premis secara ringkas, lalu pilih opsi yang hanya mengikuti premis tanpa asumsi tambahan.',
+        practiceTopic: 'Silogisme',
+      },
+      {
+        id: 'tka-pen-pola',
+        title: 'Pola bilangan',
+        summary:
+          'Temukan aturan barisan angka melalui selisih, rasio, pola kuadrat, atau pola bertingkat untuk menentukan suku berikutnya.',
+        points: [
+          'Periksa selisih antarsuku untuk barisan aritmetika dan rasio antarsuku untuk barisan geometri.',
+          'Barisan kuadrat bilangan seperti 1, 4, 9, 16, 25 memiliki suku ke-n = n².',
+          'Deret panjang bisa bergantian antara dua pola berbeda pada suku ganjil dan genap.',
+          'Uji pola yang ditemukan pada beberapa suku terakhir sebelum memilih jawaban.',
+        ],
+        formula: 'Aritmetika: Uₙ = a + (n − 1)b; Geometri: Uₙ = a × rⁿ⁻¹; Kuadrat: Uₙ = n²',
+        example: 'Barisan 1, 4, 9, 16, 25, ... memiliki suku berikutnya 6² = 36.',
+        strategy:
+          'Tulis selisih atau rasio di bawah barisan, pertimbangkan pola kuadrat atau pola bergantian, lalu verifikasi pada semua suku.',
+        practiceTopic: 'Pola bilangan',
+      },
+      {
+        id: 'tka-pen-aritmetika',
+        title: 'Persentase, perbandingan, rata-rata, & umur',
+        summary:
+          'Selesaikan soal persentase, perbandingan, rata-rata, dan usia dengan menerjemahkan kalimat menjadi persamaan sederhana.',
+        points: [
+          'Persentase dari suatu nilai dihitung dengan mengalikan persentase dalam bentuk desimal dengan nilai tersebut.',
+          'Rata-rata = jumlah data ÷ banyak data; nilai yang hilang dicari dari total yang seharusnya.',
+          'Perbandingan senilai dan berbalik nilai dibedakan dari apakah besarannya naik bersama atau berlawanan.',
+          'Soal umur diselesaikan dengan memisalkan usia sekarang lalu menuliskan hubungan usia pada waktu yang disebut.',
+        ],
+        formula: 'p% × N = (p/100) × N; rata-rata = jumlah data ÷ banyak data',
+        example:
+          'Rata-rata lima nilai 78 dengan empat nilai diketahui 70, 80, 75, 85; nilai kelima = 5 × 78 − 310 = 80.',
+        strategy:
+          'Terjemahkan kalimat soal menjadi persamaan, samakan satuan, lalu substitusikan kembali hasil untuk memeriksa kebenarannya.',
+        practiceTopic: 'Persentase',
+      },
+      {
+        id: 'tka-pen-data',
+        title: 'Data, inferensi, & logika urutan',
+        summary:
+          'Baca tabel, grafik, dan pernyataan untuk menarik inferensi serta menentukan urutan yang paling logis.',
+        points: [
+          'Simpulan yang sah harus didukung data atau premis, bukan perasaan atau pengetahuan umum di luar teks.',
+          'Pada soal urutan, tulis posisi atau peringkat dari syarat yang paling pasti lebih dulu.',
+          'Perhatikan kata kunci seperti selalu, mungkin, tidak, dan paling untuk menentukan cakupan simpulan.',
+          'Periksa kembali setiap opsi terhadap semua syarat sebelum memilih jawaban.',
+        ],
+        formula: 'Simpulan sah = hanya mengikuti premis/data tanpa asumsi tambahan',
+        example:
+          'Jika Rina datang sebelum Sari, lalu Tono dan Dedi datang setelah Sari, maka urutan paling awal dilayani adalah Rina.',
+        strategy:
+          'Susun tabel atau sketsa urutan dari syarat yang diketahui, lalu uji opsi dengan semua syarat yang diberikan.',
+        practiceTopic: 'Inferensi',
+      },
+    ],
+  },
+  {
     subjectId: 'smp-mat',
     title: 'Matematika',
     summary:
