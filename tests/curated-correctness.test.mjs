@@ -157,6 +157,55 @@ Object.assign(ORACLES, {
     const sugar = (400 / 250) * 26;
     assertKeyText(q, `${idNumber(Number(sugar.toFixed(1)))} gram`, q.id, '1,6 × 26 = 41,6');
   },
+  'cpns-tiu-04': (q) => {
+    let term = 3;
+    let delta = 2;
+    for (let i = 0; i < 4; i++) {
+      term += delta;
+      delta *= 2;
+    }
+    assertKeyText(q, String(term), q.id, '17 + 16 = 33');
+  },
+  'cpns-tiu-05': (q) => {
+    const codes = [...'ACFJO'].map((ch) => ch.charCodeAt(0) - 64);
+    const step = codes[codes.length - 1] - codes[codes.length - 2] + 1;
+    const next = codes[codes.length - 1] + step;
+    assertKeyText(q, String.fromCharCode(64 + next), q.id, 'U(21)');
+  },
+  'cpns-tiu-08': (q) => {
+    const price = (45000 / 3) * 5;
+    assertKeyText(q, `Rp${fmtId(price)}`, q.id, 'Rp75.000');
+  },
+  'cpns-tiu-09': (q) => {
+    const days = 1 / (1 / 6 + 1 / 3);
+    assertKeyText(q, `${days} hari`, q.id, 'Waktu = 2 hari');
+  },
+  'cpns-tiu-10': (q) => {
+    const distance = (180 / 2.5) * 4;
+    assertKeyText(q, `${distance} km`, q.id, '72 × 4 = 288');
+  },
+  'cpns-tiu-11': (q) => {
+    const shift = 'L'.charCodeAt(0) - 'K'.charCodeAt(0);
+    const encoded = [...'TES'].map((ch) => String.fromCharCode(ch.charCodeAt(0) + shift)).join('');
+    assertKeyText(q, encoded, q.id, 'T→U, E→F, S→T');
+  },
+  'cpns-tiu-12': (q) => {
+    const heights = { A: 2, B: 1, C: 0, D: 3 };
+    const tallest = Object.entries(heights).sort((x, y) => y[1] - x[1])[0][0];
+    assertKeyText(q, tallest, q.id, 'D > A > B > C');
+  },
+  'cpns-tiu-13': (q) => {
+    const finalPrice = 200000 * 0.75 * 0.9;
+    assertKeyText(q, `Rp${fmtId(finalPrice)}`, q.id, 'Rp135.000');
+  },
+  'cpns-tiu-14': (q) => {
+    const neither = 50 - (30 + 25 - 10);
+    assertKeyText(q, String(neither), q.id, '50 − 45 = 5');
+  },
+  'cpns-tiu-15': (q) => {
+    const n = 6;
+    assertKeyText(q, String(n * (n + 1)), q.id, '30 + 12 = 42');
+  },
 });
 
 test('curated calculation/logic oracles match independent answers', () => {

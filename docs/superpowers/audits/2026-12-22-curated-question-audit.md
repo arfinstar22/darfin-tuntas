@@ -117,36 +117,36 @@ Invariant struktural + oracle hitung/logika independen di `tests/curated-correct
 | cpns-twk-13 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
 | cpns-twk-14 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
 | cpns-twk-15 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
-| cpns-tiu-01 | belum | - |
-| cpns-tiu-02 | belum | - |
-| cpns-tiu-03 | belum | - |
-| cpns-tiu-04 | belum | - |
-| cpns-tiu-05 | belum | - |
-| cpns-tiu-06 | belum | - |
-| cpns-tiu-07 | belum | - |
-| cpns-tiu-08 | belum | - |
-| cpns-tiu-09 | belum | - |
-| cpns-tiu-10 | belum | - |
-| cpns-tiu-11 | belum | - |
-| cpns-tiu-12 | belum | - |
-| cpns-tiu-13 | belum | - |
-| cpns-tiu-14 | belum | - |
-| cpns-tiu-15 | belum | - |
-| cpns-tkp-01 | belum | - |
-| cpns-tkp-02 | belum | - |
-| cpns-tkp-03 | belum | - |
-| cpns-tkp-04 | belum | - |
-| cpns-tkp-05 | belum | - |
-| cpns-tkp-06 | belum | - |
-| cpns-tkp-07 | belum | - |
-| cpns-tkp-08 | belum | - |
-| cpns-tkp-09 | belum | - |
-| cpns-tkp-10 | belum | - |
-| cpns-tkp-11 | belum | - |
-| cpns-tkp-12 | belum | - |
-| cpns-tkp-13 | belum | - |
-| cpns-tkp-14 | belum | - |
-| cpns-tkp-15 | belum | - |
+| cpns-tiu-01 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| cpns-tiu-02 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| cpns-tiu-03 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| cpns-tiu-04 | sesuai | Oracle independen cocok |
+| cpns-tiu-05 | sesuai | Oracle independen cocok |
+| cpns-tiu-06 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| cpns-tiu-07 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| cpns-tiu-08 | sesuai | Oracle independen cocok |
+| cpns-tiu-09 | sesuai | Oracle independen cocok |
+| cpns-tiu-10 | sesuai | Oracle independen cocok |
+| cpns-tiu-11 | sesuai | Oracle independen cocok |
+| cpns-tiu-12 | sesuai | Oracle independen cocok |
+| cpns-tiu-13 | sesuai | Oracle independen cocok |
+| cpns-tiu-14 | sesuai | Oracle independen cocok |
+| cpns-tiu-15 | sesuai | Oracle independen cocok |
+| cpns-tkp-01 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
+| cpns-tkp-02 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
+| cpns-tkp-03 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
+| cpns-tkp-04 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
+| cpns-tkp-05 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
+| cpns-tkp-06 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
+| cpns-tkp-07 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
+| cpns-tkp-08 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
+| cpns-tkp-09 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
+| cpns-tkp-10 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
+| cpns-tkp-11 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
+| cpns-tkp-12 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
+| cpns-tkp-13 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
+| cpns-tkp-14 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
+| cpns-tkp-15 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
 
 ### js/data/tka.js (40 soal)
 
@@ -417,21 +417,21 @@ Invariant struktural + oracle hitung/logika independen di `tests/curated-correct
 | extra-twk-33 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
 | extra-twk-34 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
 | extra-twk-35 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
-| extra-tkp-01 | belum | - |
-| extra-tkp-02 | belum | - |
-| extra-tkp-03 | belum | - |
-| extra-tkp-04 | belum | - |
-| extra-tkp-05 | belum | - |
-| extra-tkp-06 | belum | - |
-| extra-tkp-07 | belum | - |
-| extra-tkp-08 | belum | - |
-| extra-tkp-09 | belum | - |
-| extra-tkp-10 | belum | - |
-| extra-tkp-11 | belum | - |
-| extra-tkp-12 | belum | - |
-| extra-tkp-13 | belum | - |
-| extra-tkp-14 | belum | - |
-| extra-tkp-15 | belum | - |
+| extra-tkp-01 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
+| extra-tkp-02 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
+| extra-tkp-03 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
+| extra-tkp-04 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
+| extra-tkp-05 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
+| extra-tkp-06 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
+| extra-tkp-07 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
+| extra-tkp-08 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
+| extra-tkp-09 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
+| extra-tkp-10 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
+| extra-tkp-11 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
+| extra-tkp-12 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
+| extra-tkp-13 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
+| extra-tkp-14 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
+| extra-tkp-15 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
 | extra-tkaing-001 | belum | - |
 | extra-tkaing-002 | belum | - |
 | extra-tkaing-003 | belum | - |
