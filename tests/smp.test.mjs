@@ -136,7 +136,7 @@ test('SMP has 30 curated core questions per subject with valid shape', () => {
 });
 
 test('SMP copy, manifest, and service worker list the new exam and modules', async () => {
-  const { readFile } = await import('node:fs/promises');
+  const { readFile, stat } = await import('node:fs/promises');
   const root = new URL('../', import.meta.url);
   const read = (path) => readFile(new URL(path, root), 'utf8');
   const [html, manifest, sw] = await Promise.all([
@@ -150,12 +150,21 @@ test('SMP copy, manifest, and service worker list the new exam and modules', asy
   }
   assert.ok(manifest.includes('SMP'));
   assert.ok(sw.includes("'darfin-tuntas-v10'"));
+  const assets = [...sw.match(/const ASSETS = \[([\s\S]*?)\];/)[1].matchAll(/'([^']+)'/g)].map((m) => m[1]);
+  assert.equal(assets.length, 38, 'SW asset count changed; update the offline contract deliberately');
+  for (const asset of assets) {
+    if (asset === './') continue;
+    const info = await stat(new URL(asset.replace(/^\.\//, ''), root));
+    assert.ok(info.isFile(), `SW asset missing on disk: ${asset}`);
+  }
   for (const asset of [
     './js/data/smp.js',
     './js/data/materials.js',
     './js/data/generators/smp.js',
     './js/views/materials.js',
+    './js/views/home.js',
+    './css/pages.css',
   ]) {
-    assert.ok(sw.includes(`'${asset}'`), `SW missing ${asset}`);
+    assert.ok(assets.includes(asset), `SW missing ${asset}`);
   }
 });

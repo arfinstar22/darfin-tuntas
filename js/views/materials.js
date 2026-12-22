@@ -13,8 +13,8 @@ function examIcon(examId) {
 
 function renderMateriCard(material, count) {
   const subject = SUBJECT_BY_ID[material.subjectId];
-  const exam = EXAMS[subject?.examId] || EXAM_LIST.find((e) => e.subjects.includes(subject));
   const examId = subject?.examId || '';
+  const exam = EXAMS[examId];
   const color = exam?.color || '#0369A1';
   return `<article class="materi-card" style="--exam-color:${color}">
       <div class="materi-card-top">
@@ -75,7 +75,7 @@ function renderMateriList(examId = null) {
         <p class="lead">Pelajari inti tiap topik dalam bahasa yang ringkas, lalu langsung latih soalnya. Tersedia untuk UTBK-SNBT, CPNS SKD, TKA SMA, dan SMP/MTs, dengan contoh dan strategi ujian di setiap topik.</p>
       </div>
       <div class="btn-row">
-        <a class="btn btn-secondary btn-sm" href="#/tryout">${icon('zap', 16)} Try out</a>
+        <a class="btn btn-secondary btn-sm" href="#/tryout${activeExam ? `/${esc(activeExam.id)}` : ''}">${icon('zap', 16)} Try out${activeExam ? ` ${esc(activeExam.short)}` : ''}</a>
       </div>
     </div>
     ${renderExamFilter(activeExam?.id || null)}

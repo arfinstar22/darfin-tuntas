@@ -1,4 +1,4 @@
-// Ringkasan materi inti SMP/MTs untuk pendamping bank soal.
+// Ringkasan materi untuk 20 mapel/subtes empat ujian: UTBK-SNBT, CPNS SKD, TKA SMA, dan SMP/MTs.
 // Setiap topik dipetakan ke nama topik bank soal lewat practiceTopic.
 
 export const MATERIALS = [

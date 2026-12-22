@@ -28,18 +28,22 @@ const minus = (n) => String(n).replace('-', '−');
 
 Object.assign(ORACLES, {
   'utbk-pu-03': (q) => {
-    let term = 4;
-    for (let i = 0; i < 5; i++) term = term * 2 - 1;
-    assertKeyText(q, String(term), q.id, '49×2−1=97');
+    const seq = q.stem.match(/(\d+(?:,\s*\d+)+)/)[1].split(/\s*,\s*/).map(Number);
+    assert.ok(seq.length >= 3, 'cannot parse number sequence from stem');
+    assert.ok(seq.slice(1).every((n, i) => n === seq[i] * 2 - 1), 'stem sequence does not follow ×2−1');
+    assertKeyText(q, String(seq.at(-1) * 2 - 1), q.id, '49×2−1=97');
   },
   'utbk-pu-07': (q) => {
-    const seats = Array(5).fill(null);
-    seats[2] = 'C';
-    seats[1] = 'A';
-    seats[4] = 'B';
-    seats[3] = 'D';
-    seats[0] = 'E';
-    assertKeyText(q, seats[0], q.id, 'ujung kiri ditempati E');
+    const people = ['A', 'B', 'C', 'D', 'E'];
+    const perms = [];
+    const permute = (rest, acc) => {
+      if (!rest.length) return perms.push(acc);
+      rest.forEach((p, i) => permute([...rest.slice(0, i), ...rest.slice(i + 1)], [...acc, p]));
+    };
+    permute(people, []);
+    const valid = perms.filter((s) => s[2] === 'C' && s[1] === 'A' && s[4] === 'B' && s[0] !== 'D' && s[4] !== 'D');
+    assert.equal(valid.length, 1, 'seat constraints from stem must have one solution');
+    assertKeyText(q, valid[0][0], q.id, 'ujung kiri ditempati E');
   },
   'utbk-pu-11': (q) => {
     const codes = [...'BDGK'].map((ch) => ch.charCodeAt(0) - 64);
@@ -190,9 +194,17 @@ Object.assign(ORACLES, {
     assertKeyText(q, encoded, q.id, 'T→U, E→F, S→T');
   },
   'cpns-tiu-12': (q) => {
-    const heights = { A: 2, B: 1, C: 0, D: 3 };
-    const tallest = Object.entries(heights).sort((x, y) => y[1] - x[1])[0][0];
-    assertKeyText(q, tallest, q.id, 'D > A > B > C');
+    const edges = [
+      ...[...q.stem.matchAll(/([A-E]) lebih tinggi daripada ([A-E])/g)].map((m) => [m[1], m[2]]),
+      ...[...q.stem.matchAll(/([A-E]) lebih pendek daripada ([A-E])/g)].map((m) => [m[2], m[1]]),
+    ];
+    assert.ok(edges.length >= 3, 'cannot parse height relations from stem');
+    const reaches = (from, to, seen = new Set()) =>
+      edges.some(([a, b]) => b === to && (a === from || (!seen.has(a) && (seen.add(a), reaches(a, to, seen)))));
+    const people = [...new Set(edges.flat())];
+    const tallest = people.filter((p) => people.every((o) => o === p || reaches(p, o)));
+    assert.equal(tallest.length, 1, 'tallest from stem relations must be unique');
+    assertKeyText(q, tallest[0], q.id, 'D > A > B > C');
   },
   'cpns-tiu-13': (q) => {
     const finalPrice = 200000 * 0.75 * 0.9;
@@ -272,21 +284,38 @@ Object.assign(ORACLES, {
     assertKeyText(q, `${andi} tahun`, q.id, '17 + 4 = 21');
   },
   'tka-pen-08': (q) => {
-    const order = { P: 3, Q: 2, R: 1 };
-    assert.ok(order.P > order.Q && order.Q > order.R);
-    const relation = order.P > order.R ? 'P > R' : 'other';
-    assertKeyText(q, relation, q.id, 'P > Q > R');
+    const edges = [...q.stem.matchAll(/([A-Z]) > ([A-Z])/g)].map((m) => [m[1], m[2]]);
+    assert.ok(edges.length >= 2, 'cannot parse order relations from stem');
+    const closure = new Set(edges.map(([a, b]) => `${a}>${b}`));
+    for (let changed = true; changed; ) {
+      changed = false;
+      for (const first of [...closure]) {
+        const [a, b] = first.split('>');
+        for (const second of [...closure]) {
+          const [c, d] = second.split('>');
+          if (b === c && !closure.has(`${a}>${d}`)) {
+            closure.add(`${a}>${d}`);
+            changed = true;
+          }
+        }
+      }
+    }
+    assertKeyText(q, closure.has('P>R') ? 'P > R' : 'other', q.id, 'P > Q > R');
   },
   'tka-pen-09': (q) => {
     const value = (2 / 5) * 150;
     assertKeyText(q, String(value), q.id, '2 × 30 = 60');
   },
   'tka-pen-10': (q) => {
-    const queue = ['Rina'];
-    queue.push('Sari');
-    queue.push('Tono');
-    queue.push('Dedi');
-    assertKeyText(q, queue[queue.length - 1], q.id, 'Rina, Sari, Tono, Dedi');
+    const pairs = [
+      ...[...q.stem.matchAll(/([A-Z][a-z]+) berada di depan ([A-Z][a-z]+)/g)].map((m) => [m[2], m[1]]),
+      ...[...q.stem.matchAll(/([A-Z][a-z]+) berada di belakang ([A-Z][a-z]+)/g)].map((m) => [m[1], m[2]]),
+    ];
+    assert.ok(pairs.length >= 3, 'cannot parse queue relations from stem');
+    const people = [...new Set(pairs.flat())];
+    const last = people.filter((p) => !pairs.some(([, front]) => front === p));
+    assert.equal(last.length, 1, 'last in queue from stem relations must be unique');
+    assertKeyText(q, last[0], q.id, 'Rina, Sari, Tono, Dedi');
   },
   'smp-mat-01': (q) => {
     const value = -12 + 5 * -3;
