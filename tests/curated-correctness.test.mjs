@@ -506,3 +506,16 @@ test('all 599 curated questions satisfy structural invariants', () => {
     }
   }
 });
+
+test('audit report records a reviewed status for every curated question', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const report = await readFile(
+    new URL('../docs/superpowers/audits/2026-12-22-curated-question-audit.md', import.meta.url),
+    'utf8',
+  );
+  for (const q of CURATED) {
+    const escaped = q.id.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const row = new RegExp(`\\|\\s*${escaped}\\s*\\|\\s*(sesuai|diperbaiki)\\s*\\|`);
+    assert.match(report, row, `audit report missing reviewed status for ${q.id}`);
+  }
+});

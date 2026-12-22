@@ -7,6 +7,9 @@ Generator 27 template × 6.000 seed tetap diverifikasi oleh `tests/generator-cor
 ## Metode
 Invariant struktural + oracle hitung/logika independen di `tests/curated-correctness.test.mjs`; review manual seluruh soal verbal/reading/TWK/TKP/konsep; test regresi untuk setiap soal yang diperbaiki.
 
+## Ringkasan
+599 dari 599 soal berstatus `sesuai`. Tidak ditemukan cacat objektif pada kunci, opsi, atau pembahasan, sehingga file data soal tidak diubah. Sebanyak 101 soal hitung/logika diverifikasi oracle independen; sisanya direview manual. Duplikat dan set opsi yang beririsan dicatat di bagian Observasi duplikat; kunci semuanya tetap benar.
+
 ## Status per soal
 
 ### js/data/utbk.js (84 soal)
