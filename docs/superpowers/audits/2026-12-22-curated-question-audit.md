@@ -172,16 +172,16 @@ Invariant struktural + oracle hitung/logika independen di `tests/curated-correct
 | tka-ind-08 | sesuai | Review manual: kunci dan pembahasan sesuai |
 | tka-ind-09 | sesuai | Review manual: kunci dan pembahasan sesuai |
 | tka-ind-10 | sesuai | Review manual: kunci dan pembahasan sesuai |
-| tka-ing-01 | belum | - |
-| tka-ing-02 | belum | - |
-| tka-ing-03 | belum | - |
-| tka-ing-04 | belum | - |
-| tka-ing-05 | belum | - |
-| tka-ing-06 | belum | - |
-| tka-ing-07 | belum | - |
-| tka-ing-08 | belum | - |
-| tka-ing-09 | belum | - |
-| tka-ing-10 | belum | - |
+| tka-ing-01 | sesuai | Review manual: grammar, kunci, dan pembahasan sesuai |
+| tka-ing-02 | sesuai | Review manual: grammar, kunci, dan pembahasan sesuai |
+| tka-ing-03 | sesuai | Review manual: grammar, kunci, dan pembahasan sesuai |
+| tka-ing-04 | sesuai | Review manual: grammar, kunci, dan pembahasan sesuai |
+| tka-ing-05 | sesuai | Review manual: grammar, kunci, dan pembahasan sesuai |
+| tka-ing-06 | sesuai | Review manual: grammar, kunci, dan pembahasan sesuai |
+| tka-ing-07 | sesuai | Review manual: grammar, kunci, dan pembahasan sesuai |
+| tka-ing-08 | sesuai | Review manual: grammar, kunci, dan pembahasan sesuai |
+| tka-ing-09 | sesuai | Review manual: grammar, kunci, dan pembahasan sesuai |
+| tka-ing-10 | sesuai | Review manual: grammar, kunci, dan pembahasan sesuai |
 | tka-pen-01 | sesuai | Oracle independen cocok |
 | tka-pen-02 | sesuai | Review manual: kunci dan pembahasan sesuai |
 | tka-pen-03 | sesuai | Oracle independen cocok |
@@ -432,106 +432,106 @@ Invariant struktural + oracle hitung/logika independen di `tests/curated-correct
 | extra-tkp-13 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
 | extra-tkp-14 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
 | extra-tkp-15 | sesuai | Review manual: skor berbobot dan pembahasan sesuai |
-| extra-tkaing-001 | belum | - |
-| extra-tkaing-002 | belum | - |
-| extra-tkaing-003 | belum | - |
-| extra-tkaing-004 | belum | - |
-| extra-tkaing-005 | belum | - |
-| extra-tkaing-006 | belum | - |
-| extra-tkaing-007 | belum | - |
-| extra-tkaing-008 | belum | - |
-| extra-tkaing-009 | belum | - |
-| extra-tkaing-010 | belum | - |
-| extra-tkaing-011 | belum | - |
-| extra-tkaing-012 | belum | - |
-| extra-tkaing-013 | belum | - |
-| extra-tkaing-014 | belum | - |
-| extra-tkaing-015 | belum | - |
-| extra-tkaing-016 | belum | - |
-| extra-tkaing-017 | belum | - |
-| extra-tkaing-018 | belum | - |
-| extra-tkaing-019 | belum | - |
-| extra-tkaing-020 | belum | - |
-| extra-tkaing-021 | belum | - |
-| extra-tkaing-022 | belum | - |
-| extra-tkaing-023 | belum | - |
-| extra-tkaing-024 | belum | - |
-| extra-tkaing-025 | belum | - |
-| extra-tkaing-026 | belum | - |
-| extra-tkaing-027 | belum | - |
-| extra-tkaing-028 | belum | - |
-| extra-tkaing-029 | belum | - |
-| extra-tkaing-030 | belum | - |
-| extra-tkaing-031 | belum | - |
-| extra-tkaing-032 | belum | - |
-| extra-tkaing-033 | belum | - |
-| extra-tkaing-034 | belum | - |
-| extra-tkaing-035 | belum | - |
-| extra-tkaing-036 | belum | - |
-| extra-tkaing-037 | belum | - |
-| extra-tkaing-038 | belum | - |
-| extra-tkaing-039 | belum | - |
-| extra-tkaing-040 | belum | - |
-| extra-tkaing-041 | belum | - |
-| extra-tkaing-042 | belum | - |
-| extra-tkaing-043 | belum | - |
-| extra-tkaing-044 | belum | - |
-| extra-tkaing-045 | belum | - |
-| extra-tkaing-046 | belum | - |
-| extra-tkaing-047 | belum | - |
-| extra-tkaing-048 | belum | - |
-| extra-tkaing-049 | belum | - |
-| extra-tkaing-050 | belum | - |
-| extra-tkaing-051 | belum | - |
-| extra-tkaing-052 | belum | - |
-| extra-tkaing-053 | belum | - |
-| extra-tkaing-054 | belum | - |
-| extra-tkaing-055 | belum | - |
-| extra-tkaing-056 | belum | - |
-| extra-tkaing-057 | belum | - |
-| extra-tkaing-058 | belum | - |
-| extra-tkaing-059 | belum | - |
-| extra-tkaing-060 | belum | - |
-| extra-tkaing-061 | belum | - |
-| extra-tkaing-062 | belum | - |
-| extra-tkaing-063 | belum | - |
-| extra-tkaing-064 | belum | - |
-| extra-tkaing-065 | belum | - |
-| extra-tkaing-066 | belum | - |
-| extra-tkaing-067 | belum | - |
-| extra-tkaing-068 | belum | - |
-| extra-tkaing-069 | belum | - |
-| extra-tkaing-070 | belum | - |
-| extra-tkaing-071 | belum | - |
-| extra-tkaing-072 | belum | - |
-| extra-tkaing-073 | belum | - |
-| extra-tkaing-074 | belum | - |
-| extra-tkaing-075 | belum | - |
-| extra-tkaing-076 | belum | - |
-| extra-tkaing-077 | belum | - |
-| extra-tkaing-078 | belum | - |
-| extra-tkaing-079 | belum | - |
-| extra-tkaing-080 | belum | - |
-| extra-tkaing-081 | belum | - |
-| extra-tkaing-082 | belum | - |
-| extra-tkaing-083 | belum | - |
-| extra-tkaing-084 | belum | - |
-| extra-tkaing-085 | belum | - |
-| extra-tkaing-086 | belum | - |
-| extra-tkaing-087 | belum | - |
-| extra-tkaing-088 | belum | - |
-| extra-tkaing-089 | belum | - |
-| extra-tkaing-090 | belum | - |
-| extra-tkaing-091 | belum | - |
-| extra-tkaing-092 | belum | - |
-| extra-tkaing-093 | belum | - |
-| extra-tkaing-094 | belum | - |
-| extra-tkaing-095 | belum | - |
-| extra-tkaing-096 | belum | - |
-| extra-tkaing-097 | belum | - |
-| extra-tkaing-098 | belum | - |
-| extra-tkaing-099 | belum | - |
-| extra-tkaing-100 | belum | - |
+| extra-tkaing-001 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-002 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-003 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-004 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-005 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-006 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-007 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-008 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-009 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-010 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-011 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-012 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-013 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-014 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-015 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-016 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-017 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-018 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-019 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-020 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-021 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-022 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-023 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-024 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-025 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-026 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-027 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-028 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-029 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-030 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-031 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-032 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-033 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-034 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-035 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-036 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-037 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-038 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-039 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-040 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-041 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-042 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-043 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-044 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-045 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-046 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-047 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-048 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-049 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-050 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-051 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-052 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-053 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-054 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-055 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-056 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-057 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-058 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-059 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-060 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-061 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-062 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-063 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-064 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-065 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-066 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-067 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-068 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-069 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-070 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-071 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-072 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-073 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-074 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-075 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-076 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-077 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-078 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-079 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-080 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-081 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-082 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-083 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-084 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-085 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-086 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-087 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-088 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-089 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-090 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-091 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-092 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-093 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-094 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-095 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-096 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-097 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-098 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-099 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
+| extra-tkaing-100 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
 | extra-lbing-001 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
 | extra-lbing-002 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
 | extra-lbing-003 | sesuai | Review manual: padanan kosakata dan kunci sesuai |
