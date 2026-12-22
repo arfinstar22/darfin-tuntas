@@ -48,6 +48,7 @@ mkdir -p "$WORK/compiled" "$WORK/gen" "$WORK/classes" "$WORK/dex"
 "$BUILD_TOOLS/apksigner" sign \
   --ks "$KEYSTORE" \
   --ks-pass "file:$KEYSTORE_PASS_FILE" \
+  --v4-signing-enabled false \
   --out "$OUT" \
   "$WORK/app.aligned.apk"
 "$BUILD_TOOLS/apksigner" verify --print-certs "$OUT" | head -3
