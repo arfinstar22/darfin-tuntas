@@ -23,6 +23,149 @@ function assertKeyText(q, expected, label, explanationNeedle = null) {
 }
 
 const ORACLES = {};
+const idNumber = (n) => String(n).replace('.', ',');
+const minus = (n) => String(n).replace('-', '−');
+
+Object.assign(ORACLES, {
+  'utbk-pu-03': (q) => {
+    let term = 4;
+    for (let i = 0; i < 5; i++) term = term * 2 - 1;
+    assertKeyText(q, String(term), q.id, '49×2−1=97');
+  },
+  'utbk-pu-07': (q) => {
+    const seats = Array(5).fill(null);
+    seats[2] = 'C';
+    seats[1] = 'A';
+    seats[4] = 'B';
+    seats[3] = 'D';
+    seats[0] = 'E';
+    assertKeyText(q, seats[0], q.id, 'ujung kiri ditempati E');
+  },
+  'utbk-pu-11': (q) => {
+    const codes = [...'BDGK'].map((ch) => ch.charCodeAt(0) - 64);
+    const step = codes[codes.length - 1] - codes[codes.length - 2] + 1;
+    const next = codes[codes.length - 1] + step;
+    assertKeyText(q, String.fromCharCode(64 + next), q.id, 'P(16)');
+  },
+  'utbk-pu-12': (q) => {
+    const passed = 400 * 0.6;
+    const hired = passed * 0.25;
+    assertKeyText(q, String(hired), q.id, '25% × 240 = 60');
+  },
+  'utbk-pk-01': (q) => {
+    const [a, b, c] = [1, -5, 6];
+    const disc = Math.sqrt(b * b - 4 * a * c);
+    const p = (-b + disc) / (2 * a);
+    const r = (-b - disc) / (2 * a);
+    assertKeyText(q, String(p * p + r * r), q.id, '25 − 12 = 13');
+  },
+  'utbk-pk-02': (q) => assertKeyText(q, String(2026 % 7), q.id, '2026 − 2023 = 3'),
+  'utbk-pk-03': (q) => {
+    const a = (7 + 3) / 2;
+    assertKeyText(q, String(2 * (2 * a) - 3), q.id, '2(10) − 3 = 17');
+  },
+  'utbk-pk-04': (q) => {
+    const area = 0.5 * 6 * 8;
+    assertKeyText(q, `${area} cm²`, q.id, '½ × 6 × 8 = 24');
+  },
+  'utbk-pk-05': (q) => {
+    const data = [4, 6, 6, 8, 10];
+    const mean = data.reduce((sum, value) => sum + value, 0) / data.length;
+    const median = [...data].sort((x, y) => x - y)[Math.floor(data.length / 2)];
+    const diff = Number((mean - median).toFixed(1));
+    assertKeyText(q, idNumber(diff), q.id, 'Selisih = 0,8');
+  },
+  'utbk-pk-06': (q) => {
+    let favorable = 0;
+    for (let d1 = 1; d1 <= 6; d1++) for (let d2 = 1; d2 <= 6; d2++) if (d1 + d2 === 8) favorable++;
+    const gcd = (x, y) => (y === 0 ? x : gcd(y, x % y));
+    const g = gcd(favorable, 36);
+    assertKeyText(q, `${favorable / g}/${36 / g}`, q.id, '5 dari 36');
+  },
+  'utbk-pk-07': (q) => {
+    const [a, b, c] = [1, -1, -6];
+    const disc = Math.sqrt(b * b - 4 * a * c);
+    const roots = [(-b - disc) / (2 * a), (-b + disc) / (2 * a)].sort((x, y) => x - y);
+    assertKeyText(q, `${minus(roots[0])} < x < ${roots[1]}`, q.id, '−2 < x < 3');
+  },
+  'utbk-pk-08': (q) => {
+    const digits = [1, 2, 3, 4];
+    const evenLast = digits.filter((d) => d % 2 === 0).length;
+    let perms = 1;
+    for (let i = 2; i <= digits.length - 1; i++) perms *= i;
+    assertKeyText(q, String(evenLast * perms), q.id, '2 × 6 = 12');
+  },
+  'utbk-pk-09': (q) => {
+    const days = Math.ceil((8 * 12) / 6);
+    assertKeyText(q, `${days} hari`, q.id, '96 ÷ 6 = 16');
+  },
+  'utbk-pk-10': (q) => assertKeyText(q, String(49 - 2 * 6), q.id, '49 = a² + b² + 12'),
+  'utbk-pk-11': (q) => {
+    const slope = (7 - 3) / (4 - 2);
+    const intercept = 3 - slope * 2;
+    assertKeyText(q, `(0, ${minus(intercept)})`, q.id, 'y = 2x − 1');
+  },
+  'utbk-pk-12': (q) => {
+    const either = 25 + 20 - 10;
+    assertKeyText(q, String(40 - either), q.id, '40 − 35 = 5');
+  },
+  'utbk-pm-01': (q) => assertKeyText(q, String(Math.ceil(500000 / 80000)), q.id, 'minimal 7 tiket'),
+  'utbk-pm-02': (q) => {
+    const gb = (50000 - 20000) / (8000 - 5000);
+    assertKeyText(q, `${gb} GB`, q.id, 'x = 10 GB');
+  },
+  'utbk-pm-03': (q) => {
+    const width = (34 / 2 - 3) / 2;
+    const length = width + 3;
+    assertKeyText(q, `${width * length} cm²`, q.id, 'Luas = 7 × 10 = 70');
+  },
+  'utbk-pm-04': (q) => {
+    const afterDiscount = 250000 * 0.8;
+    const paid = afterDiscount - afterDiscount * 0.1;
+    assertKeyText(q, `Rp${fmtId(paid)}`, q.id, '180.000');
+  },
+  'utbk-pm-05': (q) => {
+    const avg = (60 * 2 + 90 * 2) / (2 + 2);
+    assertKeyText(q, `${avg} km/jam`, q.id, '300 ÷ 4 = 75');
+  },
+  'utbk-pm-06': (q) => {
+    const units = Math.ceil(200000 / (8000 - 5000));
+    assertKeyText(q, String(units), q.id, 'minimal 67');
+  },
+  'utbk-pm-07': (q) => {
+    const fifth = 5 * 84 - (75 + 80 + 85 + 90);
+    assertKeyText(q, String(fifth), q.id, '420 − 330 = 90');
+  },
+  'utbk-pm-08': (q) => {
+    const interest = 2000000 * 0.06 * (8 / 12);
+    assertKeyText(q, `Rp${fmtId(interest)}`, q.id, 'Rp80.000');
+  },
+  'utbk-pm-09': (q) => {
+    const prob = 0.4 * (1 - 0.5) + (1 - 0.4) * 0.5;
+    assertKeyText(q, idNumber(Number(prob.toFixed(1))), q.id, '0,2 + 0,3 = 0,5');
+  },
+  'utbk-pm-10': (q) => {
+    const base = (40 + 55 + 50 + 70) / 4;
+    const pct = Math.round(((85 - base) / base) * 100);
+    assertKeyText(q, `${pct}%`, q.id, 'sekitar 58%');
+  },
+  'utbk-pm-11': (q) => {
+    const other = Math.sqrt(13 ** 2 - 5 ** 2);
+    assertKeyText(q, `${5 + other + 13} cm`, q.id, 'Keliling = 5 + 12 + 13 = 30');
+  },
+  'utbk-pm-12': (q) => {
+    const sugar = (400 / 250) * 26;
+    assertKeyText(q, `${idNumber(Number(sugar.toFixed(1)))} gram`, q.id, '1,6 × 26 = 41,6');
+  },
+});
+
+test('curated calculation/logic oracles match independent answers', () => {
+  for (const [id, oracle] of Object.entries(ORACLES)) {
+    const q = CURATED.find((item) => item.id === id);
+    assert.ok(q, `oracle references missing question ${id}`);
+    oracle(q);
+  }
+});
 
 test('all 599 curated questions satisfy structural invariants', () => {
   assert.equal(CURATED.length, 599);

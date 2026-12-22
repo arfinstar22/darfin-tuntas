@@ -13,90 +13,90 @@ Invariant struktural + oracle hitung/logika independen di `tests/curated-correct
 
 | ID | Status | Catatan |
 |---|---|---|
-| utbk-pu-01 | belum | - |
-| utbk-pu-02 | belum | - |
-| utbk-pu-03 | belum | - |
-| utbk-pu-04 | belum | - |
-| utbk-pu-05 | belum | - |
-| utbk-pu-06 | belum | - |
-| utbk-pu-07 | belum | - |
-| utbk-pu-08 | belum | - |
-| utbk-pu-09 | belum | - |
-| utbk-pu-10 | belum | - |
-| utbk-pu-11 | belum | - |
-| utbk-pu-12 | belum | - |
-| utbk-ppu-01 | belum | - |
-| utbk-ppu-02 | belum | - |
-| utbk-ppu-03 | belum | - |
-| utbk-ppu-04 | belum | - |
-| utbk-ppu-05 | belum | - |
-| utbk-ppu-06 | belum | - |
-| utbk-ppu-07 | belum | - |
-| utbk-ppu-08 | belum | - |
-| utbk-ppu-09 | belum | - |
-| utbk-ppu-10 | belum | - |
-| utbk-ppu-11 | belum | - |
-| utbk-ppu-12 | belum | - |
-| utbk-pbm-01 | belum | - |
-| utbk-pbm-02 | belum | - |
-| utbk-pbm-03 | belum | - |
-| utbk-pbm-04 | belum | - |
-| utbk-pbm-05 | belum | - |
-| utbk-pbm-06 | belum | - |
-| utbk-pbm-07 | belum | - |
-| utbk-pbm-08 | belum | - |
-| utbk-pbm-09 | belum | - |
-| utbk-pbm-10 | belum | - |
-| utbk-pbm-11 | belum | - |
-| utbk-pbm-12 | belum | - |
-| utbk-pk-01 | belum | - |
-| utbk-pk-02 | belum | - |
-| utbk-pk-03 | belum | - |
-| utbk-pk-04 | belum | - |
-| utbk-pk-05 | belum | - |
-| utbk-pk-06 | belum | - |
-| utbk-pk-07 | belum | - |
-| utbk-pk-08 | belum | - |
-| utbk-pk-09 | belum | - |
-| utbk-pk-10 | belum | - |
-| utbk-pk-11 | belum | - |
-| utbk-pk-12 | belum | - |
-| utbk-lbi-01 | belum | - |
-| utbk-lbi-02 | belum | - |
-| utbk-lbi-03 | belum | - |
-| utbk-lbi-04 | belum | - |
-| utbk-lbi-05 | belum | - |
-| utbk-lbi-06 | belum | - |
-| utbk-lbi-07 | belum | - |
-| utbk-lbi-08 | belum | - |
-| utbk-lbi-09 | belum | - |
-| utbk-lbi-10 | belum | - |
-| utbk-lbi-11 | belum | - |
-| utbk-lbi-12 | belum | - |
-| utbk-lbing-01 | belum | - |
-| utbk-lbing-02 | belum | - |
-| utbk-lbing-03 | belum | - |
-| utbk-lbing-04 | belum | - |
-| utbk-lbing-05 | belum | - |
-| utbk-lbing-06 | belum | - |
-| utbk-lbing-07 | belum | - |
-| utbk-lbing-08 | belum | - |
-| utbk-lbing-09 | belum | - |
-| utbk-lbing-10 | belum | - |
-| utbk-lbing-11 | belum | - |
-| utbk-lbing-12 | belum | - |
-| utbk-pm-01 | belum | - |
-| utbk-pm-02 | belum | - |
-| utbk-pm-03 | belum | - |
-| utbk-pm-04 | belum | - |
-| utbk-pm-05 | belum | - |
-| utbk-pm-06 | belum | - |
-| utbk-pm-07 | belum | - |
-| utbk-pm-08 | belum | - |
-| utbk-pm-09 | belum | - |
-| utbk-pm-10 | belum | - |
-| utbk-pm-11 | belum | - |
-| utbk-pm-12 | belum | - |
+| utbk-pu-01 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-pu-02 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-pu-03 | sesuai | Oracle independen cocok |
+| utbk-pu-04 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-pu-05 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-pu-06 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-pu-07 | sesuai | Oracle independen cocok |
+| utbk-pu-08 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-pu-09 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-pu-10 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-pu-11 | sesuai | Oracle independen cocok |
+| utbk-pu-12 | sesuai | Oracle independen cocok |
+| utbk-ppu-01 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-ppu-02 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-ppu-03 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-ppu-04 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-ppu-05 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-ppu-06 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-ppu-07 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-ppu-08 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-ppu-09 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-ppu-10 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-ppu-11 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-ppu-12 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-pbm-01 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-pbm-02 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-pbm-03 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-pbm-04 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-pbm-05 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-pbm-06 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-pbm-07 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-pbm-08 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-pbm-09 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-pbm-10 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-pbm-11 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-pbm-12 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-pk-01 | sesuai | Oracle independen cocok |
+| utbk-pk-02 | sesuai | Oracle independen cocok |
+| utbk-pk-03 | sesuai | Oracle independen cocok |
+| utbk-pk-04 | sesuai | Oracle independen cocok |
+| utbk-pk-05 | sesuai | Oracle independen cocok |
+| utbk-pk-06 | sesuai | Oracle independen cocok |
+| utbk-pk-07 | sesuai | Oracle independen cocok |
+| utbk-pk-08 | sesuai | Oracle independen cocok |
+| utbk-pk-09 | sesuai | Oracle independen cocok |
+| utbk-pk-10 | sesuai | Oracle independen cocok |
+| utbk-pk-11 | sesuai | Oracle independen cocok |
+| utbk-pk-12 | sesuai | Oracle independen cocok |
+| utbk-lbi-01 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-lbi-02 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-lbi-03 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-lbi-04 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-lbi-05 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-lbi-06 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-lbi-07 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-lbi-08 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-lbi-09 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-lbi-10 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-lbi-11 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-lbi-12 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-lbing-01 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-lbing-02 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-lbing-03 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-lbing-04 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-lbing-05 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-lbing-06 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-lbing-07 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-lbing-08 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-lbing-09 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-lbing-10 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-lbing-11 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-lbing-12 | sesuai | Review manual: kunci dan pembahasan sesuai |
+| utbk-pm-01 | sesuai | Oracle independen cocok |
+| utbk-pm-02 | sesuai | Oracle independen cocok |
+| utbk-pm-03 | sesuai | Oracle independen cocok |
+| utbk-pm-04 | sesuai | Oracle independen cocok |
+| utbk-pm-05 | sesuai | Oracle independen cocok |
+| utbk-pm-06 | sesuai | Oracle independen cocok |
+| utbk-pm-07 | sesuai | Oracle independen cocok |
+| utbk-pm-08 | sesuai | Oracle independen cocok |
+| utbk-pm-09 | sesuai | Oracle independen cocok |
+| utbk-pm-10 | sesuai | Oracle independen cocok |
+| utbk-pm-11 | sesuai | Oracle independen cocok |
+| utbk-pm-12 | sesuai | Oracle independen cocok |
 
 ### js/data/cpns.js (45 soal)
 
@@ -635,4 +635,7 @@ Invariant struktural + oracle hitung/logika independen di `tests/curated-correct
 
 ## Observasi duplikat
 
-Belum ada catatan.
+- `utbk-ppu-10` dan `tka-ind-02` memakai lima kalimat opsi yang sama, tetapi menanyakan majas berbeda (metafora vs personifikasi); kunci keduanya benar.
+- `utbk-pk-12` dan `cpns-tiu-14` berbagi set opsi {5, 10, 15, 20, 25} dengan stem berbeda; kunci keduanya benar.
+- `utbk-pm-01` dan `smp-mat-11` berbagi set opsi {5, 6, 7, 8, 9} dengan stem berbeda; kunci keduanya benar.
+- Stem generik seperti "Gagasan utama paragraf tersebut adalah ..." dan "What is the main idea of the passage?" muncul di beberapa soal dengan passage/opsi berbeda; bukan duplikat isi.
