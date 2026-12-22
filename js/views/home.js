@@ -14,6 +14,7 @@ import { bankCard, activeBanner, emptyState } from './parts.js';
 
 const TOTAL_SUBJECTS = EXAM_LIST.reduce((sum, e) => sum + e.subjects.length, 0);
 const EXAM_COUNTS = totalCountByExam();
+const EXAM_ICONS = { UTBK: 'target', CPNS: 'medal', TKA: 'edit', SMP: 'school' };
 
 // ---------------------------------------------------------------------------
 // BERANDA
@@ -36,7 +37,7 @@ export function renderHome(state) {
           : exam.id === 'SMP'
             ? `<span class="pill pill-sky">${icon('school', 14)} 6 mapel SMP/MTs</span><span class="pill">${icon('clock', 14)} ${examDurationMinutes('SMP')} menit</span>`
             : `<span class="pill pill-amber">${icon('edit', 14)} 4 mata pelajaran</span><span class="pill">${icon('clock', 14)} ${examDurationMinutes('TKA')} menit</span>`;
-    const examIcon = exam.id === 'CPNS' ? 'medal' : exam.id === 'UTBK' ? 'target' : exam.id === 'SMP' ? 'school' : 'edit';
+    const examIcon = EXAM_ICONS[exam.id] || 'bookOpen';
     return `<article class="exam-card" style="--exam-color:${exam.color}">
       <div class="exam-card-top">
         <span class="exam-icon">${icon(examIcon, 24)}</span>
@@ -55,16 +56,18 @@ export function renderHome(state) {
     </article>`;
   }).join('');
 
-  const materiTeasers = MATERIALS.map(
-    (material) => `<a class="materi-teaser" href="#/materi/${esc(material.subjectId)}">
-      <span class="materi-icon">${icon('school', 20)}</span>
+  const materiTeasers = EXAM_LIST.map((exam) => {
+    const materials = MATERIALS.filter((m) => SUBJECT_BY_ID[m.subjectId]?.examId === exam.id);
+    const topics = materials.reduce((sum, m) => sum + m.topics.length, 0);
+    return `<a class="materi-teaser" href="#/materi/${esc(exam.id)}" style="--exam-color:${exam.color}">
+      <span class="materi-icon">${icon(EXAM_ICONS[exam.id] || 'bookOpen', 20)}</span>
       <span class="materi-teaser-body">
-        <strong>${esc(material.title)}</strong>
-        <small>${material.topics.length} topik ringkas · ${esc(SUBJECT_BY_ID[material.subjectId]?.code || '')}</small>
+        <strong>${esc(exam.name)}</strong>
+        <small>${materials.length} mapel · ${topics} topik</small>
       </span>
       ${icon('arrowRight', 18)}
-    </a>`,
-  ).join('');
+    </a>`;
+  }).join('');
 
   const weakBlock = weak.length
     ? `<div class="weak-list">${weak
@@ -94,7 +97,7 @@ export function renderHome(state) {
         <div>
           <span class="eyebrow is-light">${icon('sparkles', 15)} Gratis · Offline · Tanpa akun</span>
           <h1 id="hero-title">Belajar terarah, <em>ujian tuntas.</em></h1>
-          <p class="hero-copy">Latihan soal UTBK-SNBT, CPNS SKD, TKA SMA, dan SMP/MTs dari bank inti orisinal yang selaras kisi-kisi, ditambah variasi generator prosedural yang tak habis. Lengkap dengan timer, pembahasan, materi SMP, dan analisis kelemahan.</p>
+          <p class="hero-copy">Latihan soal UTBK-SNBT, CPNS SKD, TKA SMA, dan SMP/MTs dari bank inti orisinal yang selaras kisi-kisi, ditambah variasi generator prosedural yang tak habis. Lengkap dengan timer, pembahasan, materi semua ujian, dan analisis kelemahan.</p>
           <div class="hero-cta">
             <button class="btn btn-accent btn-lg" type="button" data-action="start-daily">${icon('sparkles', 19)} Mulai target harian</button>
             <a class="btn btn-glass btn-lg" href="#/tryout">${icon('zap', 19)} Lihat try out</a>
@@ -174,9 +177,9 @@ export function renderHome(state) {
     <section class="section" aria-labelledby="materi-heading">
       <div class="section-head">
         <div>
-          <span class="eyebrow">${icon('bookOpen', 15)} Materi SMP/MTs</span>
-          <h2 id="materi-heading">Ringkasan materi enam mapel</h2>
-          <p>Inti materi Matematika, Bahasa Indonesia, Bahasa Inggris, IPA, IPS, dan Pendidikan Pancasila dalam bahasa ringkas.</p>
+          <span class="eyebrow">${icon('bookOpen', 15)} Materi semua ujian</span>
+          <h2 id="materi-heading">Materi lengkap empat ujian</h2>
+          <p>Ringkasan materi UTBK-SNBT, CPNS SKD, TKA SMA, dan SMP/MTs beserta strategi dan contoh.</p>
         </div>
         <a class="btn-link" href="#/materi">Semua materi ${icon('arrowRight', 15)}</a>
       </div>

@@ -6,6 +6,7 @@ import { pickCatalogQuestions } from '../js/data/catalog.js';
 import { makeTopicSession } from '../js/sessions.js';
 import { defaultState } from '../js/store.js';
 import { renderMateri } from '../js/views/materials.js';
+import { renderHome } from '../js/views/home.js';
 import { esc } from '../js/ui.js';
 
 function assertMaterialShape(material) {
@@ -114,4 +115,24 @@ test('renderMateri supports all-materials, exam filter, subject detail, strategy
     }
   }
   assert.ok(renderMateri(state, 'tidak-ada').includes('Halaman tidak ditemukan'));
+});
+
+test('home page teases materials for all four exams and copy no longer says SMP-only', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const html = renderHome(defaultState());
+  for (const exam of EXAM_LIST) {
+    assert.ok(html.includes(`href="#/materi/${exam.id}"`), `home missing material link ${exam.id}`);
+  }
+  assert.ok(html.includes('Materi lengkap empat ujian'));
+  assert.ok(!html.includes('Materi SMP/MTs'));
+  assert.ok(!html.includes('materi SMP'));
+  const root = new URL('../', import.meta.url);
+  const [index, manifest] = await Promise.all([
+    readFile(new URL('index.html', root), 'utf8'),
+    readFile(new URL('manifest.webmanifest', root), 'utf8'),
+  ]);
+  for (const text of [index, manifest]) {
+    assert.ok(/materi semua ujian/i.test(text), 'missing all-exam material copy');
+    assert.ok(!/materi SMP/i.test(text), 'SMP-only material copy remains');
+  }
 });
