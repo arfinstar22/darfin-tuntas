@@ -102,21 +102,21 @@ Invariant struktural + oracle hitung/logika independen di `tests/curated-correct
 
 | ID | Status | Catatan |
 |---|---|---|
-| cpns-twk-01 | belum | - |
-| cpns-twk-02 | belum | - |
-| cpns-twk-03 | belum | - |
-| cpns-twk-04 | belum | - |
-| cpns-twk-05 | belum | - |
-| cpns-twk-06 | belum | - |
-| cpns-twk-07 | belum | - |
-| cpns-twk-08 | belum | - |
-| cpns-twk-09 | belum | - |
-| cpns-twk-10 | belum | - |
-| cpns-twk-11 | belum | - |
-| cpns-twk-12 | belum | - |
-| cpns-twk-13 | belum | - |
-| cpns-twk-14 | belum | - |
-| cpns-twk-15 | belum | - |
+| cpns-twk-01 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| cpns-twk-02 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| cpns-twk-03 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| cpns-twk-04 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| cpns-twk-05 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| cpns-twk-06 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| cpns-twk-07 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| cpns-twk-08 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| cpns-twk-09 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| cpns-twk-10 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| cpns-twk-11 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| cpns-twk-12 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| cpns-twk-13 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| cpns-twk-14 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| cpns-twk-15 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
 | cpns-tiu-01 | belum | - |
 | cpns-tiu-02 | belum | - |
 | cpns-tiu-03 | belum | - |
@@ -382,41 +382,41 @@ Invariant struktural + oracle hitung/logika independen di `tests/curated-correct
 
 | ID | Status | Catatan |
 |---|---|---|
-| extra-twk-01 | belum | - |
-| extra-twk-02 | belum | - |
-| extra-twk-03 | belum | - |
-| extra-twk-04 | belum | - |
-| extra-twk-05 | belum | - |
-| extra-twk-06 | belum | - |
-| extra-twk-07 | belum | - |
-| extra-twk-08 | belum | - |
-| extra-twk-09 | belum | - |
-| extra-twk-10 | belum | - |
-| extra-twk-11 | belum | - |
-| extra-twk-12 | belum | - |
-| extra-twk-13 | belum | - |
-| extra-twk-14 | belum | - |
-| extra-twk-15 | belum | - |
-| extra-twk-16 | belum | - |
-| extra-twk-17 | belum | - |
-| extra-twk-18 | belum | - |
-| extra-twk-19 | belum | - |
-| extra-twk-20 | belum | - |
-| extra-twk-21 | belum | - |
-| extra-twk-22 | belum | - |
-| extra-twk-23 | belum | - |
-| extra-twk-24 | belum | - |
-| extra-twk-25 | belum | - |
-| extra-twk-26 | belum | - |
-| extra-twk-27 | belum | - |
-| extra-twk-28 | belum | - |
-| extra-twk-29 | belum | - |
-| extra-twk-30 | belum | - |
-| extra-twk-31 | belum | - |
-| extra-twk-32 | belum | - |
-| extra-twk-33 | belum | - |
-| extra-twk-34 | belum | - |
-| extra-twk-35 | belum | - |
+| extra-twk-01 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-02 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-03 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-04 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-05 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-06 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-07 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-08 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-09 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-10 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-11 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-12 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-13 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-14 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-15 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-16 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-17 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-18 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-19 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-20 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-21 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-22 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-23 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-24 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-25 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-26 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-27 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-28 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-29 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-30 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-31 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-32 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-33 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-34 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
+| extra-twk-35 | sesuai | Review manual: fakta, kunci, dan pembahasan sesuai |
 | extra-tkp-01 | belum | - |
 | extra-tkp-02 | belum | - |
 | extra-tkp-03 | belum | - |
@@ -638,5 +638,7 @@ Invariant struktural + oracle hitung/logika independen di `tests/curated-correct
 - `utbk-ppu-10` dan `tka-ind-02` memakai lima kalimat opsi yang sama, tetapi menanyakan majas berbeda (metafora vs personifikasi); kunci keduanya benar.
 - `utbk-pk-12` dan `cpns-tiu-14` berbagi set opsi {5, 10, 15, 20, 25} dengan stem berbeda; kunci keduanya benar.
 - `utbk-pm-01` dan `smp-mat-11` berbagi set opsi {5, 6, 7, 8, 9} dengan stem berbeda; kunci keduanya benar.
+- `cpns-twk-10` dan `extra-twk-19` memiliki stem identik tentang Rengasdengklok dengan set opsi berbeda; kunci keduanya benar.
+- `cpns-twk-11` dan `extra-twk-07` memiliki stem identik tentang sidang PPKI 18 Agustus 1945 dengan set opsi berbeda; kunci keduanya benar.
 - `extra-lbing-100` dan `extra-tkaing-058` memiliki stem identik ("Which English word means \"meningkatkan\"?"), tetapi set opsi berbeda dan kunci masing-masing benar (`enhance` vs `improve`).
 - Stem generik seperti "Gagasan utama paragraf tersebut adalah ..." dan "What is the main idea of the passage?" muncul di beberapa soal dengan passage/opsi berbeda; bukan duplikat isi.
