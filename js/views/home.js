@@ -1,7 +1,7 @@
 import { EXAMS, EXAM_LIST, SUBJECT_BY_ID } from '../config.js';
 import { TOTAL_QUESTIONS as TOTAL_BANK, getQuestionById, totalCountByExam } from '../data/index.js';
 import { bankPage } from '../data/catalog.js';
-import { SMP_MATERIALS } from '../data/materials.js';
+import { MATERIALS } from '../data/materials.js';
 import { icon, esc, formatCount } from '../ui.js';
 import { getStreakCount } from '../store.js';
 import {
@@ -55,7 +55,7 @@ export function renderHome(state) {
     </article>`;
   }).join('');
 
-  const materiTeasers = SMP_MATERIALS.map(
+  const materiTeasers = MATERIALS.map(
     (material) => `<a class="materi-teaser" href="#/materi/${esc(material.subjectId)}">
       <span class="materi-icon">${icon('school', 20)}</span>
       <span class="materi-teaser-body">

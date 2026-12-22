@@ -1,11 +1,11 @@
 import { EXAMS, SUBJECT_BY_ID } from '../config.js';
-import { SMP_MATERIALS } from '../data/materials.js';
+import { MATERIALS } from '../data/materials.js';
 import { totalCountBySubject } from '../data/index.js';
 import { icon, esc, formatCount } from '../ui.js';
 import { notFoundPage } from './parts.js';
 
 const SMP_EXAM = EXAMS.SMP;
-const MATERIAL_BY_SUBJECT = new Map(SMP_MATERIALS.map((m) => [m.subjectId, m]));
+const MATERIAL_BY_SUBJECT = new Map(MATERIALS.map((m) => [m.subjectId, m]));
 
 function materialTitle(subjectId) {
   return MATERIAL_BY_SUBJECT.get(subjectId)?.title || subjectId;
@@ -13,7 +13,7 @@ function materialTitle(subjectId) {
 
 function renderMateriList() {
   const counts = totalCountBySubject();
-  const cards = SMP_MATERIALS.map((material) => {
+  const cards = MATERIALS.map((material) => {
     const subject = SUBJECT_BY_ID[material.subjectId];
     const count = counts[material.subjectId] || 0;
     return `<article class="materi-card">

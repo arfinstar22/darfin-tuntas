@@ -5,7 +5,7 @@ import { QUESTIONS, questionsByExam, questionsBySubject, getQuestionById } from 
 import { DIFFICULTIES } from '../js/quiz.js';
 import { buildGeneratedQuestion, matchingTemplates } from '../js/data/generators/index.js';
 import { pickCatalogQuestions } from '../js/data/catalog.js';
-import { SMP_MATERIALS } from '../js/data/materials.js';
+import { MATERIALS } from '../js/data/materials.js';
 import { renderMateri } from '../js/views/materials.js';
 
 const SMP_SUBJECTS = ['smp-mat', 'smp-ind', 'smp-ing', 'smp-ipa', 'smp-ips', 'smp-ppkn'];
@@ -60,6 +60,7 @@ test('SMP has seven generator templates with valid unique variants up to seed 60
 });
 
 test('SMP materials cover six subjects with four practice-linked topics each', () => {
+  const SMP_MATERIALS = MATERIALS.filter((m) => SUBJECT_BY_ID[m.subjectId]?.examId === 'SMP');
   assert.equal(SMP_MATERIALS.length, 6);
   assert.deepEqual(
     SMP_MATERIALS.map((m) => m.subjectId),
@@ -77,6 +78,7 @@ test('SMP materials cover six subjects with four practice-linked topics each', (
       assert.ok(topic.title && topic.summary.length > 20, topic.id);
       assert.ok(Array.isArray(topic.points) && topic.points.length >= 3, topic.id);
       assert.ok(topic.points.every((p) => typeof p === 'string' && p.length > 8), topic.id);
+      assert.ok(typeof topic.strategy === 'string' && topic.strategy.length > 20, topic.id);
       assert.ok(topic.practiceTopic, topic.id);
       const matching = pickCatalogQuestions({
         subjectId: material.subjectId,
@@ -90,6 +92,7 @@ test('SMP materials cover six subjects with four practice-linked topics each', (
 });
 
 test('renderMateri shows subject list, subject detail with practice buttons, and not-found fallback', () => {
+  const SMP_MATERIALS = MATERIALS.filter((m) => SUBJECT_BY_ID[m.subjectId]?.examId === 'SMP');
   const state = { stats: { subjects: {}, topics: {} } };
   const list = renderMateri(state, '');
   for (const material of SMP_MATERIALS) {

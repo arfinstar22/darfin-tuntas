@@ -1,7 +1,7 @@
 // Ringkasan materi inti SMP/MTs untuk pendamping bank soal.
 // Setiap topik dipetakan ke nama topik bank soal lewat practiceTopic.
 
-export const SMP_MATERIALS = [
+export const MATERIALS = [
   {
     subjectId: 'smp-mat',
     title: 'Matematika',
@@ -21,6 +21,7 @@ export const SMP_MATERIALS = [
         ],
         formula: 'a/b + c/d = (a × d + c × b) / (b × d)',
         example: '−12 + 5 × (−3) = −12 + (−15) = −27.',
+        strategy: 'Kerjakan urutan operasi dengan teliti, ubah pecahan ke bentuk yang sama, dan cek kembali tanda bilangan negatif sebelum memilih jawaban.',
         practiceTopic: 'Bilangan bulat & operasi',
       },
       {
@@ -36,6 +37,7 @@ export const SMP_MATERIALS = [
         ],
         formula: 'ax + b = c  →  x = (c − b) / a, dengan a ≠ 0',
         example: '3x − 7 = 14 → 3x = 21 → x = 7.',
+        strategy: 'Pindahkan suku dengan rapi, tulis langkah penyelesaian, lalu substitusikan nilai x ke persamaan awal untuk memastikan jawaban benar.',
         practiceTopic: 'Persamaan linear satu variabel',
       },
       {
@@ -51,6 +53,7 @@ export const SMP_MATERIALS = [
         ],
         formula: 'c² = a² + b²',
         example: 'Balok 10 cm × 6 cm × 4 cm memiliki volume 10 × 6 × 4 = 240 cm³.',
+        strategy: 'Gambar sketsa, tulis besaran yang diketahui, pilih rumus yang sesuai, dan pastikan satuan akhir sudah benar.',
         practiceTopic: 'Geometri & pengukuran',
       },
       {
@@ -66,6 +69,7 @@ export const SMP_MATERIALS = [
         ],
         formula: 'P(A) = n(A) / n(S)',
         example: 'Peluang muncul mata dadu genap = 3/6 = 1/2.',
+        strategy: 'Urutkan data lebih dulu untuk median, hitung jumlah data dengan cermat untuk rata-rata, dan sederhanakan pecahan peluang.',
         practiceTopic: 'Data & peluang',
       },
     ],
@@ -88,6 +92,7 @@ export const SMP_MATERIALS = [
           'Pahami makna kata dengan melihat kalimat atau konteks di sekitarnya.',
         ],
         example: 'Ungkapan “menurut saya” biasanya menandai opini penulis.',
+        strategy: 'Baca kalimat pertama dan terakhir tiap paragraf, tandai kata kunci pertanyaan, lalu cocokkan opsi dengan isi teks tanpa menambah asumsi.',
         practiceTopic: 'Membaca teks informasi',
       },
       {
@@ -102,6 +107,7 @@ export const SMP_MATERIALS = [
           'Majas personifikasi memberikan sifat manusia kepada benda atau alam, misalnya “angin berbisik”.',
         ],
         example: 'Kalimat “Ibu membaca harapan di matanya” menggunakan majas metafora.',
+        strategy: 'Identifikasi tokoh, latar, dan peristiwa, lalu hubungkan bukti dalam kutipan dengan sifat tokoh atau majas yang ditanyakan.',
         practiceTopic: 'Membaca teks fiksi',
       },
       {
@@ -116,6 +122,7 @@ export const SMP_MATERIALS = [
           'Kalimat efektif hemat kata, logis, dan tidak mengulang makna yang sama.',
         ],
         example: '“Para siswa diharapkan hadir tepat waktu” lebih efektif daripada “Para siswa-siswa diharapkan hadir tepat waktu”.',
+        strategy: 'Baca setiap opsi secara utuh, periksa kata depan, imbuhan, dan pengulangan makna, lalu buang opsi yang boros kata.',
         practiceTopic: 'Ejaan & kebahasaan',
       },
       {
@@ -130,6 +137,7 @@ export const SMP_MATERIALS = [
           'Teks negosiasi mencapai persetujuan; pidato persuasif bertujuan meyakinkan pendengar.',
         ],
         example: 'Kalimat “Pasirnya terasa hangat di telapak kaki” merupakan ciri teks deskripsi.',
+        strategy: 'Kenali tujuan teks dari kalimat pembuka, ingat urutan struktur tiap jenis teks, dan cocokkan ciri kebahasaan dengan pilihan.',
         practiceTopic: 'Struktur & kebahasaan teks',
       },
     ],
@@ -152,6 +160,7 @@ export const SMP_MATERIALS = [
           'Perhatikan jenis kata: noun, verb, adjective, dan adverb.',
         ],
         example: '“Give up” berarti menyerah atau stop trying.',
+        strategy: 'Gunakan konteks kalimat dan jenis kata untuk menebak makna, lalu bandingkan semua opsi sebelum menentukan sinonim atau antonim.',
         practiceTopic: 'Vocabulary',
       },
       {
@@ -167,6 +176,7 @@ export const SMP_MATERIALS = [
         ],
         formula: 'Simple future: S + will + verb 1',
         example: 'We have lived in Bandung since 2020.',
+        strategy: 'Temukan penanda waktu dan subjek kalimat lebih dulu, lalu pilih pola tense yang cocok dengan penanda tersebut.',
         practiceTopic: 'Grammar: tenses',
       },
       {
@@ -181,6 +191,7 @@ export const SMP_MATERIALS = [
           'Tujuan teks dapat dikenali dari jenis teks dan isinya, misalnya mengundang, mengumumkan, atau bercerita.',
         ],
         example: 'Pertanyaan “What is the text mainly about?” menanyakan gagasan utama teks.',
+        strategy: 'Baca pertanyaan sebelum teks, temukan kata kunci di bacaan, dan gunakan kalimat pendukung untuk memastikan jawaban.',
         practiceTopic: 'Reading comprehension',
       },
       {
@@ -195,6 +206,7 @@ export const SMP_MATERIALS = [
           'Recount text retells past events in order; announcement and invitation give information or invite someone.',
         ],
         example: 'A birthday invitation usually contains the event, date, time, and place.',
+        strategy: 'Hafalkan tujuan dan ciri utama tiap jenis teks, lalu cocokkan struktur atau kalimat khas pada soal dengan jenis teks yang sesuai.',
         practiceTopic: 'Text types',
       },
     ],
@@ -218,6 +230,7 @@ export const SMP_MATERIALS = [
         ],
         formula: 'v = s / t  dan  F = m × a',
         example: 'Mobil yang menempuh 120 m dalam 8 s memiliki kecepatan 15 m/s.',
+        strategy: 'Tulis besaran yang diketahui dan dicari, konversi satuan, lalu pilih rumus gerak atau gaya yang cocok sebelum menghitung.',
         practiceTopic: 'Gerak & gaya',
       },
       {
@@ -233,6 +246,7 @@ export const SMP_MATERIALS = [
         ],
         formula: 'ρ = m / V',
         example: 'Benda 200 g bervolume 25 cm³ memiliki massa jenis 8 g/cm³.',
+        strategy: 'Catat massa dan volume dengan satuan sama, gunakan rumus massa jenis, dan bandingkan hasilnya dengan massa jenis zat cair untuk soal terapung.',
         practiceTopic: 'Massa jenis & pengukuran',
       },
       {
@@ -247,6 +261,7 @@ export const SMP_MATERIALS = [
           'Dalam ekosistem, komponen biotik (makhluk hidup) berinteraksi dengan komponen abiotik (cahaya, air, tanah, udara).',
         ],
         example: 'Kupu-kupu dan bunga merupakan simbiosis mutualisme karena saling menguntungkan.',
+        strategy: 'Hubungkan fungsi organ dengan sistemnya, ingat urutan proses fotosintesis dan rantai makanan, lalu eliminasi opsi yang bertentangan.',
         practiceTopic: 'Sistem organ & ekosistem',
       },
       {
@@ -262,6 +277,7 @@ export const SMP_MATERIALS = [
         ],
         formula: 'V = I × R',
         example: 'Resistor 12 Ω dengan arus 0,5 A memiliki tegangan 6 V.',
+        strategy: 'Tentukan rangkaian seri atau paralel, hitung hambatan total, lalu gunakan hukum Ohm atau rumus energi listrik dengan satuan yang konsisten.',
         practiceTopic: 'Listrik & magnet',
       },
     ],
@@ -285,6 +301,7 @@ export const SMP_MATERIALS = [
         ],
         formula: 'Jarak sebenarnya = jarak peta × skala',
         example: 'Jarak peta 4 cm berskala 1:500.000 sama dengan 2.000.000 cm = 20 km.',
+        strategy: 'Samakan satuan jarak, kalikan atau bagi sesuai skala, dan ubah cm ke km dengan membagi 100.000.',
         practiceTopic: 'Skala & peta',
       },
       {
@@ -299,6 +316,7 @@ export const SMP_MATERIALS = [
           'Proklamasi Kemerdekaan dibacakan Soekarno didampingi Mohammad Hatta pada 17 Agustus 1945.',
         ],
         example: 'Peristiwa Rengasdengklok mendesak Soekarno dan Hatta segera memproklamasikan kemerdekaan.',
+        strategy: 'Kelompokkan peristiwa berdasarkan masa, ingat tokoh dan tempat kunci, lalu cocokkan tahun atau nama dengan opsi secara cermat.',
         practiceTopic: 'Sejarah Indonesia',
       },
       {
@@ -313,6 +331,7 @@ export const SMP_MATERIALS = [
           'Koperasi adalah badan usaha berasaskan kekeluargaan yang menyejahterakan anggotanya.',
         ],
         example: 'Barter adalah tukar-menukar barang tanpa menggunakan uang.',
+        strategy: 'Bedakan produksi, distribusi, dan konsumsi dari kata kuncinya, lalu ingat contoh motif ekonomi, kelangkaan, dan koperasi.',
         practiceTopic: 'Kegiatan ekonomi',
       },
       {
@@ -327,6 +346,7 @@ export const SMP_MATERIALS = [
           'Globalisasi memberi akses informasi cepat, tetapi dapat melunturkan budaya lokal jika tidak disikapi secara selektif.',
         ],
         example: 'Menyaring budaya asing sesuai nilai Pancasila adalah sikap bijak menghadapi globalisasi.',
+        strategy: 'Kenali kata kunci kontak sosial, komunikasi, asosiatif, atau akulturasi, lalu nilai dampak globalisasi dari sudut pandang positif atau negatif.',
         practiceTopic: 'Interaksi sosial & globalisasi',
       },
     ],
@@ -349,6 +369,7 @@ export const SMP_MATERIALS = [
           'Sebagai ideologi terbuka, Pancasila dapat menyesuaikan perkembangan zaman tanpa mengubah nilai dasarnya.',
         ],
         example: 'Bersikap adil kepada semua teman merupakan pengamalan sila kelima.',
+        strategy: 'Hafalkan lambang dan bunyi tiap sila, lalu cocokkan perilaku pada soal dengan nilai sila yang paling sesuai.',
         practiceTopic: 'Pancasila',
       },
       {
@@ -363,6 +384,7 @@ export const SMP_MATERIALS = [
           'MPR berwenang mengubah UUD; UUD 1945 telah diamandemen empat kali pada 1999–2002.',
         ],
         example: 'Membayar pajak adalah ketaatan pada norma hukum.',
+        strategy: 'Ingat sumber dan sanksi tiap norma, serta kedudukan UUD 1945; untuk soal tanggal dan lembaga, cocokkan dengan fakta konstitusi.',
         practiceTopic: 'Norma & konstitusi',
       },
       {
@@ -377,6 +399,7 @@ export const SMP_MATERIALS = [
           'Gotong royong memperkuat persatuan; pesan kebencian atau hoaks harus dicek kebenarannya dan tidak disebarkan.',
         ],
         example: 'Membersihkan lingkungan bersama warga berbeda suku mencerminkan persatuan.',
+        strategy: 'Fokus pada sikap toleran, gotong royong, dan cek fakta; eliminasi opsi yang memaksakan kehendak atau menyebarkan kebencian.',
         practiceTopic: 'Bhinneka Tunggal Ika',
       },
       {
@@ -391,6 +414,7 @@ export const SMP_MATERIALS = [
           'Kewajiban warga negara antara lain membayar pajak dan menjaga keamanan lingkungan; hasil musyawarah dilaksanakan dengan tanggung jawab.',
         ],
         example: 'Membantu orang tua di rumah adalah kewajiban anak dalam keluarga.',
+        strategy: 'Bedakan hak dan kewajiban dari arah kata kerja, lalu ingat pasal konstitusi serta sikap tanggung jawab dalam musyawarah.',
         practiceTopic: 'Hak & kewajiban',
       },
     ],
