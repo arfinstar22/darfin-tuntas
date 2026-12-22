@@ -56,7 +56,7 @@ export const cpnsTemplates = [
       const b = 3 + (seed % 9);
       const c = 5 + (seed % 20);
       const jawaban = a * b - c;
-      const opsi = makeOptions(jawaban, [jawaban + 1, jawaban - 1, jawaban + 2, jawaban - 2, jawaban + b], rng);
+      const opsi = makeOptions(jawaban, [a * b, a * (b - c), a * b + c, jawaban + b, jawaban - 1], rng);
       return {
         stem: `Hasil dari ${a} × ${b} − ${c} adalah ...`,
         ...opsi,
@@ -76,7 +76,11 @@ export const cpnsTemplates = [
       const awal = 5 + seed;
       const beda = 3 + (seed % 8);
       const jawaban = awal + 6 * beda;
-      const opsi = makeOptions(jawaban, [jawaban + beda, jawaban - beda, jawaban + 2 * beda, jawaban - 2 * beda, jawaban + 1], rng);
+      const opsi = makeOptions(
+        jawaban,
+        [awal * 7, jawaban + beda, jawaban - beda, jawaban + 2 * beda, jawaban - 2 * beda, awal + 3 * beda],
+        rng,
+      );
       return {
         stem: `Perhatikan deret angka: ${awal}, ${awal + beda}, ${awal + 2 * beda}, ${awal + 3 * beda}, ... Suku ke-7 deret tersebut adalah ...`,
         ...opsi,
@@ -98,7 +102,12 @@ export const cpnsTemplates = [
       const base = 10000 + seed * 100;
       const adi = r1 * base;
       const bima = r2 * base;
-      const opsi = makeOptions(bima, [bima + base, bima - base, bima + 2 * base, bima - 2 * base, adi], rng, (v) => `Rp${fmt(v)}`);
+      const opsi = makeOptions(
+        bima,
+        [adi, bima + base, bima - base, adi + bima, bima + 2 * base, bima - 2 * base],
+        rng,
+        (v) => `Rp${fmt(v)}`,
+      );
       return {
         stem: `Uang Adi dan Bima berbanding ${r1} : ${r2}. Jika uang Adi Rp${fmt(adi)}, banyak uang Bima adalah ...`,
         ...opsi,

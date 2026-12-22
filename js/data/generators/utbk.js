@@ -21,7 +21,12 @@ export const utbkTemplates = [
       const diskon = 10 + (seed % 25);
       const potongan = (harga * diskon) / 100;
       const jawaban = harga - potongan;
-      const opsi = makeOptions(jawaban, [jawaban + 10000, jawaban - 10000, jawaban + 25000, jawaban - 25000, jawaban + 50000], rng, (v) => `Rp${fmt(v)}`);
+      const opsi = makeOptions(
+        jawaban,
+        [harga, potongan, harga + potongan, jawaban - potongan, Math.round(harga * (1 - diskon / 200))],
+        rng,
+        (v) => `Rp${fmt(v)}`,
+      );
       return {
         stem: `Sebuah barang berharga Rp${fmt(harga)} mendapat diskon ${diskon}%. Harga yang harus dibayar adalah ...`,
         ...opsi,
@@ -42,7 +47,7 @@ export const utbkTemplates = [
       const a = 2 + (seed % 8);
       const b = 10 + (seed % 45);
       const c = a * x + b;
-      const opsi = makeOptions(x, [x + 1, x - 1, x + 2, x - 2, x + 3], rng);
+      const opsi = makeOptions(x, [c - b, c / a, (c + b) / a, x + 1, x - 1, x + 2], rng);
       return {
         stem: `Jika ${a}x + ${b} = ${c}, maka nilai x adalah ...`,
         ...opsi,
@@ -63,7 +68,7 @@ export const utbkTemplates = [
       const beda = 2 + (seed % 9);
       const n = 8 + (seed % 13);
       const jawaban = awal + (n - 1) * beda;
-      const opsi = makeOptions(jawaban, [jawaban + beda, jawaban - beda, jawaban + 2 * beda, jawaban - 2 * beda, jawaban + 3], rng);
+      const opsi = makeOptions(jawaban, [awal + n * beda, awal * n, jawaban - beda, jawaban + 1, jawaban - 1], rng);
       return {
         stem: `Suku ke-${n} dari barisan aritmetika ${awal}, ${awal + beda}, ${awal + 2 * beda}, ... adalah ...`,
         ...opsi,
@@ -112,7 +117,7 @@ export const utbkTemplates = [
       const suku = [awal];
       for (let i = 1; i < 5; i++) suku.push(suku[i - 1] * 2 + 1);
       const jawaban = suku[4];
-      const opsi = makeOptions(jawaban, [jawaban + 1, jawaban - 1, jawaban + 2, jawaban - 2, jawaban + 3], rng);
+      const opsi = makeOptions(jawaban, [suku[3] * 2, suku[3] + 1, jawaban + 1, jawaban - 1, suku[3] * 3 + 1], rng);
       return {
         stem: `Perhatikan barisan bilangan: ${suku.slice(0, 4).join(', ')}, ... Bilangan berikutnya adalah ...`,
         ...opsi,
@@ -156,7 +161,11 @@ export const utbkTemplates = [
       const loyangBaru = loyangAwal * faktor;
       const totalAwal = perLoyang * loyangAwal;
       const jawaban = perLoyang * loyangBaru;
-      const opsi = makeOptions(jawaban, [jawaban + perLoyang, jawaban - perLoyang, jawaban + 2 * perLoyang, jawaban - 2 * perLoyang, jawaban + 10], rng);
+      const opsi = makeOptions(
+        jawaban,
+        [totalAwal, Math.round(totalAwal / faktor), jawaban + perLoyang, jawaban - perLoyang, totalAwal + perLoyang],
+        rng,
+      );
       return {
         stem: `Untuk membuat ${loyangAwal} loyang kue diperlukan ${fmt(totalAwal)} gram tepung. Jika ingin membuat ${loyangBaru} loyang kue, tepung yang diperlukan adalah ...`,
         ...opsi,
@@ -176,7 +185,12 @@ export const utbkTemplates = [
       const kecepatan = 40 + (seed % 41);
       const waktu = 1 + seed;
       const jawaban = kecepatan * waktu;
-      const opsi = makeOptions(jawaban, [jawaban + kecepatan, jawaban - kecepatan, jawaban + 2 * kecepatan, jawaban - 2 * kecepatan, jawaban + 10], rng, (v) => `${fmt(v)} km`);
+      const opsi = makeOptions(
+        jawaban,
+        [kecepatan + waktu, kecepatan * waktu + waktu, jawaban + kecepatan, jawaban - kecepatan, Math.round(kecepatan / waktu)],
+        rng,
+        (v) => `${fmt(v)} km`,
+      );
       return {
         stem: `Sebuah kendaraan melaju dengan kecepatan ${kecepatan} km/jam selama ${waktu} jam. Jarak yang ditempuh adalah ...`,
         ...opsi,
@@ -196,7 +210,12 @@ export const utbkTemplates = [
       const panjang = 10 + seed;
       const lebar = 4 + (seed % 15);
       const jawaban = panjang * lebar;
-      const opsi = makeOptions(jawaban, [jawaban + panjang, jawaban - panjang, jawaban + 2 * panjang, jawaban - lebar, jawaban + 10], rng, (v) => `${fmt(v)} cm²`);
+      const opsi = makeOptions(
+        jawaban,
+        [2 * (panjang + lebar), panjang + lebar, jawaban + panjang, jawaban - lebar, panjang * (lebar + 1)],
+        rng,
+        (v) => `${fmt(v)} cm²`,
+      );
       return {
         stem: `Sebuah persegi panjang memiliki panjang ${panjang} cm dan lebar ${lebar} cm. Luas persegi panjang tersebut adalah ...`,
         ...opsi,

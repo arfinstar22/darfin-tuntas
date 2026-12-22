@@ -24,7 +24,7 @@ export const tkaTemplates = [
       const c = 100 + seed;
       const x = 3 + (seed % 7);
       const jawaban = a * x * x + b * x + c;
-      const opsi = makeOptions(jawaban, [jawaban + 1, jawaban - 1, jawaban + x, jawaban - x, jawaban + 10], rng);
+      const opsi = makeOptions(jawaban, [a * x * x + b * x, a * x + b * x + c, a * x * x + b + c, jawaban + x, jawaban - x], rng);
       return {
         stem: `Diketahui f(x) = ${a}x² + ${b}x + ${c}. Nilai f(${x}) adalah ...`,
         ...opsi,
@@ -46,7 +46,7 @@ export const tkaTemplates = [
       const jawaban = awal * rasio ** 4;
       const opsi = makeOptions(
         jawaban,
-        [jawaban + awal, jawaban - awal, jawaban + awal * rasio, jawaban - awal * rasio, jawaban + 2 * awal],
+        [awal * rasio ** 3, awal * rasio ** 5, jawaban + awal, jawaban - awal, awal * 4],
         rng,
       );
       return {
@@ -100,7 +100,13 @@ export const tkaTemplates = [
       const jawaban = panjang * lebar * tinggi;
       const opsi = makeOptions(
         jawaban,
-        [jawaban + panjang * lebar, jawaban - panjang * lebar, jawaban + lebar * tinggi, jawaban - lebar * tinggi, jawaban + 2],
+        [
+          panjang * lebar,
+          2 * (panjang * lebar + panjang * tinggi + lebar * tinggi),
+          panjang + lebar + tinggi,
+          jawaban + panjang * lebar,
+          jawaban - lebar * tinggi,
+        ],
         rng,
         (v) => `${fmt(v)} cm³`,
       );
