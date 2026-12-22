@@ -288,6 +288,176 @@ Object.assign(ORACLES, {
     queue.push('Dedi');
     assertKeyText(q, queue[queue.length - 1], q.id, 'Rina, Sari, Tono, Dedi');
   },
+  'smp-mat-01': (q) => {
+    const value = -12 + 5 * -3;
+    assertKeyText(q, minus(value), q.id, '−12 + (−15) = −27');
+  },
+  'smp-mat-02': (q) => {
+    const value = 2 / 3 + 1 / 4;
+    const num = value * 12;
+    assertKeyText(q, `${num}/12`, q.id, 'Jumlahnya 11/12');
+  },
+  'smp-mat-03': (q) => assertKeyText(q, idNumber(3 / 8), q.id, '3 ÷ 8 = 0,375'),
+  'smp-mat-04': (q) => {
+    const gcd = (x, y) => (y === 0 ? x : gcd(y, x % y));
+    assertKeyText(q, String((12 * 18) / gcd(12, 18)), q.id, '2² × 3² = 36');
+  },
+  'smp-mat-05': (q) => {
+    const gcd = (x, y) => (y === 0 ? x : gcd(y, x % y));
+    assertKeyText(q, String(gcd(24, 36)), q.id, 'FPB = 2² × 3 = 12');
+  },
+  'smp-mat-06': (q) => {
+    const paid = 150000 * (1 - 0.2);
+    assertKeyText(q, `Rp${fmtId(paid)}`, q.id, 'Rp150.000 − Rp30.000 = Rp120.000');
+  },
+  'smp-mat-07': (q) => {
+    const sorted = [
+      [3 / 8, '3/8'],
+      [2 / 5, '2/5'],
+      [0.45, '45%'],
+      [0.5, '0,5'],
+    ].sort((x, y) => x[0] - y[0]).map((item) => item[1]).join('; ');
+    assertKeyText(q, sorted, q.id, '3/8; 2/5; 45%; 0,5');
+  },
+  'smp-mat-08': (q) => {
+    const value = (-4) ** 3 + 2 ** 4;
+    assertKeyText(q, minus(value), q.id, '−64 + 16 = −48');
+  },
+  'smp-mat-09': (q) => {
+    const temp = -5 + 12 - 8;
+    assertKeyText(q, `${minus(temp)}°C`, q.id, '−5 + 12 − 8 = −1');
+  },
+  'smp-mat-10': (q) => assertKeyText(q, String((14 + 7) / 3), q.id, '21 ÷ 3 = 7'),
+  'smp-mat-11': (q) => assertKeyText(q, String(10 / 2 + 3), q.id, 'x = 5 + 3 = 8'),
+  'smp-mat-12': (q) => {
+    const smallest = Math.floor((18 - 3) / 5) + 1;
+    assertKeyText(q, String(smallest), q.id, 'lebih dari 3 adalah 4');
+  },
+  'smp-mat-13': (q) => {
+    const coef = 3 + 1;
+    const constant = -2 + 5;
+    assertKeyText(q, `${coef}a + ${constant}`, q.id, '4a + 3');
+  },
+  'smp-mat-14': (q) => {
+    const pen = (39000 - 3 * 9000) / 2;
+    assertKeyText(q, `Rp${fmtId(pen)}`, q.id, 'satu pulpen Rp6.000');
+  },
+  'smp-mat-15': (q) => assertKeyText(q, String((57 - 3) / 3), q.id, 'n = 18'),
+  'smp-mat-16': (q) => assertKeyText(q, String((5 - 2) * 4), q.id, 'x = 12'),
+  'smp-mat-17': (q) => {
+    const perimeter = 2 * (14 + 8);
+    assertKeyText(q, `${perimeter} cm`, q.id, '2 × (14 + 8) = 44 cm');
+  },
+  'smp-mat-18': (q) => {
+    const area = 0.5 * 12 * 9;
+    assertKeyText(q, `${area} cm²`, q.id, '½ × 12 × 9 = 54 cm²');
+  },
+  'smp-mat-19': (q) => {
+    const volume = 10 * 6 * 4;
+    assertKeyText(q, `${volume} cm³`, q.id, '10 × 6 × 4 = 240 cm³');
+  },
+  'smp-mat-20': (q) => {
+    const other = Math.sqrt(13 ** 2 - 5 ** 2);
+    assertKeyText(q, `${other} cm`, q.id, 'sisi lain = 12 cm');
+  },
+  'smp-mat-21': (q) => {
+    const radius = 14 / 2;
+    const area = (22 / 7) * radius ** 2;
+    assertKeyText(q, `${area} cm²`, q.id, '22/7 × 7 × 7 = 154 cm²');
+  },
+  'smp-mat-22': (q) => {
+    const volume = 7 ** 3;
+    assertKeyText(q, `${volume} cm³`, q.id, '7 × 7 × 7 = 343 cm³');
+  },
+  'smp-mat-23': (q) => {
+    const area = 6 * 5 ** 2;
+    assertKeyText(q, `${area} cm²`, q.id, '6 × 5² = 6 × 25 = 150 cm²');
+  },
+  'smp-mat-24': (q) => {
+    const liters = 4 * 3 * 1.5 * 1000;
+    assertKeyText(q, `${fmtId(liters)} liter`, q.id, 'volumenya 18.000 liter');
+  },
+  'smp-mat-25': (q) => {
+    const data = [6, 7, 8, 9, 10];
+    const mean = data.reduce((sum, value) => sum + value, 0) / data.length;
+    assertKeyText(q, String(mean), q.id, '40 ÷ 5 = 8');
+  },
+  'smp-mat-26': (q) => {
+    const sorted = [4, 7, 5, 9, 6, 8, 7].sort((x, y) => x - y);
+    assertKeyText(q, String(sorted[Math.floor(sorted.length / 2)]), q.id, 'data keempat, yaitu 7');
+  },
+  'smp-mat-27': (q) => {
+    const data = [3, 5, 5, 7, 8, 5, 9];
+    const counts = new Map();
+    for (const value of data) counts.set(value, (counts.get(value) || 0) + 1);
+    const [mode] = [...counts.entries()].sort((x, y) => y[1] - x[1])[0];
+    assertKeyText(q, String(mode), q.id, 'sebanyak tiga kali');
+  },
+  'smp-mat-28': (q) => {
+    const even = [1, 2, 3, 4, 5, 6].filter((n) => n % 2 === 0).length;
+    const gcd = (x, y) => (y === 0 ? x : gcd(y, x % y));
+    const g = gcd(even, 6);
+    assertKeyText(q, `${even / g}/${6 / g}`, q.id, '3/6 = 1/2');
+  },
+  'smp-mat-29': (q) => {
+    const red = 4;
+    const total = 4 + 6;
+    const gcd = (x, y) => (y === 0 ? x : gcd(y, x % y));
+    const g = gcd(red, total);
+    assertKeyText(q, `${red / g}/${total / g}`, q.id, '4/10 = 2/5');
+  },
+  'smp-mat-30': (q) => {
+    const fifth = 5 * 78 - (70 + 80 + 75 + 85);
+    assertKeyText(q, String(fifth), q.id, '390 − 310 = 80');
+  },
+  'smp-ipa-01': (q) => {
+    const speed = 120 / 8;
+    assertKeyText(q, `${speed} m/s`, q.id, '120 m ÷ 8 s = 15 m/s');
+  },
+  'smp-ipa-02': (q) => {
+    const resultant = 12 - 8;
+    assertKeyText(q, `${resultant} N`, q.id, '12 N − 8 N = 4 N');
+  },
+  'smp-ipa-04': (q) => {
+    const resultant = 15 + 10;
+    assertKeyText(q, `${resultant} N`, q.id, '15 N + 10 N = 25 N');
+  },
+  'smp-ipa-05': (q) => {
+    const displacement = 400 - 400;
+    assertKeyText(q, `${displacement} m`, q.id, 'perpindahannya 0 m');
+  },
+  'smp-ipa-07': (q) => {
+    const acceleration = (20 - 0) / 5;
+    assertKeyText(q, `${acceleration} m/s²`, q.id, '(20 − 0) ÷ 5 = 4 m/s²');
+  },
+  'smp-ipa-09': (q) => {
+    const density = 200 / 25;
+    assertKeyText(q, `${density} g/cm³`, q.id, '200 g ÷ 25 cm³ = 8 g/cm³');
+  },
+  'smp-ipa-11': (q) => {
+    const volume = 70 - 50;
+    assertKeyText(q, `${volume} mL`, q.id, '70 mL − 50 mL = 20 mL');
+  },
+  'smp-ipa-15': (q) => {
+    const density = 450 / 150;
+    assertKeyText(q, `${density} g/cm³`, q.id, '450 g ÷ 150 cm³ = 3 g/cm³');
+  },
+  'smp-ipa-24': (q) => {
+    const voltage = 0.5 * 12;
+    assertKeyText(q, `${voltage} V`, q.id, '0,5 A × 12 Ω = 6 V');
+  },
+  'smp-ipa-25': (q) => {
+    const total = 4 + 6;
+    assertKeyText(q, `${total} Ω`, q.id, '4 Ω + 6 Ω = 10 Ω');
+  },
+  'smp-ipa-26': (q) => {
+    const total = 1 / (1 / 6 + 1 / 6);
+    assertKeyText(q, `${total} Ω`, q.id, 'R = 3 Ω');
+  },
+  'smp-ipa-27': (q) => {
+    const kwh = (100 / 1000) * 10;
+    assertKeyText(q, `${kwh} kWh`, q.id, '0,1 × 10 = 1 kWh');
+  },
 });
 
 test('curated calculation/logic oracles match independent answers', () => {

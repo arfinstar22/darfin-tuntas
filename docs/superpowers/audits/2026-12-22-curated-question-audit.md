@@ -197,36 +197,36 @@ Invariant struktural + oracle hitung/logika independen di `tests/curated-correct
 
 | ID | Status | Catatan |
 |---|---|---|
-| smp-mat-01 | belum | - |
-| smp-mat-02 | belum | - |
-| smp-mat-03 | belum | - |
-| smp-mat-04 | belum | - |
-| smp-mat-05 | belum | - |
-| smp-mat-06 | belum | - |
-| smp-mat-07 | belum | - |
-| smp-mat-08 | belum | - |
-| smp-mat-09 | belum | - |
-| smp-mat-10 | belum | - |
-| smp-mat-11 | belum | - |
-| smp-mat-12 | belum | - |
-| smp-mat-13 | belum | - |
-| smp-mat-14 | belum | - |
-| smp-mat-15 | belum | - |
-| smp-mat-16 | belum | - |
-| smp-mat-17 | belum | - |
-| smp-mat-18 | belum | - |
-| smp-mat-19 | belum | - |
-| smp-mat-20 | belum | - |
-| smp-mat-21 | belum | - |
-| smp-mat-22 | belum | - |
-| smp-mat-23 | belum | - |
-| smp-mat-24 | belum | - |
-| smp-mat-25 | belum | - |
-| smp-mat-26 | belum | - |
-| smp-mat-27 | belum | - |
-| smp-mat-28 | belum | - |
-| smp-mat-29 | belum | - |
-| smp-mat-30 | belum | - |
+| smp-mat-01 | sesuai | Oracle independen cocok |
+| smp-mat-02 | sesuai | Oracle independen cocok |
+| smp-mat-03 | sesuai | Oracle independen cocok |
+| smp-mat-04 | sesuai | Oracle independen cocok |
+| smp-mat-05 | sesuai | Oracle independen cocok |
+| smp-mat-06 | sesuai | Oracle independen cocok |
+| smp-mat-07 | sesuai | Oracle independen cocok |
+| smp-mat-08 | sesuai | Oracle independen cocok |
+| smp-mat-09 | sesuai | Oracle independen cocok |
+| smp-mat-10 | sesuai | Oracle independen cocok |
+| smp-mat-11 | sesuai | Oracle independen cocok |
+| smp-mat-12 | sesuai | Oracle independen cocok |
+| smp-mat-13 | sesuai | Oracle independen cocok |
+| smp-mat-14 | sesuai | Oracle independen cocok |
+| smp-mat-15 | sesuai | Oracle independen cocok |
+| smp-mat-16 | sesuai | Oracle independen cocok |
+| smp-mat-17 | sesuai | Oracle independen cocok |
+| smp-mat-18 | sesuai | Oracle independen cocok |
+| smp-mat-19 | sesuai | Oracle independen cocok |
+| smp-mat-20 | sesuai | Oracle independen cocok |
+| smp-mat-21 | sesuai | Oracle independen cocok |
+| smp-mat-22 | sesuai | Oracle independen cocok |
+| smp-mat-23 | sesuai | Oracle independen cocok |
+| smp-mat-24 | sesuai | Oracle independen cocok |
+| smp-mat-25 | sesuai | Oracle independen cocok |
+| smp-mat-26 | sesuai | Oracle independen cocok |
+| smp-mat-27 | sesuai | Oracle independen cocok |
+| smp-mat-28 | sesuai | Oracle independen cocok |
+| smp-mat-29 | sesuai | Oracle independen cocok |
+| smp-mat-30 | sesuai | Oracle independen cocok |
 | smp-ind-01 | belum | - |
 | smp-ind-02 | belum | - |
 | smp-ind-03 | belum | - |
@@ -287,36 +287,36 @@ Invariant struktural + oracle hitung/logika independen di `tests/curated-correct
 | smp-ing-28 | belum | - |
 | smp-ing-29 | belum | - |
 | smp-ing-30 | belum | - |
-| smp-ipa-01 | belum | - |
-| smp-ipa-02 | belum | - |
-| smp-ipa-03 | belum | - |
-| smp-ipa-04 | belum | - |
-| smp-ipa-05 | belum | - |
-| smp-ipa-06 | belum | - |
-| smp-ipa-07 | belum | - |
-| smp-ipa-08 | belum | - |
-| smp-ipa-09 | belum | - |
-| smp-ipa-10 | belum | - |
-| smp-ipa-11 | belum | - |
-| smp-ipa-12 | belum | - |
-| smp-ipa-13 | belum | - |
-| smp-ipa-14 | belum | - |
-| smp-ipa-15 | belum | - |
-| smp-ipa-16 | belum | - |
-| smp-ipa-17 | belum | - |
-| smp-ipa-18 | belum | - |
-| smp-ipa-19 | belum | - |
-| smp-ipa-20 | belum | - |
-| smp-ipa-21 | belum | - |
-| smp-ipa-22 | belum | - |
-| smp-ipa-23 | belum | - |
-| smp-ipa-24 | belum | - |
-| smp-ipa-25 | belum | - |
-| smp-ipa-26 | belum | - |
-| smp-ipa-27 | belum | - |
-| smp-ipa-28 | belum | - |
-| smp-ipa-29 | belum | - |
-| smp-ipa-30 | belum | - |
+| smp-ipa-01 | sesuai | Oracle independen cocok |
+| smp-ipa-02 | sesuai | Oracle independen cocok |
+| smp-ipa-03 | sesuai | Review manual: konsep, kunci, dan pembahasan sesuai |
+| smp-ipa-04 | sesuai | Oracle independen cocok |
+| smp-ipa-05 | sesuai | Oracle independen cocok |
+| smp-ipa-06 | sesuai | Review manual: konsep, kunci, dan pembahasan sesuai |
+| smp-ipa-07 | sesuai | Oracle independen cocok |
+| smp-ipa-08 | sesuai | Review manual: konsep, kunci, dan pembahasan sesuai |
+| smp-ipa-09 | sesuai | Oracle independen cocok |
+| smp-ipa-10 | sesuai | Review manual: konsep, kunci, dan pembahasan sesuai |
+| smp-ipa-11 | sesuai | Oracle independen cocok |
+| smp-ipa-12 | sesuai | Review manual: konsep, kunci, dan pembahasan sesuai |
+| smp-ipa-13 | sesuai | Review manual: konsep, kunci, dan pembahasan sesuai |
+| smp-ipa-14 | sesuai | Review manual: konsep, kunci, dan pembahasan sesuai |
+| smp-ipa-15 | sesuai | Oracle independen cocok |
+| smp-ipa-16 | sesuai | Review manual: konsep, kunci, dan pembahasan sesuai |
+| smp-ipa-17 | sesuai | Review manual: konsep, kunci, dan pembahasan sesuai |
+| smp-ipa-18 | sesuai | Review manual: konsep, kunci, dan pembahasan sesuai |
+| smp-ipa-19 | sesuai | Review manual: konsep, kunci, dan pembahasan sesuai |
+| smp-ipa-20 | sesuai | Review manual: konsep, kunci, dan pembahasan sesuai |
+| smp-ipa-21 | sesuai | Review manual: konsep, kunci, dan pembahasan sesuai |
+| smp-ipa-22 | sesuai | Review manual: konsep, kunci, dan pembahasan sesuai |
+| smp-ipa-23 | sesuai | Review manual: konsep, kunci, dan pembahasan sesuai |
+| smp-ipa-24 | sesuai | Oracle independen cocok |
+| smp-ipa-25 | sesuai | Oracle independen cocok |
+| smp-ipa-26 | sesuai | Oracle independen cocok |
+| smp-ipa-27 | sesuai | Oracle independen cocok |
+| smp-ipa-28 | sesuai | Review manual: konsep, kunci, dan pembahasan sesuai |
+| smp-ipa-29 | sesuai | Review manual: konsep, kunci, dan pembahasan sesuai |
+| smp-ipa-30 | sesuai | Review manual: konsep, kunci, dan pembahasan sesuai |
 | smp-ips-01 | belum | - |
 | smp-ips-02 | belum | - |
 | smp-ips-03 | belum | - |
