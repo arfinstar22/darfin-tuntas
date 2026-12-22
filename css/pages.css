@@ -1846,7 +1846,36 @@ kbd {
   max-width: 420px;
 }
 
-/* ============================ MATERI SMP ============================ */
+/* ============================ MATERI ============================ */
+.materi-filter {
+  margin-bottom: 18px;
+}
+.materi-filter .chip {
+  text-decoration: none;
+}
+.materi-group {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+.materi-group + .materi-group {
+  margin-top: 26px;
+}
+.materi-group-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.materi-group-head h2 {
+  font-size: 1.35rem;
+  line-height: 1.2;
+}
+.materi-backs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+}
 .materi-grid,
 .materi-topic-list {
   display: grid;
@@ -1878,8 +1907,8 @@ kbd {
   width: 46px;
   height: 46px;
   border-radius: 15px;
-  color: var(--sky-ink);
-  background: var(--sky-soft);
+  color: color-mix(in srgb, var(--exam-color, var(--sky)) 72%, var(--ink));
+  background: color-mix(in srgb, var(--exam-color, var(--sky)) 14%, var(--surface));
 }
 .materi-icon.is-large {
   width: 56px;
@@ -1931,7 +1960,11 @@ kbd {
   padding: 22px;
   border-radius: var(--radius-xl);
   border: 2px solid var(--border);
-  background: linear-gradient(125deg, var(--sky-soft), var(--surface) 68%);
+  background: linear-gradient(
+    125deg,
+    color-mix(in srgb, var(--exam-color, var(--sky)) 12%, var(--surface)),
+    var(--surface) 68%
+  );
   box-shadow: var(--shadow-clay);
 }
 .materi-hero-main {
@@ -1980,8 +2013,8 @@ kbd {
   width: 42px;
   height: 42px;
   border-radius: 14px;
-  color: var(--sky-ink);
-  background: var(--sky-soft);
+  color: color-mix(in srgb, var(--exam-color, var(--sky)) 72%, var(--ink));
+  background: color-mix(in srgb, var(--exam-color, var(--sky)) 14%, var(--surface));
   font-family: var(--font-display);
   font-size: 1rem;
   font-weight: 800;
@@ -2025,23 +2058,30 @@ kbd {
   overflow-wrap: anywhere;
 }
 .materi-formula,
-.materi-example {
+.materi-example,
+.materi-strategy {
   display: grid;
   gap: 5px;
   min-width: 0;
   padding: 12px 14px;
   border-radius: 16px;
+  overflow-wrap: anywhere;
 }
 .materi-formula {
-  background: var(--sky-soft);
-  border: 1.5px solid color-mix(in srgb, var(--sky) 28%, var(--border));
+  background: color-mix(in srgb, var(--exam-color, var(--sky)) 10%, var(--surface));
+  border: 1.5px solid color-mix(in srgb, var(--exam-color, var(--sky)) 28%, var(--border));
 }
 .materi-example {
   background: var(--surface-2);
   border: 1.5px solid var(--border);
 }
+.materi-strategy {
+  background: color-mix(in srgb, var(--accent) 12%, var(--surface));
+  border: 1.5px solid color-mix(in srgb, var(--accent) 32%, var(--border));
+}
 .materi-formula > span,
-.materi-example > span {
+.materi-example > span,
+.materi-strategy > span {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -2049,10 +2089,13 @@ kbd {
   font-weight: 800;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  color: var(--sky-ink);
+  color: color-mix(in srgb, var(--exam-color, var(--sky)) 72%, var(--ink));
 }
 .materi-example > span {
   color: var(--primary-strong);
+}
+.materi-strategy > span {
+  color: color-mix(in srgb, var(--accent) 70%, var(--ink));
 }
 .materi-formula code {
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -2062,7 +2105,8 @@ kbd {
   overflow-wrap: anywhere;
   white-space: normal;
 }
-.materi-example p {
+.materi-example p,
+.materi-strategy p {
   margin: 0;
   color: var(--ink-soft);
   font-size: 0.9rem;

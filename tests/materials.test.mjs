@@ -5,6 +5,8 @@ import { MATERIALS } from '../js/data/materials.js';
 import { pickCatalogQuestions } from '../js/data/catalog.js';
 import { makeTopicSession } from '../js/sessions.js';
 import { defaultState } from '../js/store.js';
+import { renderMateri } from '../js/views/materials.js';
+import { esc } from '../js/ui.js';
 
 function assertMaterialShape(material) {
   const subject = SUBJECT_BY_ID[material.subjectId];
@@ -72,4 +74,44 @@ test('materials cover all 20 subjects in order with 80 unique topics and working
     }
   }
   assert.equal(total, 80);
+});
+
+test('renderMateri supports all-materials, exam filter, subject detail, strategy, and not-found', () => {
+  const state = defaultState();
+  const all = renderMateri(state, '');
+  assert.ok(all.includes('Materi lengkap semua ujian'));
+  for (const exam of EXAM_LIST) {
+    assert.ok(all.includes(`href="#/materi/${exam.id}"`), `missing exam filter ${exam.id}`);
+  }
+  for (const material of MATERIALS) {
+    assert.ok(all.includes(`href="#/materi/${material.subjectId}"`), `missing detail link ${material.subjectId}`);
+  }
+  for (const exam of EXAM_LIST) {
+    const filtered = renderMateri(state, exam.id);
+    for (const subject of exam.subjects) {
+      assert.ok(filtered.includes(`href="#/materi/${subject.id}"`), `${exam.id} missing ${subject.id}`);
+    }
+    for (const other of EXAM_LIST.filter((item) => item.id !== exam.id)) {
+      for (const subject of other.subjects) {
+        assert.ok(!filtered.includes(`href="#/materi/${subject.id}"`), `${exam.id} leaks ${subject.id}`);
+      }
+    }
+  }
+  for (const material of MATERIALS) {
+    const subject = SUBJECT_BY_ID[material.subjectId];
+    const examId = subject.examId;
+    const detail = renderMateri(state, material.subjectId);
+    assert.ok(detail.includes(esc(material.title)), `detail title ${material.subjectId}`);
+    assert.ok(detail.includes(`data-action="start-package"`));
+    assert.ok(detail.includes(`data-package="${material.subjectId}"`));
+    assert.ok(detail.includes(`#/tryout/${examId}`), `tryout link ${material.subjectId}`);
+    for (const topic of material.topics) {
+      assert.ok(detail.includes(esc(topic.title)), `missing topic ${topic.id}`);
+      assert.ok(detail.includes('data-action="start-topic"'));
+      assert.ok(detail.includes(`data-topic="${esc(topic.practiceTopic)}"`), `missing practice topic ${topic.id}`);
+      assert.ok(detail.includes(esc(topic.strategy)), `missing strategy ${topic.id}`);
+      assert.ok(detail.includes('materi-strategy'));
+    }
+  }
+  assert.ok(renderMateri(state, 'tidak-ada').includes('Halaman tidak ditemukan'));
 });
