@@ -53,3 +53,23 @@ test('CPNS materials cover TWK, TIU, and TKP with four complete practice-linked 
 test('TKA materials cover four subjects with four complete practice-linked topics each', () => {
   assertExamMaterials('TKA');
 });
+
+test('materials cover all 20 subjects in order with 80 unique topics and working topic sessions', () => {
+  const expected = EXAM_LIST.flatMap((exam) => exam.subjects.map((subject) => subject.id));
+  assert.deepEqual(MATERIALS.map((m) => m.subjectId), expected);
+  const ids = new Set();
+  let total = 0;
+  for (const material of MATERIALS) {
+    assert.equal(material.topics.length, 4, material.subjectId);
+    assertMaterialShape(material);
+    for (const topic of material.topics) {
+      assert.ok(!ids.has(topic.id), `duplicate topic id ${topic.id}`);
+      ids.add(topic.id);
+      total++;
+      const session = makeTopicSession(material.subjectId, topic.practiceTopic);
+      assert.ok(session, `topic session missing for ${material.subjectId}/${topic.practiceTopic}`);
+      assert.ok(session.questionIds.length >= 1, `empty topic session for ${topic.id}`);
+    }
+  }
+  assert.equal(total, 80);
+});
